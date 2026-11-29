@@ -1,11 +1,22 @@
 {
   "meta": {
     "created": "2026-07-06",
-    "updated": "2026-11-27",
+    "updated": "2026-11-29",
     "note": "Archive of items rotated off the live market/news_data.json 16-item list. Weekly refresh APPENDS dropped items here (newest first) - never delete. Same item schema as news_data.json. Not rendered on the site; kept for content reuse, history, and a future archive/search section.",
-    "count": 244
+    "count": 245
   },
   "items": [
+    {
+      "id": 251,
+      "date": "2026-11-19",
+      "title": "Soffer's Fontainebleau plans $300M Margaritaville Casino in Hallandale Beach",
+      "summary": "Fontainebleau Development will redevelop The Big Easy Casino at 831 N. Federal Highway into a Margaritaville-branded casino, opening in the first half of 2028. Bloomberg reported the cost at $300 million. Plans call for a 165,380-SF casino, a four-story garage and 34,340 SF of restaurants. Soffer paid $12.5 million for the property in 2018.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/11/19/jeff-soffers-fontainebleau-bets-on-margaritaville-casino/",
+      "category": "Development",
+      "importance": "medium",
+      "archivedOn": "2026-11-29"
+    },
     {
       "id": 250,
       "date": "2026-11-19",

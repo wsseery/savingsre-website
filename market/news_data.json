@@ -1,5 +1,15 @@
 [
   {
+    "id": 267,
+    "date": "2026-11-28",
+    "title": "JV lands $96M CIBC construction loan for 404-unit Lutea at Mainstreet, Coconut Creek",
+    "summary": "A five-developer joint venture (13th Floor Investments, Rockpoint, Rosemurgy Properties, Giles Capital Group, Schmier Property Group) secured a $96 million construction loan from CIBC Bank USA for Lutea at Mainstreet, a five-story, 404-unit apartment project in Coconut Creek. It is the first rental phase of the $1B Mainstreet master plan, which the group bought 170 acres of for $68M last year. Groundbreaking is expected next month, with completion slated for late 2028.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/miami/2026/11/27/joint-ventures-secures-96-million-loan-for-coconut-creek-apartments/",
+    "category": "Multifamily",
+    "importance": "medium"
+  },
+  {
     "id": 266,
     "date": "2026-11-26",
     "title": "Miami OKs Rosso, Vadia's $2B Midtown Park: 924 units, 28-story condo tower",
@@ -148,15 +158,5 @@
     "sourceUrl": "https://www.insurancejournal.com/news/southeast/2026/11/20/893311.htm",
     "category": "Policy/Insurance",
     "importance": "high"
-  },
-  {
-    "id": 251,
-    "date": "2026-11-19",
-    "title": "Soffer's Fontainebleau plans $300M Margaritaville Casino in Hallandale Beach",
-    "summary": "Fontainebleau Development will redevelop The Big Easy Casino at 831 N. Federal Highway into a Margaritaville-branded casino, opening in the first half of 2028. Bloomberg reported the cost at $300 million. Plans call for a 165,380-SF casino, a four-story garage and 34,340 SF of restaurants. Soffer paid $12.5 million for the property in 2018.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/miami/2026/11/19/jeff-soffers-fontainebleau-bets-on-margaritaville-casino/",
-    "category": "Development",
-    "importance": "medium"
   }
 ]
