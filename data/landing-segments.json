@@ -2959,7 +2959,7 @@
         "link_expires": "2026-12-30",
         "commentary": [
           "This week the search shows 16,445 active listings across Palm Beach, Broward and Miami-Dade, up 35 from Nov 23, with a median asking price of $235,000. The median listing has been on the market 103 days, and 7,704 listings (47%) have changed price since they were listed.",
-          "In January 2026, MIAMI REALTORS reported median condo prices of $420,000 in Miami-Dade, $325,000 in Palm Beach and $250,000 in Broward, with Palm Beach condo inventory at a seven-month high."
+          "In October 2026, MIAMI REALTORS reported median condo sale prices of $397,500 in Miami-Dade (down from $400,000 a year earlier), $300,000 in Palm Beach (down from $315,000) and $240,300 in Broward (down from $259,000). Condo inventory stood at 12.7 months of supply in Miami-Dade, 10.6 months in Broward and 7.1 months in Palm Beach."
         ],
         "figures": [
           {
@@ -2993,19 +2993,49 @@
             "source": "7,704 of 16,445, FlexMLS saved search WSS-LP-RES-Condo500K, run Nov 30, 2026"
           },
           {
-            "label": "Miami-Dade median condo price, Jan 2026",
-            "value": "$420,000",
-            "source": "WLRN, Feb 18, 2026, citing MIAMI REALTORS January 2026 data (wlrn.org)"
+            "label": "Miami-Dade median condo sale price, Oct 2026",
+            "value": "$397,500",
+            "source": "MIAMI REALTORS, Miami-Dade October 2026 report, Nov 16, 2026 (miamirealtors.com/2026/11/16/miami-dade-home-sales-continue-to-outpace-last-year/)"
           },
           {
-            "label": "Palm Beach median condo price, Jan 2026",
-            "value": "$325,000",
-            "source": "WLRN, Feb 18, 2026, citing MIAMI REALTORS January 2026 data (wlrn.org)"
+            "label": "Miami-Dade median condo sale price, Oct 2025",
+            "value": "$400,000",
+            "source": "MIAMI REALTORS, Miami-Dade October 2026 report, Nov 16, 2026 (miamirealtors.com/2026/11/16/miami-dade-home-sales-continue-to-outpace-last-year/)"
           },
           {
-            "label": "Broward median condo price, Jan 2026",
-            "value": "$250,000",
-            "source": "WLRN, Feb 18, 2026, citing MIAMI REALTORS January 2026 data (wlrn.org)"
+            "label": "Palm Beach median condo sale price, Oct 2026",
+            "value": "$300,000",
+            "source": "MIAMI REALTORS, Palm Beach County October 2026 report, Nov 16, 2026 (miamirealtors.com/2026/11/16/palm-beach-county-condo-sales-post-year-over-year-increase/)"
+          },
+          {
+            "label": "Palm Beach median condo sale price, Oct 2025",
+            "value": "$315,000",
+            "source": "MIAMI REALTORS, Palm Beach County October 2026 report, Nov 16, 2026 (miamirealtors.com/2026/11/16/palm-beach-county-condo-sales-post-year-over-year-increase/)"
+          },
+          {
+            "label": "Broward median condo sale price, Oct 2026",
+            "value": "$240,300",
+            "source": "MIAMI REALTORS, Broward October 2026 report, Nov 16, 2026 (miamirealtors.com/2026/11/16/broward-real-estate-market-shows-resilience-through-october/)"
+          },
+          {
+            "label": "Broward median condo sale price, Oct 2025",
+            "value": "$259,000",
+            "source": "MIAMI REALTORS, Broward October 2026 report, Nov 16, 2026 (miamirealtors.com/2026/11/16/broward-real-estate-market-shows-resilience-through-october/)"
+          },
+          {
+            "label": "Miami-Dade condo months of supply, Oct 2026",
+            "value": "12.7",
+            "source": "MIAMI REALTORS, Miami-Dade October 2026 report, Nov 16, 2026 (miamirealtors.com/2026/11/16/miami-dade-home-sales-continue-to-outpace-last-year/)"
+          },
+          {
+            "label": "Broward condo months of supply, Oct 2026",
+            "value": "10.6",
+            "source": "MIAMI REALTORS, Broward October 2026 report, Nov 16, 2026 (miamirealtors.com/2026/11/16/broward-real-estate-market-shows-resilience-through-october/)"
+          },
+          {
+            "label": "Palm Beach condo months of supply, Oct 2026",
+            "value": "7.1",
+            "source": "MIAMI REALTORS, Palm Beach County October 2026 report, Nov 16, 2026 (miamirealtors.com/2026/11/16/palm-beach-county-condo-sales-post-year-over-year-increase/)"
           }
         ]
       },
