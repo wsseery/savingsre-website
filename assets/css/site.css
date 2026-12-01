@@ -913,6 +913,8 @@ footer {
   }
 }
 @keyframes revealFade { to { opacity: 1; } }
+/* Phones: no scroll fade, so text near the bottom of the screen is never half-transparent while being read */
+@media (max-width: 600px) { .fade-in { opacity: 1; animation: none; } }
 
 /* ── Responsive ───────────────────────────────────────── */
 @media (max-width: 1024px) {
