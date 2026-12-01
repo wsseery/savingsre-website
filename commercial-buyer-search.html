@@ -123,15 +123,15 @@
   <div style="max-width:780px;margin:0 auto;background:var(--color-surface);border:1px solid var(--color-border);padding:2.5rem;">
     <form id="cre-form" onsubmit="return creSubmit(event)" novalidate>
       <div class="form-row">
-        <div class="form-group"><label>First Name</label><input type="text" id="f_first" required></div>
-        <div class="form-group"><label>Last Name</label><input type="text" id="f_last" required></div>
+        <div class="form-group"><label for="f_first">First Name</label><input type="text" id="f_first" required></div>
+        <div class="form-group"><label for="f_last">Last Name</label><input type="text" id="f_last" required></div>
       </div>
       <div class="form-row">
-        <div class="form-group"><label>Email</label><input type="email" id="f_email" required></div>
-        <div class="form-group"><label>Phone</label><input type="tel" id="f_phone" placeholder="(optional)"></div>
+        <div class="form-group"><label for="f_email">Email</label><input type="email" id="f_email" required></div>
+        <div class="form-group"><label for="f_phone">Phone</label><input type="tel" id="f_phone" placeholder="(optional)"></div>
       </div>
       <div class="form-group">
-        <label>Buyer Type</label>
+        <label for="f_buyer">Buyer Type</label>
         <select id="f_buyer">
           <option>Individual investor</option>
           <option>Fund / syndicate</option>
@@ -152,45 +152,45 @@
         </div>
       </div>
       <div class="form-group">
-        <label>Target Markets</label>
+        <label for="f_markets">Target Markets</label>
         <input type="text" id="f_markets" placeholder="e.g. Palm Beach, Broward, Miami-Dade, Tampa, statewide">
       </div>
       <div class="form-row">
-        <div class="form-group"><label>Price — Min ($)</label><input type="text" id="f_pmin" placeholder="e.g. 1,000,000"></div>
-        <div class="form-group"><label>Price — Max ($)</label><input type="text" id="f_pmax" placeholder="e.g. 10,000,000"></div>
+        <div class="form-group"><label for="f_pmin">Price — Min ($)</label><input type="text" id="f_pmin" placeholder="e.g. 1,000,000"></div>
+        <div class="form-group"><label for="f_pmax">Price — Max ($)</label><input type="text" id="f_pmax" placeholder="e.g. 10,000,000"></div>
       </div>
       <div class="form-row">
         <div class="form-group">
-          <label>Minimum Units (multifamily)</label>
+          <label for="f_units">Minimum Units (multifamily)</label>
           <select id="f_units"><option>No minimum</option><option>5+</option><option>10+</option><option>20+</option><option>40+</option><option>100+</option><option>N/A — commercial</option></select>
         </div>
         <div class="form-group">
-          <label>Target Cap Rate</label>
+          <label for="f_cap">Target Cap Rate</label>
           <select id="f_cap"><option>Best available</option><option>5%+</option><option>6%+</option><option>7%+</option><option>8%+</option><option>Value-add (any in-place)</option></select>
         </div>
       </div>
       <div class="form-row">
         <div class="form-group">
-          <label>Financing</label>
+          <label for="f_fin">Financing</label>
           <select id="f_fin"><option>All cash</option><option>Financed — lender in place</option><option>Financed — need lender intro</option><option>Undecided</option></select>
         </div>
         <div class="form-group">
-          <label>1031 Exchange?</label>
+          <label for="f_1031">1031 Exchange?</label>
           <select id="f_1031"><option>No</option><option>Yes — in process (on the clock)</option><option>Yes — exploring</option></select>
         </div>
       </div>
       <div class="form-group">
-        <label>Timeline</label>
+        <label for="f_time">Timeline</label>
         <select id="f_time"><option>Ready now</option><option>Next 1–3 months</option><option>3–6 months</option><option>Longer term / building a pipeline</option></select>
       </div>
       <div class="form-group">
-        <label>Anything else? (deal notes, return targets, must-haves)</label>
+        <label for="f_notes">Anything else? (deal notes, return targets, must-haves)</label>
         <textarea id="f_notes" placeholder="e.g. value-add C-class, avoid flood zones, prefer assumable debt, $200K+/door OK, etc."></textarea>
       </div>
 
       <!-- Honeypot: hidden from humans; bots tend to fill it. Keep label generic. -->
       <div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:0;overflow:hidden;" tabindex="-1">
-        <label>Company website</label>
+        <label for="f_hp">Company website</label>
         <input type="text" id="f_hp" name="company_website" autocomplete="off" tabindex="-1">
       </div>
 
