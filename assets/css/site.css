@@ -195,9 +195,12 @@ nav a.active { color: var(--color-primary); }
 .hero-bg { position: absolute; inset: 0; z-index: 0; }
 .hero-bg-image {
   position: absolute; inset: 0;
-  background: url('https://azfd-webprod.millionluxury.com/static/news/mr-c-residences-west-palm-beach-aerial-cityscape-waterfront-sunset.jpg') center/cover no-repeat;
-  opacity: 0.18;
-  filter: saturate(0.6);
+  /* Image-free hero (2026-12-01): the old background was hotlinked from a third-party site.
+     A soft coastal gradient (sea blue to sand) stands in until Bill supplies a photo he owns. */
+  background:
+    radial-gradient(ellipse at 80% 15%, rgba(37,99,235,0.22) 0%, transparent 60%),
+    radial-gradient(ellipse at 10% 90%, rgba(214,190,150,0.28) 0%, transparent 55%),
+    linear-gradient(160deg, #e8f1fb 0%, #f6f9fc 55%, #fbf7f0 100%);
 }
 .hero-bg-gradient {
   position: absolute; inset: 0;
