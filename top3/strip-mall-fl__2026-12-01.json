@@ -1,0 +1,215 @@
+{
+ "segment": "strip-mall-fl",
+ "collection": "curated",
+ "template": "curated-generic",
+ "label": "Strip & Neighborhood Retail Centers — Florida",
+ "tagline": "Top 10 · Florida statewide · multi-tenant strip / neighborhood centers · ranked by cap rate",
+ "search_name": "Crexi (FL pull)",
+ "generated": "2026-12-01",
+ "pdf": "pdf/strip-mall-fl__2026-12-01.pdf",
+ "expires": "2026-12-31",
+ "total_results": 10,
+ "metric_label": "Cap rate",
+ "methodology": "Crexi Florida pull 2026-12-01 from the signed-in Crexi search (Florida/county/city location, property-type, price, unit and cap-rate filters, cap-rate sort) with each shortlisted listing's detail page read for Sub Type, units, square footage, class and NOI. Florida multi-tenant strip and neighborhood shopping centers only (6,000+ sq ft; no single-tenant, retail condos, mixed-use or business-plus-building sales), ranked by published cap rate; 8% floor relaxed to 7% where thin. This run: 16 qualifying centers at 7%+ (14 at 8%+); top 10 shown.",
+ "items": [
+  {
+   "id": "strip-mall-fl-2026-12-01-01",
+   "analytics_id": "A-02588",
+   "rank": 1,
+   "submarket": "Pensacola",
+   "profile": "Multi-Tenant Retail Center",
+   "price_band": "$1M-$1.5M",
+   "cap_label": "~10.93% cap",
+   "desc": "Multi-Tenant Retail Center in Pensacola; ~10.93% cap, ~21.0K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: Multi-Tenant Retail Center, Pensacola (~10.93% cap)",
+   "highlights": [
+    "Investor: ~22-24% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~21.0K sq ft",
+    "Class C",
+    "value-add / below-market rents",
+    "reported fully occupied"
+   ],
+   "inv_line": [
+    "~22-24% est. cash-on-cash (25% down, IO @ ~7%)"
+   ]
+  },
+  {
+   "id": "strip-mall-fl-2026-12-01-02",
+   "analytics_id": "A-02589",
+   "rank": 2,
+   "submarket": "Ocoee",
+   "profile": "Multi-Tenant Retail Center",
+   "price_band": "$7M-$8M",
+   "cap_label": "~9.27% cap",
+   "desc": "Multi-Tenant Retail Center in Ocoee; ~9.27% cap, ~61.1K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: Multi-Tenant Retail Center, Ocoee (~9.27% cap)",
+   "highlights": [
+    "Investor: ~15-17% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~61.1K sq ft",
+    "value-add / below-market rents",
+    "reported fully occupied"
+   ],
+   "inv_line": [
+    "~15-17% est. cash-on-cash (25% down, IO @ ~7%)"
+   ]
+  },
+  {
+   "id": "strip-mall-fl-2026-12-01-03",
+   "analytics_id": "A-02590",
+   "rank": 3,
+   "submarket": "Jacksonville",
+   "profile": "Multi-Tenant Retail Center",
+   "price_band": "$2M-$2.5M",
+   "cap_label": "~8.84% cap",
+   "desc": "Multi-Tenant Retail Center in Jacksonville; ~8.84% cap, ~19.2K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: Multi-Tenant Retail Center, Jacksonville (~8.84% cap)",
+   "highlights": [
+    "Investor: ~13-15% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~19.2K sq ft",
+    "value-add / below-market rents",
+    "reported fully occupied"
+   ],
+   "inv_line": [
+    "~13-15% est. cash-on-cash (25% down, IO @ ~7%)"
+   ]
+  },
+  {
+   "id": "strip-mall-fl-2026-12-01-04",
+   "analytics_id": "A-02591",
+   "rank": 4,
+   "submarket": "Seffner",
+   "profile": "Multi-Tenant Retail Center",
+   "price_band": "$1M-$1.5M",
+   "cap_label": "~8.79% cap",
+   "desc": "Multi-Tenant Retail Center in Seffner; ~8.79% cap, ~8.4K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: Multi-Tenant Retail Center, Seffner (~8.79% cap)",
+   "highlights": [
+    "Investor: ~13-15% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~8.4K sq ft",
+    "reported fully occupied"
+   ],
+   "inv_line": [
+    "~13-15% est. cash-on-cash (25% down, IO @ ~7%)"
+   ]
+  },
+  {
+   "id": "strip-mall-fl-2026-12-01-05",
+   "analytics_id": "A-02592",
+   "rank": 5,
+   "submarket": "Lake City",
+   "profile": "Multi-Tenant Retail Center",
+   "price_band": "$500K-$1M",
+   "cap_label": "~8.52% cap",
+   "desc": "Multi-Tenant Retail Center in Lake City; ~8.52% cap, ~9.0K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: Multi-Tenant Retail Center, Lake City (~8.52% cap)",
+   "highlights": [
+    "Investor: ~12-14% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~9.0K sq ft",
+    "reported fully occupied"
+   ],
+   "inv_line": [
+    "~12-14% est. cash-on-cash (25% down, IO @ ~7%)"
+   ]
+  },
+  {
+   "id": "strip-mall-fl-2026-12-01-06",
+   "analytics_id": "A-02593",
+   "rank": 6,
+   "submarket": "Fort Myers",
+   "profile": "Multi-Tenant Retail Center",
+   "price_band": "$4M-$5M",
+   "cap_label": "~8.40% cap",
+   "desc": "Multi-Tenant Retail Center in Fort Myers; ~8.40% cap, ~31.6K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: Multi-Tenant Retail Center, Fort Myers (~8.40% cap)",
+   "highlights": [
+    "Investor: ~12-14% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~31.6K sq ft",
+    "Class B",
+    "Opportunity Zone",
+    "value-add / below-market rents"
+   ],
+   "inv_line": [
+    "~12-14% est. cash-on-cash (25% down, IO @ ~7%)",
+    "Opportunity Zone"
+   ]
+  },
+  {
+   "id": "strip-mall-fl-2026-12-01-07",
+   "analytics_id": "A-02594",
+   "rank": 7,
+   "submarket": "Kissimmee",
+   "profile": "Multi-Tenant Retail Center",
+   "price_band": "$2.5M-$3M",
+   "cap_label": "~8.38% cap",
+   "desc": "Multi-Tenant Retail Center in Kissimmee; ~8.38% cap, ~15.0K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: Multi-Tenant Retail Center, Kissimmee (~8.38% cap)",
+   "highlights": [
+    "Investor: ~12-14% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~15.0K sq ft",
+    "value-add / below-market rents",
+    "reported fully occupied"
+   ],
+   "inv_line": [
+    "~12-14% est. cash-on-cash (25% down, IO @ ~7%)"
+   ]
+  },
+  {
+   "id": "strip-mall-fl-2026-12-01-08",
+   "analytics_id": "A-02595",
+   "rank": 8,
+   "submarket": "Brandon",
+   "profile": "Multi-Tenant Retail Center",
+   "price_band": "$2M-$2.5M",
+   "cap_label": "~8.33% cap",
+   "desc": "Multi-Tenant Retail Center in Brandon; ~8.33% cap, ~13.0K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: Multi-Tenant Retail Center, Brandon (~8.33% cap)",
+   "highlights": [
+    "Investor: ~11-13% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~13.0K sq ft",
+    "reported fully occupied"
+   ],
+   "inv_line": [
+    "~11-13% est. cash-on-cash (25% down, IO @ ~7%)"
+   ]
+  },
+  {
+   "id": "strip-mall-fl-2026-12-01-09",
+   "analytics_id": "A-02596",
+   "rank": 9,
+   "submarket": "Tampa",
+   "profile": "Multi-Tenant Retail Center",
+   "price_band": "$5M-$6M",
+   "cap_label": "~8.25% cap",
+   "desc": "Multi-Tenant Retail Center in Tampa; ~8.25% cap, ~14.8K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: Multi-Tenant Retail Center, Tampa (~8.25% cap)",
+   "highlights": [
+    "Investor: ~11-13% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~14.8K sq ft",
+    "reported fully occupied"
+   ],
+   "inv_line": [
+    "~11-13% est. cash-on-cash (25% down, IO @ ~7%)"
+   ]
+  },
+  {
+   "id": "strip-mall-fl-2026-12-01-10",
+   "analytics_id": "A-02597",
+   "rank": 10,
+   "submarket": "Lake Wales",
+   "profile": "Multi-Tenant Retail Center",
+   "price_band": "$13M-$14M",
+   "cap_label": "~8.20% cap",
+   "desc": "Multi-Tenant Retail Center in Lake Wales; ~8.20% cap, ~100.8K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: Multi-Tenant Retail Center, Lake Wales (~8.20% cap)",
+   "highlights": [
+    "Investor: ~11-13% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~100.8K sq ft",
+    "Class B",
+    "value-add / below-market rents"
+   ],
+   "inv_line": [
+    "~11-13% est. cash-on-cash (25% down, IO @ ~7%)"
+   ]
+  }
+ ]
+}

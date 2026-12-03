@@ -14,9 +14,12 @@
   <title>Luxury Buyer Representation, Palm Beach | SavingsRE</title>
   <meta name="description" content="Luxury buyer representation across Palm Beach and Broward — direct MLS access, $0 buyer's commission in most transactions. Get a custom search.">
   <link rel="canonical" href="https://savingsre.com/luxury-buyers.html">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-74db058f.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/montserrat-latin-a5ec5492.woff2" as="font" type="font/woff2" crossorigin>
+  <link href="/assets/css/fonts.css" rel="stylesheet">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/savingsre-icon-192_v01.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/css/site.css?v=20261015">
   <script defer src="assets/js/site.js?v=20261015"></script>
 <meta property="og:title" content="Luxury Buyer Representation | Palm Beach &amp; Broward | SavingsRE">
@@ -169,30 +172,30 @@
           onsubmit="return savingsreSubmitBuyer(this)">
       <div class="form-row">
         <div class="form-group">
-          <label>First Name</label>
-          <input type="text" name="entry.1278692118" required>
+          <label for="f-entry-1278692118">First Name</label>
+          <input id="f-entry-1278692118" type="text" name="entry.1278692118" required>
         </div>
         <div class="form-group">
-          <label>Last Name</label>
-          <input type="text" name="entry.1953954792" required>
+          <label for="f-entry-1953954792">Last Name</label>
+          <input id="f-entry-1953954792" type="text" name="entry.1953954792" required>
         </div>
       </div>
       <div class="form-group">
-        <label>Email</label>
-        <input type="email" name="emailAddress" required>
+        <label for="f-emailaddress">Email</label>
+        <input id="f-emailaddress" type="email" name="emailAddress" required>
       </div>
       <div class="form-group">
-        <label>Phone</label>
-        <input type="tel" name="entry.951643722">
+        <label for="f-entry-951643722">Phone</label>
+        <input id="f-entry-951643722" type="tel" name="entry.951643722">
       </div>
       <div class="form-row">
         <div class="form-group">
-          <label>Desired Area</label>
-          <input type="text" name="entry.856250213" placeholder="e.g. Boca Raton, Palm Beach, Delray Beach">
+          <label for="f-entry-856250213">Desired Area</label>
+          <input id="f-entry-856250213" type="text" name="entry.856250213" placeholder="e.g. Boca Raton, Palm Beach, Delray Beach">
         </div>
         <div class="form-group">
-          <label>Price Range</label>
-          <select name="entry.354279127">
+          <label for="f-entry-354279127">Price Range</label>
+          <select id="f-entry-354279127" name="entry.354279127">
             <option>400-600</option>
             <option>600-999</option>
             <option>1 million +</option>
@@ -201,8 +204,8 @@
       </div>
       <div class="form-row">
         <div class="form-group">
-          <label>Property Type</label>
-          <select name="entry.700768458">
+          <label for="f-entry-700768458">Property Type</label>
+          <select id="f-entry-700768458" name="entry.700768458">
             <option>Single Family</option>
             <option>Condo</option>
             <option>Townhouse</option>
@@ -211,8 +214,8 @@
           </select>
         </div>
         <div class="form-group">
-          <label>Timeline</label>
-          <select name="entry.1232145576">
+          <label for="f-entry-1232145576">Timeline</label>
+          <select id="f-entry-1232145576" name="entry.1232145576">
             <option>Right away</option>
             <option>Next couple months</option>
             <option>Longer term</option>
@@ -221,13 +224,13 @@
         </div>
       </div>
       <div class="form-group">
-        <label>Specific Requirements (Optional)</label>
+        <label for="lb_notes">Specific Requirements (Optional)</label>
         <textarea name="entry.75457957" id="lb_notes" placeholder="Communities of interest, must-haves, deal breakers, etc."></textarea>
       </div>
 
       <!-- Honeypot: off-screen; humans won't fill it, many bots will. No name = not submitted. -->
       <div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:0;overflow:hidden;" tabindex="-1">
-        <label>Company website</label>
+        <label for="lb_hp">Company website</label>
         <input type="text" id="lb_hp" autocomplete="off" tabindex="-1">
       </div>
       <!-- The Google Form REQUIRES entry.1001481582 and its spam-check question entry.1475019219 (3 + 4);
@@ -237,7 +240,7 @@
 
       <!-- Lightweight human check (no name attribute = not sent to Google) -->
       <div class="form-group" style="margin-top:0.25rem;">
-        <label>Quick check: what is <span id="lb_a">3</span> + <span id="lb_b">4</span>?</label>
+        <label for="lb_human">Quick check: what is <span id="lb_a">3</span> + <span id="lb_b">4</span>?</label>
         <input type="text" id="lb_human" inputmode="numeric" placeholder="Type the number" required style="max-width:160px;">
       </div>
       <label style="font-weight:400;text-transform:none;letter-spacing:0;color:var(--color-text);font-size:0.85rem;display:flex;gap:0.5rem;align-items:flex-start;margin-bottom:1rem;">
@@ -314,9 +317,9 @@
 <!-- BUYER REP TERMS (legal) -->
 <section style="padding:2.5rem 3rem;background:var(--color-bg);border-top:1px solid var(--color-border);border-bottom:1px solid var(--color-border);">
   <div style="max-width:900px;margin:0 auto;">
-    <p style="font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--color-primary);margin-bottom:0.75rem;font-weight:500;">Buyer Representation Terms</p>
+    <p style="font-size:0.75rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--color-primary);margin-bottom:0.75rem;font-weight:500;">Buyer Representation Terms</p>
     <p style="font-size:0.78rem;color:var(--color-text-muted);line-height:1.75;margin-bottom:0.75rem;">By receiving, reviewing, or responding to any property listing, search result, or real estate communication from William Spencer Seery Jr, PA, you acknowledge that an exclusive buyer representation relationship exists and that the terms of the Exclusive Buyer Representation Agreement govern our work together. This agreement covers all properties sent to you by any means — whether received before or after today.</p>
-    <p style="font-size:0.78rem;color:var(--color-text-muted);line-height:1.75;margin-bottom:0;">📄 <a href="https://bit.ly/buyer_rep_agreement" target="_blank" style="color:var(--color-primary);text-decoration:none;">Review the full Buyer Representation Agreement →</a> &nbsp;·&nbsp; William Spencer Seery Jr, PA · United Realty Group · FL #3333692 · <a href="mailto:bill@savingsre.com" style="color:var(--color-primary);text-decoration:none;">bill@savingsre.com</a> · (561) 220-0402</p>
+    <p style="font-size:0.78rem;color:var(--color-text-muted);line-height:1.75;margin-bottom:0;">📄 <a href="https://bit.ly/buyer_rep_agreement" target="_blank" style="color:var(--color-primary);text-decoration:underline;">Review the full Buyer Representation Agreement →</a> &nbsp;·&nbsp; William Spencer Seery Jr, PA · United Realty Group · FL #3333692 · <a href="mailto:bill@savingsre.com" style="color:var(--color-primary);text-decoration:underline;">bill@savingsre.com</a> · (561) 220-0402</p>
   </div>
 </section>
 

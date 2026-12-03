@@ -23,8 +23,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="twitter:title" content="Boca Raton Luxury Homes: Best Value per Sq Ft | SavingsRE">
 <meta name="twitter:description" content="Luxury listings in Boca Raton, Palm Beach and Broward ranked by price per square foot, refreshed weekly. Bill Seery, PA, United Realty Group.">
 <meta name="twitter:image" content="https://savingsre.com/assets/savingsre-og-default_v01.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/cormorant-garamond-latin-74db058f.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/montserrat-latin-a5ec5492.woff2" as="font" type="font/woff2" crossorigin>
+<link href="/assets/css/fonts.css" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/savingsre-icon-192_v01.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/css/site.css?v=20261015">
 <script defer src="/assets/js/site.js?v=20261015"></script>
 <style>
@@ -43,7 +47,7 @@ table.ti-tbl tbody tr:nth-child(even){background:#f8fafc;}
 .seltbl tbody tr:hover{background:#eef4ff;}
 .seltbl tbody tr.active{background:#e0ecff;box-shadow:inset 4px 0 0 #2563eb;}
 .seltbl .lbl{font-weight:600;color:#0f2b4c;}
-.seltbl .pill{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:999px;}
+.seltbl .pill{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;}
 .pill-mf{background:#e0ecff;color:#1e40af;} .pill-str{background:#dcfce7;color:#166534;} .pill-cur{background:#fef3c7;color:#92400e;}
 .seltbl .go{color:#2563eb;font-weight:600;}
 .seltbl tr.active .go{color:#0f2b4c;}
@@ -58,11 +62,18 @@ table.ti-tbl tbody tr:nth-child(even){background:#f8fafc;}
 .pos{color:#16a34a;font-weight:700;}
 .rk{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;background:#0f2b4c;color:#fff;border-radius:6px;font-weight:700;font-size:12px;}
 .addr{font-weight:600;color:#0f2b4c;}
-.cta-sm{color:#B8860B;font-weight:600;text-decoration:none;}
-.pdf-btn{display:inline-flex;align-items:center;gap:7px;background:#B8860B;color:#fff;font-size:13px;font-weight:600;text-decoration:none;padding:8px 14px;border-radius:8px;}
-.pdf-btn:hover{background:#a07908;}
+.cta-sm{color:#7a5a00;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;min-height:24px;min-width:24px;padding:4px 0;}
+/* Reserve room for the lists that load from JSON, so the page does not jump while they fill in
+   (layout shift). Sized to this page's usual list lengths; longer lists simply grow past it. */
+.tbl-wrap:has(.seltbl){min-height:180px;}
+.tbl-wrap:has(.restbl){min-height:940px;}
+.ti-controls{min-height:76px;}
+@media (max-width:820px){.ti-controls{min-height:128px;}}
+@media (max-width:480px){.ti-controls{min-height:170px;}}
+.pdf-btn{display:inline-flex;align-items:center;gap:7px;background:#8a6500;color:#fff;font-size:13px;font-weight:600;text-decoration:none;padding:8px 14px;border-radius:8px;}
+.pdf-btn:hover{background:#6f5100;}
 .ti-meta{font-size:12.5px;color:#64748b;margin:12px 2px 0;}
-.ti-ft{margin-top:14px;font-size:11.5px;color:#94a3b8;line-height:1.6;border-top:1px solid #e2e8f0;padding-top:14px;}
+.ti-ft{margin-top:14px;font-size:12px;color:#64748b;line-height:1.6;border-top:1px solid #e2e8f0;padding-top:14px;}
 .ti-empty{padding:26px;text-align:center;color:#64748b;}
 /* property highlights sub-row */
 .hl-row td{border-top:0;padding-top:0;}
@@ -167,7 +178,7 @@ table.ti-tbl tbody tr:nth-child(even){background:#f8fafc;}
 <p class="lead">Pick a segment below and the results populate instantly — the best-value luxury listings by price per square foot, across oceanfront, intracoastal, and country-club. Each with a browsable week-by-week archive. Photos referenced from IDX-permitted sources; exact address & financials shared with qualified buyers on request.</p>
 
 <div class="ti-h2">1 · Select a list</div>
-<div class="tbl-wrap">
+<div class="tbl-wrap" tabindex="0" role="region" aria-label="Data table (scrolls sideways)">
 <table class="ti-tbl seltbl">
 <thead><tr><th>List</th><th>Category</th><th>Size</th><th>Updated</th><th></th></tr></thead>
 <tbody id="seg-rows"><tr><td colspan="5" class="ti-empty">Loading lists…</td></tr></tbody>
@@ -184,7 +195,7 @@ table.ti-tbl tbody tr:nth-child(even){background:#f8fafc;}
 </label>
 </div>
 </div>
-<div class="tbl-wrap">
+<div class="tbl-wrap" tabindex="0" role="region" aria-label="Data table (scrolls sideways)">
 <table class="ti-tbl restbl">
 <thead id="res-head"></thead>
 <tbody id="res-rows"><tr><td class="ti-empty">Choose a list to see this period's ranked results.</td></tr></tbody>

@@ -18,12 +18,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://savingsre.com/market/">
 <meta property="og:image" content="https://savingsre.com/assets/savingsre-og-default_v01.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/cormorant-garamond-latin-74db058f.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/montserrat-latin-a5ec5492.woff2" as="font" type="font/woff2" crossorigin>
+<link href="/assets/css/fonts.css" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/savingsre-icon-192_v01.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
   :root{
-    --navy:#11294a; --gold:#b8860b; --blue:#285aaa; --slate:#334155;
+    --navy:#11294a; --gold:#d4a017; --gold-ink:#7a5a00; --blue:#285aaa; --slate:#334155;
     --muted:#64748b; --border:#e0e6ee; --bg:#f7f9fc; --card:#ffffff;
     --green:#0f7b4a; --red:#b4232a;
     --serif:Georgia,'Times New Roman',serif;
@@ -44,7 +47,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     letter-spacing:.15em;color:#2563EB;text-decoration:none;display:flex;align-items:center;gap:.15em}
   #site-header .logo span{color:#1e293b;font-weight:400}
   #site-header .nav-links{display:flex;align-items:center;gap:0}
-  #site-header .nav-links a{color:#64748b;text-decoration:none;font-size:.72rem;letter-spacing:.12em;
+  #site-header .nav-links a{color:#64748b;text-decoration:none;font-size:0.75rem;letter-spacing:.12em;
     text-transform:uppercase;font-weight:400;padding:.5rem 1.1rem;transition:color 180ms cubic-bezier(.16,1,.3,1)}
   #site-header .nav-links a:hover{color:#2563EB}
   #site-header .nav-links a.active{color:#2563EB}
@@ -67,11 +70,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   /* HERO */
   .hero{background:linear-gradient(135deg,var(--navy) 0%,#0b1c33 100%);color:#fff;
     padding:72px 22px 40px;text-align:center;border-bottom:3px solid var(--gold)}
-  .hero .eyebrow{font-size:.7rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+  .hero .eyebrow{font-size:0.75rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
   .hero h1{font-family:var(--serif);font-size:2rem;font-weight:700;margin-bottom:8px}
   .hero h1 em{color:var(--gold);font-style:italic}
   .hero p{color:#c7d2e2;font-size:.95rem;max-width:720px;margin:0 auto}
-  .hero .updated{margin-top:14px;font-size:.72rem;letter-spacing:1px;text-transform:uppercase;color:#9fb0c8}
+  .hero .updated{margin-top:14px;font-size:0.75rem;letter-spacing:1px;text-transform:uppercase;color:#9fb0c8}
   .hero .updated .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:middle}
 
   .wrap{max-width:1180px;margin:0 auto;padding:26px 20px}
@@ -79,17 +82,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   /* SECTION HEAD */
   .sec-head{font-family:var(--serif);font-size:1.3rem;color:var(--navy);font-weight:700;
     margin:6px 0 4px;display:flex;align-items:baseline;gap:10px}
-  .sec-head .tag{font-family:var(--sans);font-size:.62rem;font-weight:700;letter-spacing:1px;
-    text-transform:uppercase;color:var(--gold);border:1px solid var(--gold);border-radius:100px;padding:2px 9px}
+  .sec-head .tag{font-family:var(--sans);font-size:0.75rem;font-weight:700;letter-spacing:1px;
+    text-transform:uppercase;color:var(--gold-ink);border:1px solid var(--gold-ink);border-radius:100px;padding:2px 9px}
   .sec-sub{color:var(--muted);font-size:.82rem;margin-bottom:16px}
 
   /* METRIC CARDS */
   .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-bottom:14px}
   .card{background:var(--card);border:1px solid var(--border);border-top:3px solid var(--gold);
     border-radius:8px;padding:14px 16px}
-  .card .label{font-size:.68rem;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);margin-bottom:6px}
+  .card .label{font-size:0.75rem;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);margin-bottom:6px}
   .card .value{font-family:var(--serif);font-size:1.5rem;font-weight:700;color:var(--navy)}
-  .card .sub{font-size:.72rem;color:var(--slate);margin-top:3px}
+  .card .sub{font-size:0.75rem;color:var(--slate);margin-top:3px}
   .up{color:var(--green)} .down{color:var(--red)}
 
   /* CTA button */
@@ -103,13 +106,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   /* TABLE */
   .tbl-wrap{background:var(--card);border:1px solid var(--border);border-radius:8px;overflow-x:auto;margin-bottom:14px}
   table{width:100%;border-collapse:collapse;font-size:.82rem;min-width:520px}
-  th{background:var(--navy);color:#fff;text-align:left;padding:9px 12px;font-size:.68rem;
+  th{background:var(--navy);color:#fff;text-align:left;padding:9px 12px;font-size:0.75rem;
     text-transform:uppercase;letter-spacing:.5px;font-weight:600}
   td{padding:9px 12px;border-top:1px solid var(--border);color:var(--slate)}
   tr:nth-child(even) td{background:#fbfcfe}
-  .note{font-size:.72rem;color:var(--muted);font-style:italic;margin:2px 0 22px}
+  .note{font-size:0.75rem;color:var(--muted);font-style:italic;margin:2px 0 22px}
 
   .grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .grid2>*{min-width:0} /* lets wide tables scroll inside their box instead of widening the page on phones */
   @media(max-width:760px){.grid2{grid-template-columns:1fr}}
 
   .highlights{list-style:none;margin:2px 0 22px}
@@ -125,12 +129,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     border-radius:6px;background:#fff;color:var(--slate);outline:none}
   .search input:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(40,90,170,.12)}
   .filters{display:flex;gap:6px;flex-wrap:wrap}
-  .fbtn{font-size:.7rem;text-transform:uppercase;letter-spacing:.5px;padding:8px 13px;
+  .fbtn{font-size:0.75rem;text-transform:uppercase;letter-spacing:.5px;padding:8px 13px;
     border:1px solid var(--border);border-radius:6px;background:#fff;color:var(--slate);cursor:pointer;transition:.2s}
   .fbtn:hover{border-color:var(--blue);color:var(--navy)}
   .fbtn.active{background:var(--navy);border-color:var(--navy);color:#fff}
-  .stats{font-size:.72rem;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);margin-bottom:14px}
-  .stats b{color:var(--gold)}
+  .stats{font-size:0.75rem;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);margin-bottom:14px}
+  .stats b{color:var(--gold-ink)}
 
   /* NEWS CARDS */
   .feed{display:flex;flex-direction:column;gap:10px}
@@ -139,8 +143,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .item:hover{border-color:var(--blue);box-shadow:0 2px 10px rgba(17,41,74,.06)}
   .item.high{border-left:3px solid var(--gold)}
   .item-left{flex-shrink:0;width:150px}
-  .item-date{font-size:.68rem;color:var(--muted);white-space:nowrap}
-  .cat{display:inline-block;margin-top:5px;font-size:.6rem;font-weight:700;text-transform:uppercase;
+  .item-date{font-size:0.75rem;color:var(--muted);white-space:nowrap}
+  .cat{display:inline-block;margin-top:5px;font-size:0.75rem;font-weight:700;text-transform:uppercase;
     letter-spacing:.3px;padding:2px 8px;border-radius:100px;white-space:nowrap}
   .cat-luxury{background:#f5edd8;color:#8a6608;border:1px solid #e4d19a}
   .cat-commercial\/cre{background:#dde7f4;color:#1f477e;border:1px solid #b6cae4}
@@ -153,9 +157,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .item-title a{color:var(--navy)}
   .item-sum{font-size:.8rem;color:var(--slate);margin-top:4px;line-height:1.5}
   .item-right{flex-shrink:0;text-align:right;width:130px}
-  .badge{display:inline-block;font-size:.55rem;font-weight:700;letter-spacing:.5px;color:var(--gold);
-    border:1px solid var(--gold);border-radius:3px;padding:1px 6px;margin-bottom:5px}
-  .src{font-size:.66rem;color:var(--muted);display:block}
+  .badge{display:inline-block;font-size:0.75rem;font-weight:700;letter-spacing:.5px;color:var(--gold-ink);
+    border:1px solid var(--gold-ink);border-radius:3px;padding:1px 6px;margin-bottom:5px}
+  .src{font-size:0.75rem;color:var(--muted);display:block}
   .empty{text-align:center;padding:40px;color:var(--muted)}
 
   @media(max-width:680px){
@@ -169,7 +173,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   footer{background:var(--navy);color:#c7d2e2;font-size:.78rem;padding:26px 22px;margin-top:30px;line-height:1.6}
   footer .fwrap{max-width:1180px;margin:0 auto}
   footer a{color:#9fc0f0}
-  .legal{font-size:.72rem;color:#8ea1bd;border-top:1px solid rgba(255,255,255,.12);margin-top:14px;padding-top:14px}
+  .legal{font-size:0.75rem;color:#8ea1bd;border-top:1px solid rgba(255,255,255,.12);margin-top:14px;padding-top:14px}
 </style>
 <link rel="canonical" href="https://savingsre.com/market/">
 <meta name="twitter:card" content="summary_large_image">
@@ -247,7 +251,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="eyebrow">South Florida &middot; Luxury &amp; Commercial &middot; Curated Weekly</div>
   <h1>Market <em>Intel</em></h1>
   <p>Live market data, mortgage &amp; insurance trends, and curated news across South Florida and statewide luxury and commercial real estate.</p>
-  <div class="updated"><span class="dot"></span><span id="updatedLine">Updated November 25, 2026</span></div>
+  <div class="updated"><span class="dot"></span><span id="updatedLine">Updated December 2, 2026</span></div>
 </header>
 
 <div class="wrap">
@@ -258,7 +262,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <div class="cards" id="luxCards"></div>
 
-  <div class="tbl-wrap">
+  <div class="tbl-wrap" tabindex="0" role="region" aria-label="Market data table (scrolls sideways)">
     <table id="resTable"><thead></thead><tbody></tbody></table>
   </div>
   <div class="note" id="resNote"></div>
@@ -266,7 +270,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="grid2">
     <div>
       <div class="sec-head" style="font-size:1.05rem">Commercial &amp; Multifamily</div>
-      <div class="tbl-wrap">
+      <div class="tbl-wrap" tabindex="0" role="region" aria-label="Market data table (scrolls sideways)">
         <table id="creTable"><thead></thead><tbody></tbody></table>
       </div>
     </div>
@@ -277,7 +281,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 
   <!-- RATES + INSURANCE -->
-  <div class="sec-head" style="margin-top:8px">Mortgage Rates <span class="tag">as of <span id="ratesDate">Nov 25, 2026</span></span></div>
+  <div class="sec-head" style="margin-top:8px">Mortgage Rates <span class="tag">as of <span id="ratesDate">Dec 1, 2026</span></span></div>
   <div class="cards" id="ratesCards"></div>
 
   <div class="sec-head" style="margin-top:14px">FL Coastal Insurance <span class="tag" id="insTrend">Improving</span></div>
@@ -337,7 +341,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   /* ===== EMBEDDED DATA (mirror of market_data.json + news_data.json) ===== */
   var MARKET = {
-    meta:{updated:"2026-11-25", period:"Single-family & condo county medians — October 2026 (MIAMI REALTORS + RWorld county reports; Florida Realtors statewide)."},
+    meta:{updated:"2026-12-02", period:"Single-family & condo county medians — October 2026 (MIAMI REALTORS + RWorld county reports; Florida Realtors statewide)."},
     residential:{
       columns:["Area","SF Median","SF YoY","Condo Median","Closed Sales YoY","Homes for Sale YoY"],
       rows:[
@@ -370,9 +374,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         "West Palm Beach office pipeline ~3.3M SF (~700K SF under construction)."
       ]
     },
-    rates:{date:"Nov 25, 2026",cards:[
-      {label:"30-Yr Fixed (conforming)",value:"7.26%",sub:"daily lender avg Nov 25; Freddie Mac PMMS 7.21% for the wk of 11/25, down from 7.28%"},
-      {label:"30-Yr Jumbo",value:"7.40%",sub:"daily jumbo avg Nov 25"},
+    rates:{date:"Dec 1, 2026",cards:[
+      {label:"30-Yr Fixed (conforming)",value:"7.41%",sub:"daily lender avg Dec 1, up from 7.31%; Freddie Mac PMMS 7.21% for the wk of 11/25 (next print 12/3)"},
+      {label:"30-Yr Jumbo",value:"7.45%",sub:"daily jumbo avg Dec 1"},
       {label:"Jumbo loan threshold",value:"$832,750",sub:"2026 FHFA baseline (most areas)"}
     ]},
     insurance:{trend:"Improving / stabilizing",cards:[
@@ -383,6 +387,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     ],note:"Coastal properties, older homes, and condos may see less relief than standard inland single-family homes."}
   };
   var NEWS = [
+    {id:272,date:"2026-12-01",title:"OKO, Cain launch sales at 32-unit OLIN Palm Beach, from $15M",summary:"OKO Group and Cain International launched sales for OLIN Palm Beach, 32 units in three five-story buildings at 2720 and 2730 South Ocean Boulevard, with pricing from $15 million. Described as the island's first new-construction condo in 20 years, it is designed by OMA, with Corcoran Sunshine leading sales. The developers bought the 5-acre lake-to-ocean site in 2022 with a $105M MSD Capital loan.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/12/01/oko-group-cain-launch-sales-for-palm-beach-condos/",category:"Luxury",importance:"high"},
+    {id:271,date:"2026-12-01",title:"Gatsby Florida lands $100M BHI refi for 800 Brickell office and 1-acre garage site",summary:"Gatsby Florida secured a $100 million senior loan from Bank Hapoalim's U.S. branch (BHI) to refinance the 15-story, 220,000-SF office building at 800 Brickell Avenue and the adjacent 1-acre garage site. Gatsby paid $125.5 million for the property in 2019. The garage lot is entitled for an up-to-80-story mixed-use project of more than 1.2M SF. It follows RFR's $101M refi of 100 Biscayne Blvd last month.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/12/01/gatsby-florida-nabs-brickell-offices-refi-from-bhi/",category:"Commercial/CRE",importance:"medium"},
+    {id:270,date:"2026-11-30",title:"Sedano's buys 98K-SF Naranja Lakes plaza for $16.2M ($165/SF)",summary:"Sedano's Supermarkets CEO's LLC paid $16.2 million, about $165 per SF, for the 98,470-SF Shops of Naranja Lakes at 27359 South Dixie Highway, anchored by rival Fresco y Más. Longpoint Partners paid $11.7M in 2020, a 38% gain. Grocers buying their plazas is a growing trend; a JLL survey found 81% of investors want grocery-anchored retail.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/11/30/sedanos-supermarkets-buys-homestead-retail-plaza/",category:"Commercial/CRE",importance:"low"},
+    {id:269,date:"2026-11-30",title:"Group P6 lands $140M RXR loan for 363-unit Live Local project in Aventura",summary:"Group P6 secured a $140 million construction loan from RXR for Spoke Aventura, a 21-story, 363-unit building at 2600 NE 203rd Street in Miami-Dade, with 146 units set aside for households earning up to 120% of area median income. Completion is expected in 2028. P6 bought the 1.4-acre site for $16.1M in 2024 and expanded the plan from 210 apartments.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/11/30/scott-rechlers-rxr-loans-140m-for-live-local-act-project/",category:"Development",importance:"medium"},
+    {id:268,date:"2026-11-30",title:"Tishman Speyer pays $59.4M ($225K/unit) for 264-unit Dania Pointe rentals",summary:"Tishman Speyer bought the ground lease on the 264-unit, eight-story building at 121 North Compass Way in Dania Pointe from Meyers Group for $59.4 million, or $225,000 per apartment, using a $42M JPMorgan Chase loan. The building is 94% leased, with rents of $2,345 to $3,815. It is the firm's second regional multifamily buy in about a year, despite a softer market.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/11/30/meyers-group-sells-dania-beach-rentals-to-tishman-speyer/",category:"Multifamily",importance:"medium"},
+    {id:267,date:"2026-11-28",title:"JV lands $96M CIBC construction loan for 404-unit Lutea at Mainstreet, Coconut Creek",summary:"A five-developer joint venture (13th Floor Investments, Rockpoint, Rosemurgy Properties, Giles Capital Group, Schmier Property Group) secured a $96 million construction loan from CIBC Bank USA for Lutea at Mainstreet, a five-story, 404-unit apartment project in Coconut Creek. It is the first rental phase of the $1B Mainstreet master plan, which the group bought 170 acres of for $68M last year. Groundbreaking is expected next month, with completion slated for late 2028.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/11/27/joint-ventures-secures-96-million-loan-for-coconut-creek-apartments/",category:"Multifamily",importance:"medium"},
+    {id:266,date:"2026-11-26",title:"Miami OKs Rosso, Vadia's $2B Midtown Park: 924 units, 28-story condo tower",summary:"Miami commissioners approved a major use special permit for the $2 billion Midtown Park project at 3055 North Miami Avenue, allowing 924 residential units, 120,000 SF of retail, 60,000 SF of office and a padel club on 2 acres of parks. The first tower, a 28-story, 280-unit condo with Proper Hospitality, starts in the low $600,000s with completion slated for 2029. Walmart sold the site for $26.4M in 2019.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/11/26/miami-approves-rosso-and-vadias-midtown-park-mixed-use-project/",category:"Development",importance:"high"},
+    {id:265,date:"2026-11-25",title:"Blackstone sells Pompano Beach Amazon warehouse for $55.9M ($225/SF)",summary:"A Blackstone-linked Link Logistics entity sold the 248,700 SF warehouse at 2800 N. Andrews Ave. to IP Capital Partners for $55.9M, or $225/SF, up from $39.7M in 2017. Reinsurance Group of America provided a $34M mortgage. The Amazon-leased property is the latest Blackstone Broward industrial exit; Colliers put Broward warehouse rents at $17.9/SF triple net in Q3.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/11/25/blackstone-sells-pompano-warehouse-to-ip-capital-partners/",category:"Commercial/CRE",importance:"medium"},
     {id:264,date:"2026-11-25",title:"Sunset Islands mansion sells off market for $34.5M, double its 2024 price",summary:"A 6,370 SF waterfront home at 1401 West 22nd Street in Miami Beach sold off market to Sunset Grove Holdings LLC for $34.5M. The trust, created by Ripple CEO Brad Garlinghouse, paid $16.6M in September 2024 while the home was under construction. The six-bedroom house sits on 0.3 acre overlooking Biscayne Bay.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/11/25/brad-garlinghouse-sells-sunset-islands-home/",category:"Luxury",importance:"medium"},
     {id:263,date:"2026-11-25",title:"Robert Posner pays $76.1M ($8,087/SF) for Palm Beach spec mansion at 7 Ocean Lane",summary:"NewDay USA CEO Robert Posner bought the 9,410 SF oceanfront spec home at 7 Ocean Lane from a Sabatello Cos.-linked entity for $76.1M, or $8,087/SF. The five-bedroom home on 0.5 acre went under contract in July at $88.4M and last sold for $39M in 2022. It was TRD's priciest South Florida residential sale for Nov. 24.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/data/miami/2026/top-deals-robert-posner-buys-palm-beach-spec-home-for-76m/",category:"Luxury",importance:"high"},
     {id:262,date:"2026-11-25",title:"Cardone Capital fund closes ~$480M on 1,545 Blackstone apartments in Tampa, Fort Lauderdale",summary:"Aventura-based Cardone Capital's $300M distressed fund bought three Blackstone multifamily assets totaling 1,545 units: Cortland Bowery (608) and Cortland Westshore (587) in Tampa, and the 350-unit Flagler Village in Fort Lauderdale, for about $480M. A Fannie Mae loan under $300M carries a 5.52% fixed rate, five-year term. The Flagler Village piece included about 1,000 Bitcoin. TRD calls it the state's top known rentals deal this year.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/11/25/blackstone-sells-rentals-portfolio-to-cardone-capital/",category:"Multifamily",importance:"high"},
@@ -390,15 +402,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     {id:260,date:"2026-11-24",title:"BH Group, Terra plan two 30-story condo towers, 218 units, on West Palm waterfront",summary:"Terra and BH Group filed plans for two 30-story towers at 2085 North Flagler Drive with 218 condo units and 5,160 SF of retail on 1.54 acres, under contract from Jeff Greene, who paid $1.5M in 2014. Skidmore, Owings & Merrill is architect. The developers offer nearly $6M toward Currie Park and road and seawall improvements for added height.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/11/24/bh-group-terra-plan-30-story-condos-on-west-palm-waterfront/",category:"Development",importance:"medium"},
     {id:259,date:"2026-11-23",title:"Core pays $35.4M ($480/SF) for Fort Lauderdale's Gateway Shopping District",summary:"Miami-based Core bought the 73,760 SF, 11-building Gateway Shopping District at 1900 E. Sunrise Blvd from several individual owners for $35.4M, about $480/SF. The center is nearly 90% occupied. Cushman & Wakefield data show Broward retail investment sales reached $422.6M in Q3, $832M year to date.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/11/23/core-buys-fort-lauderdale-gateway-shopping-district-for-35m/",category:"Commercial/CRE",importance:"medium"},
     {id:258,date:"2026-11-23",title:"Fuel exec pays record $43.4M for Tahiti Beach mansion in Coral Gables",summary:"Chris Clementi, who leads AEG Fuels, paid $43.4M for the 8,300 SF waterfront estate at 10 Tahiti Beach Island Road, a neighborhood record. Neil Flanzraich bought it in 2000 for $3.5M. No mortgage was recorded, so the deal was likely all cash. The prior Tahiti Beach record was $32M, paid earlier this year for 12 Tahiti Beach Island Road.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/11/23/fuel-supplier-ceo-buys-tahiti-beach-mansion-in-coral-gables/",category:"Luxury",importance:"high"},
-    {id:257,date:"2026-11-23",title:"Namdar lands $345M SCALE Lending loan for 1,008-unit Brickell rental tower",summary:"Namdar Group closed a $345M floating-rate construction loan from SCALE Lending (Slate Property Group) and bought the 1-acre site at 250 and 296 SW 7th St for $40M. The 42-story tower will have 1,008 units, about 405 below-market under the Live Local Act, plus 2,600 SF of retail. Construction starts next year with completion expected in late 2028 or early 2029. Walker & Dunlop arranged the 30-month loan.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/11/23/namdar-group-nabs-345m-construction-loan-for-miami-tower/",category:"Multifamily",importance:"high"},
-    {id:256,date:"2026-11-20",title:"Corendon buys two South Beach hotels for $31.6M from Blue Suede Hospitality",summary:"Dutch operator Corendon Hotels & Resorts paid just under $16 million for the 79-room Beach Plaza Hotel at 1401 Collins Ave., which sold for $26.5 million in 2023. It also paid $15.6 million for the 75-key former Blue Moon Hotel at 944 Collins Ave., which sold for $16.6 million in 2024. Both sellers took losses.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/data/miami/2026/corendon-hotels-resorts-buys-miami-hotels-for-31-6m/",category:"Commercial/CRE",importance:"medium"},
-    {id:255,date:"2026-11-20",title:"Deerfield Beach approves JBL's 736-apartment Rivertowne Square redevelopment",summary:"Deerfield Beach commissioners unanimously approved rezoning, site plan and development agreement for JBL Asset Management's redevelopment of the 13-acre Rivertowne Square. Two eight-story buildings would add 736 apartments, 106 restricted to households up to 120% of AMI, plus 24,000 SF of ground-floor retail. JBL bought the center for $18.7 million in 2022; phase one starts next year and finishes in 2029.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/11/20/jbl-approved-for-deerfield-beach-shopping-center-redo/",category:"Development",importance:"medium"},
-    {id:254,date:"2026-11-20",title:"Eastwind pays $12.6M for 18-acre Westlake site; 360-unit first rental complex",summary:"Minto Communities USA sold an 18-acre Westlake parcel to Eastwind Development for $12.6 million, about $700,000 per acre. Eastwind plans Avery at Westlake, a 360-unit community in eight buildings, approved by the city council Aug. 4. It would be the first apartment complex in the Palm Beach County city.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/11/20/minto-sells-westlake-apartment-site-to-eastwind-development/",category:"Multifamily",importance:"medium"},
-    {id:253,date:"2026-11-20",title:"Galium Capital buys half-empty Sunrise office at $32.9M, 36% below 2018 price",summary:"Galium Capital paid $32.9 million, about $142.6/SF, for the 230,700-SF Sawgrass Pointe I at 1000 Sawgrass Corporate Parkway in Sunrise. The six-story building last traded for $51.1 million in 2018 and was about 55% occupied at the latest sale. Galium is pursuing value-add suburban office plays as downtown and coastal boutique offices lease at record rents.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/11/20/galium-capital-buys-sawgrass-office-building-for-33-million/",category:"Commercial/CRE",importance:"medium"},
-    {id:252,date:"2026-11-20",title:"Citizens CEO Tim Cerio to step down in January; policy count at 216,447",summary:"Tim Cerio told staff he will leave Florida Citizens Property Insurance Corp. in January to return to the private sector, after nearly four years as president and CEO. No successor has been named, and he is working with the Board of Governors on a transition plan. Citizens had 216,447 policies in force at the end of October, versus a peak of more than 1.4 million in September 2023.",source:"Insurance Journal",sourceUrl:"https://www.insurancejournal.com/news/southeast/2026/11/20/893311.htm",category:"Policy/Insurance",importance:"high"},
-    {id:251,date:"2026-11-19",title:"Soffer's Fontainebleau plans $300M Margaritaville Casino in Hallandale Beach",summary:"Fontainebleau Development will redevelop The Big Easy Casino at 831 N. Federal Highway into a Margaritaville-branded casino, opening in the first half of 2028. Bloomberg reported the cost at $300 million. Plans call for a 165,380-SF casino, a four-story garage and 34,340 SF of restaurants. Soffer paid $12.5 million for the property in 2018.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/11/19/jeff-soffers-fontainebleau-bets-on-margaritaville-casino/",category:"Development",importance:"medium"},
-    {id:250,date:"2026-11-19",title:"Y Group pitches $1B hotel and condo project on Pembroke Pines golf course",summary:"Y Group has filed plans to redevelop a 19.4-acre site at 110 Grand Palms Drive in Pembroke Pines with a $1B project: an 11-story, 445-room hotel and three condo buildings with 286 residences, including 16 villas. The golf course would stay at 27 holes. The developer has a contract to buy the site, and the build could take five to seven years.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/11/19/y-group-pitches-1-billion-broward-hotel-and-condo-project/",category:"Development",importance:"medium"},
-    {id:249,date:"2026-11-19",title:"Freddie Mac 30-yr rate jumps 17 bps to 7.28%; MND daily index at 7.45%",summary:"Freddie Mac's weekly 30-year fixed average rose to 7.28% on Nov. 19 from 7.11% the prior week, a 0.17-point increase. Mortgage News Daily's 30-year fixed index stood at 7.45% as of 11/19 and its 30-year jumbo at 7.50%; the 52-week range for the 30-year fixed is 5.99% to 7.61%. Rising rates are weighing on South Florida buyers and financing costs.",source:"Freddie Mac",sourceUrl:"https://www.freddiemac.com/pmms",category:"Market Data",importance:"medium"}
+    {id:257,date:"2026-11-23",title:"Namdar lands $345M SCALE Lending loan for 1,008-unit Brickell rental tower",summary:"Namdar Group closed a $345M floating-rate construction loan from SCALE Lending (Slate Property Group) and bought the 1-acre site at 250 and 296 SW 7th St for $40M. The 42-story tower will have 1,008 units, about 405 below-market under the Live Local Act, plus 2,600 SF of retail. Construction starts next year with completion expected in late 2028 or early 2029. Walker & Dunlop arranged the 30-month loan.",source:"The Real Deal",sourceUrl:"https://therealdeal.com/miami/2026/11/23/namdar-group-nabs-345m-construction-loan-for-miami-tower/",category:"Multifamily",importance:"high"}
   ];
 
   /* ===== HELPERS ===== */

@@ -13,8 +13,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>List Your Luxury Home for 1.5% | SavingsRE</title>
 <meta name="description" content="List your Palm Beach or Broward County luxury home for 1.5% and keep more of your equity. Full MLS exposure, professional marketing, free home valuation.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/cormorant-garamond-latin-74db058f.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/montserrat-latin-a5ec5492.woff2" as="font" type="font/woff2" crossorigin>
+<link href="/assets/css/fonts.css" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/savingsre-icon-192_v01.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/css/site.css?v=20261015">
 <script defer src="assets/js/site.js?v=20261015"></script>
 <link rel="canonical" href="https://savingsre.com/luxury-listings.html">
@@ -131,30 +135,30 @@
             onsubmit="return savingsreSubmitValuation(this)">
         <div class="form-row">
           <div class="form-group">
-            <label>First Name</label>
-            <input type="text" name="entry.1470335293" required>
+            <label for="f-entry-1470335293">First Name</label>
+            <input id="f-entry-1470335293" type="text" name="entry.1470335293" required>
           </div>
           <div class="form-group">
-            <label>Last Name</label>
-            <input type="text" name="entry.1191344265" required>
+            <label for="f-entry-1191344265">Last Name</label>
+            <input id="f-entry-1191344265" type="text" name="entry.1191344265" required>
           </div>
         </div>
         <div class="form-group">
-          <label>Email</label>
-          <input type="email" name="emailAddress" required>
+          <label for="f-emailaddress">Email</label>
+          <input id="f-emailaddress" type="email" name="emailAddress" required>
         </div>
         <div class="form-group">
-          <label>Phone</label>
-          <input type="tel" name="entry.951643722" required>
+          <label for="f-entry-951643722">Phone</label>
+          <input id="f-entry-951643722" type="tel" name="entry.951643722" required>
         </div>
         <div class="form-group">
-          <label>Property Address</label>
-          <input type="text" name="entry.856250213" placeholder="Street, City, ZIP" required>
+          <label for="f-entry-856250213">Property Address</label>
+          <input id="f-entry-856250213" type="text" name="entry.856250213" placeholder="Street, City, ZIP" required>
         </div>
         <div class="form-row">
           <div class="form-group">
-            <label>Property Type</label>
-            <select name="entry.1508827474">
+            <label for="f-entry-1508827474">Property Type</label>
+            <select id="f-entry-1508827474" name="entry.1508827474">
               <option>Single Family</option>
               <option>Condominium</option>
               <option>Townhome</option>
@@ -163,8 +167,11 @@
             </select>
           </div>
           <div class="form-group">
-            <label>Estimated Value</label>
-            <select name="entry.354279127">
+            <label for="f-entry-354279127">Estimated Value</label>
+            <select id="f-entry-354279127" name="entry.354279127">
+              <option>Under $300K</option>
+              <option>$300K – $500K</option>
+              <option>$500K – $750K</option>
               <option>$750K – $1M</option>
               <option>$1M – $2M</option>
               <option>$2M – $5M</option>
@@ -174,8 +181,8 @@
           </div>
         </div>
         <div class="form-group">
-          <label>Notes (optional)</label>
-          <textarea name="entry.75457957" placeholder="Timeline, special features, questions..."></textarea>
+          <label for="f-entry-75457957">Notes (optional)</label>
+          <textarea id="f-entry-75457957" name="entry.75457957" placeholder="Timeline, special features, questions..."></textarea>
         </div>
         <button type="submit" class="form-submit">Get My Free Valuation →</button>
         <p class="form-trust">100% confidential. No obligation. Response within 48 hours.</p>
@@ -235,7 +242,7 @@
         <tr><td class="price-col">$10,000,000</td><td class="traditional">$300,000</td><td>$150,000</td><td class="savings-col">$150,000</td></tr>
       </tbody>
     </table>
-    <p style="font-size:0.78rem;color:#a0a5b0;font-style:italic;margin-top:1rem;line-height:1.7;">Note: Listing commission of 1.5% is paid to SavingsRE. A separate buyer-agent commission may also be paid by the seller depending on transaction structure and is fully negotiable. All commission rates are negotiable and not set by law.</p>
+    <p style="font-size:0.78rem;color:#64748b;font-style:italic;margin-top:1rem;line-height:1.7;">Note: Listing commission of 1.5% is paid to SavingsRE. A separate buyer-agent commission may also be paid by the seller depending on transaction structure and is fully negotiable. All commission rates are negotiable and not set by law.</p>
   </div>
 </section>
 
