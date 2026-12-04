@@ -1,5 +1,75 @@
 [
   {
+    "id": 279,
+    "date": "2026-12-03",
+    "title": "Fortune International lands $50M pre-development loan for Ora by Casa Tua in Brickell",
+    "summary": "Fortune International Group secured a $50M pre-development loan for the Ora by Casa Tua tower at 1210 Brickell Avenue, with Banesco and Pacific National Bank as lenders. The article notes Fortune's $817M Faena-branded construction loan, described as Florida's biggest construction loan.",
+    "source": "Commercial Observer",
+    "sourceUrl": "https://commercialobserver.com/2026/12/fortune-international-ora-casa-tua-brickell-miami/",
+    "category": "Development",
+    "importance": "low"
+  },
+  {
+    "id": 278,
+    "date": "2026-12-03",
+    "title": "S3 Capital lends $125M for Sabet Properties' 33-story 1600 Edgewater in Miami",
+    "summary": "S3 Capital provided a $125M construction loan for Sabet Properties' 33-story 1600 Edgewater in Miami's Arts & Entertainment district. Construction has been underway since August, with completion expected by summer 2029.",
+    "source": "Commercial Observer",
+    "sourceUrl": "https://commercialobserver.com/2026/12/s3-capital-sabet-properties-1600-edgewater/",
+    "category": "Development",
+    "importance": "medium"
+  },
+  {
+    "id": 277,
+    "date": "2026-12-03",
+    "title": "Riviera Beach approves Turnberry's 54-unit, 200-foot Singer Island condo",
+    "summary": "Riviera Beach's council voted 4-1 to approve a text amendment and site plan letting Turnberry build a 54-unit, 200-foot condo at 3930 North Ocean Drive, over a two-story parking pedestal with 121 spaces. The amendment relaxes setbacks in exchange for a minimum $100,000 payment to the city's parks fund. Turnberry paid $265,450 for the 3.3-acre site in 2019.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/miami/2026/12/03/turnberry-wins-approval-for-condo-on-singer-island/",
+    "category": "Development",
+    "importance": "medium"
+  },
+  {
+    "id": 276,
+    "date": "2026-12-03",
+    "title": "Miami's 15,400-unit rental pipeline ranks sixth nationally, Yardi finds",
+    "summary": "A Yardi analysis finds nearly 15,400 apartments under construction in Miami through 2030, the sixth-biggest pipeline in the U.S. and the largest among midsized cities. That equals 13% of the city's roughly 118,000-unit inventory. Florida has nearly 150K units underway, second only to Texas. South Florida only recently emerged from a three-year oversupply.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/miami/2026/12/03/miamis-rental-pipeline-ranks-6th-nationwide/",
+    "category": "Multifamily",
+    "importance": "medium"
+  },
+  {
+    "id": 275,
+    "date": "2026-12-03",
+    "title": "Nick Valenti sells non-waterfront Palm Beach home at 150 Clarke Ave for $49.9M",
+    "summary": "Restaurateur Nick Valenti and his wife sold their 9,260-SF, five-bedroom house at 150 Clarke Avenue off-market for $49.9M, about $5,400 per SF, to an entity named for the address. They paid $14.1M in 2016, a more than threefold gain. The 1930s home sits on a 0.78-acre double lot. Brown Harris Stevens brought the buyer.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/miami/2026/12/03/restauranteur-nick-valenti-sells-palm-beach-mansion/",
+    "category": "Luxury",
+    "importance": "medium"
+  },
+  {
+    "id": 274,
+    "date": "2026-12-03",
+    "title": "Joel Glazer pays $68M ($8,680/SF) for oceanfront Palm Beach house at 5 Via Los Incas",
+    "summary": "Tampa Bay Buccaneers co-owner Joel Glazer bought the 7,800-SF, six-bedroom waterfront house at 5 Via Los Incas for $68M, about $8,680 per SF, from the Finneran Family Foundation. The 1980-built home sits on 0.67 acres with 125 feet of Atlantic frontage; Finneran paid $17M in 2007. It follows the $75M Baum estate sale on South Ocean Boulevard this week.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/miami/2026/12/03/tampa-bay-bucs-owner-joel-glazer-buys-palm-beach-mansion/",
+    "category": "Luxury",
+    "importance": "high"
+  },
+  {
+    "id": 273,
+    "date": "2026-12-02",
+    "title": "Hotel AKA West Palm hits market with expected $150M price ($697,674/key)",
+    "summary": "Electra America Hospitality Group is marketing the 215-room, 124,680-SF Hotel AKA West Palm at 695 South Olive Avenue through Eastdil Secured Savills, with an expected deal value of $150M. That works out to $697,674 per key and $1,203 per SF. It is offered without a brand or management agreement. Electra paid $84M in 2022.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/miami/2026/12/02/hotel-aka-west-palm-up-for-sale/",
+    "category": "Commercial/CRE",
+    "importance": "high"
+  },
+  {
     "id": 272,
     "date": "2026-12-01",
     "title": "OKO, Cain launch sales at 32-unit OLIN Palm Beach, from $15M",
@@ -88,75 +158,5 @@
     "sourceUrl": "https://therealdeal.com/miami/2026/11/25/brad-garlinghouse-sells-sunset-islands-home/",
     "category": "Luxury",
     "importance": "medium"
-  },
-  {
-    "id": 263,
-    "date": "2026-11-25",
-    "title": "Robert Posner pays $76.1M ($8,087/SF) for Palm Beach spec mansion at 7 Ocean Lane",
-    "summary": "NewDay USA CEO Robert Posner bought the 9,410 SF oceanfront spec home at 7 Ocean Lane from a Sabatello Cos.-linked entity for $76.1M, or $8,087/SF. The five-bedroom home on 0.5 acre went under contract in July at $88.4M and last sold for $39M in 2022. It was TRD's priciest South Florida residential sale for Nov. 24.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/data/miami/2026/top-deals-robert-posner-buys-palm-beach-spec-home-for-76m/",
-    "category": "Luxury",
-    "importance": "high"
-  },
-  {
-    "id": 262,
-    "date": "2026-11-25",
-    "title": "Cardone Capital fund closes ~$480M on 1,545 Blackstone apartments in Tampa, Fort Lauderdale",
-    "summary": "Aventura-based Cardone Capital's $300M distressed fund bought three Blackstone multifamily assets totaling 1,545 units: Cortland Bowery (608) and Cortland Westshore (587) in Tampa, and the 350-unit Flagler Village in Fort Lauderdale, for about $480M. A Fannie Mae loan under $300M carries a 5.52% fixed rate, five-year term. The Flagler Village piece included about 1,000 Bitcoin. TRD calls it the state's top known rentals deal this year.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/miami/2026/11/25/blackstone-sells-rentals-portfolio-to-cardone-capital/",
-    "category": "Multifamily",
-    "importance": "high"
-  },
-  {
-    "id": 261,
-    "date": "2026-11-24",
-    "title": "Trump Group takes majority of Casablanca Miami Beach condo-hotel buyout group",
-    "summary": "Jules and Eddie Trump's Trump Group acquired majority ownership of the group buying out the 357-unit Casablanca condo-hotel at 6345 Collins Avenue, Miami Beach, and plans to operate a hotel. The association votes on condo termination in December. Holdout owners have pending lawsuits against the association. It is the firm's first significant South Florida investment since Acqualina.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/miami/2026/11/24/trump-group-takes-over-casablanca-miami-beach-condo-buyout/",
-    "category": "Development",
-    "importance": "medium"
-  },
-  {
-    "id": 260,
-    "date": "2026-11-24",
-    "title": "BH Group, Terra plan two 30-story condo towers, 218 units, on West Palm waterfront",
-    "summary": "Terra and BH Group filed plans for two 30-story towers at 2085 North Flagler Drive with 218 condo units and 5,160 SF of retail on 1.54 acres, under contract from Jeff Greene, who paid $1.5M in 2014. Skidmore, Owings & Merrill is architect. The developers offer nearly $6M toward Currie Park and road and seawall improvements for added height.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/miami/2026/11/24/bh-group-terra-plan-30-story-condos-on-west-palm-waterfront/",
-    "category": "Development",
-    "importance": "medium"
-  },
-  {
-    "id": 259,
-    "date": "2026-11-23",
-    "title": "Core pays $35.4M ($480/SF) for Fort Lauderdale's Gateway Shopping District",
-    "summary": "Miami-based Core bought the 73,760 SF, 11-building Gateway Shopping District at 1900 E. Sunrise Blvd from several individual owners for $35.4M, about $480/SF. The center is nearly 90% occupied. Cushman & Wakefield data show Broward retail investment sales reached $422.6M in Q3, $832M year to date.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/miami/2026/11/23/core-buys-fort-lauderdale-gateway-shopping-district-for-35m/",
-    "category": "Commercial/CRE",
-    "importance": "medium"
-  },
-  {
-    "id": 258,
-    "date": "2026-11-23",
-    "title": "Fuel exec pays record $43.4M for Tahiti Beach mansion in Coral Gables",
-    "summary": "Chris Clementi, who leads AEG Fuels, paid $43.4M for the 8,300 SF waterfront estate at 10 Tahiti Beach Island Road, a neighborhood record. Neil Flanzraich bought it in 2000 for $3.5M. No mortgage was recorded, so the deal was likely all cash. The prior Tahiti Beach record was $32M, paid earlier this year for 12 Tahiti Beach Island Road.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/miami/2026/11/23/fuel-supplier-ceo-buys-tahiti-beach-mansion-in-coral-gables/",
-    "category": "Luxury",
-    "importance": "high"
-  },
-  {
-    "id": 257,
-    "date": "2026-11-23",
-    "title": "Namdar lands $345M SCALE Lending loan for 1,008-unit Brickell rental tower",
-    "summary": "Namdar Group closed a $345M floating-rate construction loan from SCALE Lending (Slate Property Group) and bought the 1-acre site at 250 and 296 SW 7th St for $40M. The 42-story tower will have 1,008 units, about 405 below-market under the Live Local Act, plus 2,600 SF of retail. Construction starts next year with completion expected in late 2028 or early 2029. Walker & Dunlop arranged the 30-month loan.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/miami/2026/11/23/namdar-group-nabs-345m-construction-loan-for-miami-tower/",
-    "category": "Multifamily",
-    "importance": "high"
   }
 ]
