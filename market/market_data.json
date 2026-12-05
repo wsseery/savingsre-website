@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-04",
-    "period": "Residential through October 2026; rates as of December 3, 2026",
+    "updated": "2026-12-05",
+    "period": "Residential through October 2026; rates as of December 4, 2026",
     "coverage": "SE Florida (Miami-Dade, Broward, Palm Beach, Martin, St. Lucie) + statewide FL",
     "disclaimer": "Figures compiled from public market reports (Florida Realtors, MIAMI Realtors, CBRE, Freddie Mac, FL OIR) and are informational only - not investment, tax, or financial advice. Deemed reliable but not guaranteed.",
     "note_source": "County residential metrics are pulled monthly from the MIAMI REALTORS + RWorld county statistics releases (miamirealtors.com, MIAMI MLS + BeachesMLS), published ~the 16th-17th for the prior month; the statewide row comes from the Florida Realtors Monthly Market Summary (floridarealtors.org/newsroom/market-data). Note: as of September 2026 the Florida Realtors county report generator requires member login, so the public MIAMI REALTORS county releases are the county source. This replaced the RAPB-GFLR ShowingTime MMI as the residential source on 2026-07-23."
@@ -129,17 +129,17 @@
     ]
   },
   "rates": {
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "cards": [
       {
         "label": "30-Yr Fixed (conforming)",
-        "value": "7.44%",
-        "sub": "daily lender avg Dec 3, down 0.01% on the day; Freddie Mac PMMS 7.21% for the wk of 12/3, unchanged (next print 12/10)"
+        "value": "7.37%",
+        "sub": "daily lender avg Dec 4, down 0.07% on the day; Freddie Mac PMMS 7.21% for the wk of 12/3, unchanged (next print 12/10)"
       },
       {
         "label": "30-Yr Jumbo",
-        "value": "7.45%",
-        "sub": "daily jumbo avg Dec 3, unchanged on the day"
+        "value": "7.42%",
+        "sub": "daily jumbo avg Dec 4, down 0.03% on the day"
       },
       {
         "label": "Jumbo loan threshold",

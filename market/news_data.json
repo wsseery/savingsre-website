@@ -1,5 +1,25 @@
 [
   {
+    "id": 281,
+    "date": "2026-12-04",
+    "title": "Canada Global lands $90M refi on Aventura Corporate Center after Flow asset swap",
+    "summary": "Bank Hapoalim provided a three-year, $90 million refinancing for the 251,770-SF Aventura Corporate Center, which closed Nov. 4. A day earlier, Adam Neumann's Flow swapped its Aventura interests for Canada Global's stake in the 15.9-acre Biscayne 85 site near El Portal, with no cash exchanged. Aventura plans for two 32-story towers with 720 apartments continue without the Flow brand.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/miami/2026/12/04/adam-neumanns-flow-canada-global-swap-projects/",
+    "category": "Commercial/CRE",
+    "importance": "medium"
+  },
+  {
+    "id": 280,
+    "date": "2026-12-04",
+    "title": "Ted Baum estate on Palm Beach's Billionaires Row sells for full ask, $75M ($7,497/SF)",
+    "summary": "A Delaware-registered entity bought the Palm Beach waterfront estate at 1409 South Ocean Boulevard for its full $75 million asking price, about $7,497 per square foot. The 10,000-SF house sits on a 1.4-acre lot on the island's Billionaires Row. TV mogul Theodore Baum and his wife, Ruth, paid $7 million for the property in 2000.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/data/miami/2026/tv-mogul-ted-baums-palm-beach-home-sells-for-75-million/",
+    "category": "Luxury",
+    "importance": "high"
+  },
+  {
     "id": 279,
     "date": "2026-12-03",
     "title": "Fortune International lands $50M pre-development loan for Ora by Casa Tua in Brickell",
@@ -138,25 +158,5 @@
     "sourceUrl": "https://therealdeal.com/miami/2026/11/26/miami-approves-rosso-and-vadias-midtown-park-mixed-use-project/",
     "category": "Development",
     "importance": "high"
-  },
-  {
-    "id": 265,
-    "date": "2026-11-25",
-    "title": "Blackstone sells Pompano Beach Amazon warehouse for $55.9M ($225/SF)",
-    "summary": "A Blackstone-linked Link Logistics entity sold the 248,700 SF warehouse at 2800 N. Andrews Ave. to IP Capital Partners for $55.9M, or $225/SF, up from $39.7M in 2017. Reinsurance Group of America provided a $34M mortgage. The Amazon-leased property is the latest Blackstone Broward industrial exit; Colliers put Broward warehouse rents at $17.9/SF triple net in Q3.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/miami/2026/11/25/blackstone-sells-pompano-warehouse-to-ip-capital-partners/",
-    "category": "Commercial/CRE",
-    "importance": "medium"
-  },
-  {
-    "id": 264,
-    "date": "2026-11-25",
-    "title": "Sunset Islands mansion sells off market for $34.5M, double its 2024 price",
-    "summary": "A 6,370 SF waterfront home at 1401 West 22nd Street in Miami Beach sold off market to Sunset Grove Holdings LLC for $34.5M. The trust, created by Ripple CEO Brad Garlinghouse, paid $16.6M in September 2024 while the home was under construction. The six-bedroom house sits on 0.3 acre overlooking Biscayne Bay.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/miami/2026/11/25/brad-garlinghouse-sells-sunset-islands-home/",
-    "category": "Luxury",
-    "importance": "medium"
   }
 ]

@@ -1,11 +1,33 @@
 {
   "meta": {
     "created": "2026-07-06",
-    "updated": "2026-12-04",
+    "updated": "2026-12-05",
     "note": "Archive of items rotated off the live market/news_data.json 16-item list. Weekly refresh APPENDS dropped items here (newest first) - never delete. Same item schema as news_data.json. Not rendered on the site; kept for content reuse, history, and a future archive/search section.",
-    "count": 257
+    "count": 259
   },
   "items": [
+    {
+      "id": 265,
+      "date": "2026-11-25",
+      "title": "Blackstone sells Pompano Beach Amazon warehouse for $55.9M ($225/SF)",
+      "summary": "A Blackstone-linked Link Logistics entity sold the 248,700 SF warehouse at 2800 N. Andrews Ave. to IP Capital Partners for $55.9M, or $225/SF, up from $39.7M in 2017. Reinsurance Group of America provided a $34M mortgage. The Amazon-leased property is the latest Blackstone Broward industrial exit; Colliers put Broward warehouse rents at $17.9/SF triple net in Q3.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/11/25/blackstone-sells-pompano-warehouse-to-ip-capital-partners/",
+      "category": "Commercial/CRE",
+      "importance": "medium",
+      "archivedOn": "2026-12-05"
+    },
+    {
+      "id": 264,
+      "date": "2026-11-25",
+      "title": "Sunset Islands mansion sells off market for $34.5M, double its 2024 price",
+      "summary": "A 6,370 SF waterfront home at 1401 West 22nd Street in Miami Beach sold off market to Sunset Grove Holdings LLC for $34.5M. The trust, created by Ripple CEO Brad Garlinghouse, paid $16.6M in September 2024 while the home was under construction. The six-bedroom house sits on 0.3 acre overlooking Biscayne Bay.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/11/25/brad-garlinghouse-sells-sunset-islands-home/",
+      "category": "Luxury",
+      "importance": "medium",
+      "archivedOn": "2026-12-05"
+    },
     {
       "id": 263,
       "date": "2026-11-25",
