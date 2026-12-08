@@ -1,0 +1,197 @@
+{
+ "segment": "large-statewide",
+ "collection": "curated",
+ "template": "curated-generic",
+ "label": "Larger Investments — 40+ Units",
+ "tagline": "Top 10 · Florida statewide · 40+ unit apartment communities · ranked by scale",
+ "search_name": "Crexi (FL pull)",
+ "generated": "2026-12-08",
+ "pdf": "pdf/large-statewide__2026-12-08.pdf",
+ "expires": "2027-01-07",
+ "total_results": 10,
+ "metric_label": "Unit count",
+ "methodology": "Crexi Florida pull 2026-12-08 from the signed-in Crexi search (Florida/county/city location, property-type, price, unit and cap-rate filters, cap-rate sort) with each shortlisted listing's detail page read for Sub Type, units, square footage, class and NOI. Florida statewide apartment communities of 40+ units, ranked by scale. Development sites, land and acreage plays, mixed-use/office, RV and short-term-rental conversions, sub-$40K/unit offerings, duplicate part-listings and listings with unreliable unit counts excluded; unpriced offerings shown as Price on request. This run: 174 Florida listings of 40+ units; the 50 largest (150+ units) were screened and 11 qualified.",
+ "items": [
+  {
+   "id": "large-statewide-2026-12-08-01",
+   "analytics_id": "A-02700",
+   "rank": 1,
+   "submarket": "Miami Gardens",
+   "profile": "491-Unit Apartment Community",
+   "price_band": "Price on request",
+   "cap_label": "491 units",
+   "desc": "491-Unit Apartment Community in Miami Gardens; ~6.00% cap, 491 units, ~336.5K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 491-Unit Apartment Community, Miami Gardens (491 units)",
+   "highlights": [
+    "Investor: ~2-4% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~336.5K sq ft",
+    "Class B",
+    "Opportunity Zone",
+    "value-add / below-market rents"
+   ],
+   "inv_line": [
+    "~2-4% est. cash-on-cash (25% down, IO @ ~7%)",
+    "Opportunity Zone"
+   ]
+  },
+  {
+   "id": "large-statewide-2026-12-08-02",
+   "analytics_id": "A-02701",
+   "rank": 2,
+   "submarket": "Jacksonville",
+   "profile": "360-Unit Apartment Community",
+   "price_band": "Price on request",
+   "cap_label": "360 units",
+   "desc": "360-Unit Apartment Community in Jacksonville; 360 units, ~306.1K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 360-Unit Apartment Community, Jacksonville (360 units)",
+   "highlights": [
+    "~306.1K sq ft"
+   ],
+   "inv_line": []
+  },
+  {
+   "id": "large-statewide-2026-12-08-03",
+   "analytics_id": "A-02702",
+   "rank": 3,
+   "submarket": "Pine Hills",
+   "profile": "330-Unit Apartment Community",
+   "price_band": "$54M-$56M",
+   "cap_label": "330 units",
+   "desc": "330-Unit Apartment Community in Pine Hills; ~6.57% cap, 330 units, ~256.7K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 330-Unit Apartment Community, Pine Hills (330 units)",
+   "highlights": [
+    "Investor: ~4-6% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~256.7K sq ft",
+    "Class C",
+    "value-add / below-market rents"
+   ],
+   "inv_line": [
+    "~4-6% est. cash-on-cash (25% down, IO @ ~7%)"
+   ]
+  },
+  {
+   "id": "large-statewide-2026-12-08-04",
+   "analytics_id": "A-02703",
+   "rank": 4,
+   "submarket": "Ocala",
+   "profile": "240-Unit Apartment Community",
+   "price_band": "Price on request",
+   "cap_label": "240 units",
+   "desc": "240-Unit Apartment Community in Ocala; 240 units, ~600.0K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 240-Unit Apartment Community, Ocala (240 units)",
+   "highlights": [
+    "~600.0K sq ft",
+    "Class A"
+   ],
+   "inv_line": []
+  },
+  {
+   "id": "large-statewide-2026-12-08-05",
+   "analytics_id": "A-02704",
+   "rank": 5,
+   "submarket": "Tallahassee",
+   "profile": "200-Unit Apartment Community",
+   "price_band": "$28M-$30M",
+   "cap_label": "200 units",
+   "desc": "200-Unit Apartment Community in Tallahassee; ~8.06% cap, 200 units, ~200.6K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 200-Unit Apartment Community, Tallahassee (200 units)",
+   "highlights": [
+    "Investor: ~10-12% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~200.6K sq ft",
+    "Class B"
+   ],
+   "inv_line": [
+    "~10-12% est. cash-on-cash (25% down, IO @ ~7%)"
+   ]
+  },
+  {
+   "id": "large-statewide-2026-12-08-06",
+   "analytics_id": "A-02705",
+   "rank": 6,
+   "submarket": "Lauderhill",
+   "profile": "192-Unit Apartment Community",
+   "price_band": "$44M-$46M",
+   "cap_label": "192 units",
+   "desc": "192-Unit Apartment Community in Lauderhill; ~5.85% cap, 192 units, ~179.2K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 192-Unit Apartment Community, Lauderhill (192 units)",
+   "highlights": [
+    "Investor: ~1-3% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~179.2K sq ft",
+    "Class B"
+   ],
+   "inv_line": [
+    "~1-3% est. cash-on-cash (25% down, IO @ ~7%)"
+   ]
+  },
+  {
+   "id": "large-statewide-2026-12-08-07",
+   "analytics_id": "A-02706",
+   "rank": 7,
+   "submarket": "Naples",
+   "profile": "188-Unit Apartment Community",
+   "price_band": "Price on request",
+   "cap_label": "188 units",
+   "desc": "188-Unit Apartment Community in Naples; 188 units, ~86.9K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 188-Unit Apartment Community, Naples (188 units)",
+   "highlights": [
+    "~86.9K sq ft",
+    "value-add / below-market rents"
+   ],
+   "inv_line": []
+  },
+  {
+   "id": "large-statewide-2026-12-08-08",
+   "analytics_id": "A-02707",
+   "rank": 8,
+   "submarket": "Orlando",
+   "profile": "165-Unit Apartment Community",
+   "price_band": "$20M-$21M",
+   "cap_label": "165 units",
+   "desc": "165-Unit Apartment Community in Orlando; 165 units, ~92.6K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 165-Unit Apartment Community, Orlando (165 units)",
+   "highlights": [
+    "~92.6K sq ft",
+    "Class C",
+    "Opportunity Zone",
+    "value-add / below-market rents"
+   ],
+   "inv_line": [
+    "Opportunity Zone"
+   ]
+  },
+  {
+   "id": "large-statewide-2026-12-08-09",
+   "analytics_id": "A-02708",
+   "rank": 9,
+   "submarket": "Bradenton",
+   "profile": "152-Unit Apartment Community",
+   "price_band": "$28M-$30M",
+   "cap_label": "152 units",
+   "desc": "152-Unit Apartment Community in Bradenton; 152 units, ~151.2K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 152-Unit Apartment Community, Bradenton (152 units)",
+   "highlights": [
+    "~151.2K sq ft",
+    "Class B",
+    "value-add / below-market rents"
+   ],
+   "inv_line": []
+  },
+  {
+   "id": "large-statewide-2026-12-08-10",
+   "analytics_id": "A-02709",
+   "rank": 10,
+   "submarket": "Hialeah",
+   "profile": "151-Unit Apartment Community",
+   "price_band": "Price on request",
+   "cap_label": "151 units",
+   "desc": "151-Unit Apartment Community in Hialeah; 151 units, ~90.0K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 151-Unit Apartment Community, Hialeah (151 units)",
+   "highlights": [
+    "~90.0K sq ft",
+    "Class A",
+    "value-add / below-market rents"
+   ],
+   "inv_line": []
+  }
+ ]
+}
