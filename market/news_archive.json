@@ -1,11 +1,55 @@
 {
   "meta": {
     "created": "2026-07-06",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "note": "Archive of items rotated off the live market/news_data.json 16-item list. Weekly refresh APPENDS dropped items here (newest first) - never delete. Same item schema as news_data.json. Not rendered on the site; kept for content reuse, history, and a future archive/search section.",
-    "count": 259
+    "count": 263
   },
   "items": [
+    {
+      "id": 269,
+      "date": "2026-11-30",
+      "title": "Group P6 lands $140M RXR loan for 363-unit Live Local project in Aventura",
+      "summary": "Group P6 secured a $140 million construction loan from RXR for Spoke Aventura, a 21-story, 363-unit building at 2600 NE 203rd Street in Miami-Dade, with 146 units set aside for households earning up to 120% of area median income. Completion is expected in 2028. P6 bought the 1.4-acre site for $16.1M in 2024 and expanded the plan from 210 apartments.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/11/30/scott-rechlers-rxr-loans-140m-for-live-local-act-project/",
+      "category": "Development",
+      "importance": "medium",
+      "archivedOn": "2026-12-07"
+    },
+    {
+      "id": 268,
+      "date": "2026-11-30",
+      "title": "Tishman Speyer pays $59.4M ($225K/unit) for 264-unit Dania Pointe rentals",
+      "summary": "Tishman Speyer bought the ground lease on the 264-unit, eight-story building at 121 North Compass Way in Dania Pointe from Meyers Group for $59.4 million, or $225,000 per apartment, using a $42M JPMorgan Chase loan. The building is 94% leased, with rents of $2,345 to $3,815. It is the firm's second regional multifamily buy in about a year, despite a softer market.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/11/30/meyers-group-sells-dania-beach-rentals-to-tishman-speyer/",
+      "category": "Multifamily",
+      "importance": "medium",
+      "archivedOn": "2026-12-07"
+    },
+    {
+      "id": 267,
+      "date": "2026-11-28",
+      "title": "JV lands $96M CIBC construction loan for 404-unit Lutea at Mainstreet, Coconut Creek",
+      "summary": "A five-developer joint venture (13th Floor Investments, Rockpoint, Rosemurgy Properties, Giles Capital Group, Schmier Property Group) secured a $96 million construction loan from CIBC Bank USA for Lutea at Mainstreet, a five-story, 404-unit apartment project in Coconut Creek. It is the first rental phase of the $1B Mainstreet master plan, which the group bought 170 acres of for $68M last year. Groundbreaking is expected next month, with completion slated for late 2028.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/11/27/joint-ventures-secures-96-million-loan-for-coconut-creek-apartments/",
+      "category": "Multifamily",
+      "importance": "medium",
+      "archivedOn": "2026-12-07"
+    },
+    {
+      "id": 266,
+      "date": "2026-11-26",
+      "title": "Miami OKs Rosso, Vadia's $2B Midtown Park: 924 units, 28-story condo tower",
+      "summary": "Miami commissioners approved a major use special permit for the $2 billion Midtown Park project at 3055 North Miami Avenue, allowing 924 residential units, 120,000 SF of retail, 60,000 SF of office and a padel club on 2 acres of parks. The first tower, a 28-story, 280-unit condo with Proper Hospitality, starts in the low $600,000s with completion slated for 2029. Walmart sold the site for $26.4M in 2019.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/11/26/miami-approves-rosso-and-vadias-midtown-park-mixed-use-project/",
+      "category": "Development",
+      "importance": "high",
+      "archivedOn": "2026-12-07"
+    },
     {
       "id": 265,
       "date": "2026-11-25",
