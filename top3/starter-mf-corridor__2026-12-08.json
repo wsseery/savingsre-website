@@ -1,0 +1,155 @@
+{
+ "segment": "starter-mf-corridor",
+ "collection": "curated",
+ "template": "curated-generic",
+ "label": "Starter Multifamily — Coastal Corridor",
+ "tagline": "Top 8 · Delray Beach to Fort Lauderdale corridor · $800K-$2M · 2-9 units · ranked by lowest price per unit",
+ "search_name": "Crexi (FL pull)",
+ "generated": "2026-12-08",
+ "pdf": "pdf/starter-mf-corridor__2026-12-08.pdf",
+ "expires": "2027-01-07",
+ "total_results": 8,
+ "metric_label": "Price per unit",
+ "methodology": "Crexi Florida pull 2026-12-08 from the signed-in Crexi search (Florida/county/city location, property-type, price, unit and cap-rate filters, cap-rate sort) with each shortlisted listing's detail page read for Sub Type, units, square footage, class and NOI. Delray Beach to Fort Lauderdale corridor (incl. Boynton, Hollywood/Hallandale), $800K-$2M, 2-9 existing units, ranked by LOWEST price per unit. Aimed at smaller and first-time investors. Listings with unreliable unit counts excluded. This run: 64 qualifying corridor listings; the 8 lowest price-per-unit shown.",
+ "items": [
+  {
+   "id": "starter-mf-corridor-2026-12-08-01",
+   "analytics_id": "A-02772",
+   "rank": 1,
+   "submarket": "Fort Lauderdale",
+   "profile": "7-Unit Multifamily",
+   "price_band": "$500K-$1M",
+   "cap_label": "~$124K/unit",
+   "desc": "7-Unit Multifamily in Fort Lauderdale; 7 units, ~2.8K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 7-Unit Multifamily, Fort Lauderdale (~$124K/unit)",
+   "highlights": [
+    "~2.8K sq ft",
+    "value-add / below-market rents"
+   ],
+   "inv_line": []
+  },
+  {
+   "id": "starter-mf-corridor-2026-12-08-02",
+   "analytics_id": "A-02773",
+   "rank": 2,
+   "submarket": "Fort Lauderdale",
+   "profile": "8-Unit Multifamily",
+   "price_band": "$1M-$1.5M",
+   "cap_label": "~$156K/unit",
+   "desc": "8-Unit Multifamily in Fort Lauderdale; 8 units. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 8-Unit Multifamily, Fort Lauderdale (~$156K/unit)",
+   "highlights": [
+    "Opportunity Zone"
+   ],
+   "inv_line": [
+    "Opportunity Zone"
+   ]
+  },
+  {
+   "id": "starter-mf-corridor-2026-12-08-03",
+   "analytics_id": "A-02774",
+   "rank": 3,
+   "submarket": "Dania Beach",
+   "profile": "6-Unit Multifamily",
+   "price_band": "$500K-$1M",
+   "cap_label": "~$158K/unit",
+   "desc": "6-Unit Multifamily in Dania Beach; 6 units, ~3.4K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 6-Unit Multifamily, Dania Beach (~$158K/unit)",
+   "highlights": [
+    "~3.4K sq ft"
+   ],
+   "inv_line": []
+  },
+  {
+   "id": "starter-mf-corridor-2026-12-08-04",
+   "analytics_id": "A-02775",
+   "rank": 4,
+   "submarket": "Hallandale Beach",
+   "profile": "6-Unit Multifamily",
+   "price_band": "$500K-$1M",
+   "cap_label": "~$159K/unit",
+   "desc": "6-Unit Multifamily in Hallandale Beach; ~4.00% cap, 6 units, ~2.3K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 6-Unit Multifamily, Hallandale Beach (~$159K/unit)",
+   "highlights": [
+    "Investor: Levered spread thin at ~7% debt (rate-sensitive)",
+    "~2.3K sq ft",
+    "Opportunity Zone",
+    "value-add / below-market rents"
+   ],
+   "inv_line": [
+    "Levered spread thin at ~7% debt (rate-sensitive)",
+    "Opportunity Zone"
+   ]
+  },
+  {
+   "id": "starter-mf-corridor-2026-12-08-05",
+   "analytics_id": "A-02776",
+   "rank": 5,
+   "submarket": "Hollywood",
+   "profile": "5-Unit Multifamily",
+   "price_band": "$500K-$1M",
+   "cap_label": "~$164K/unit",
+   "desc": "5-Unit Multifamily in Hollywood; ~7.16% cap, 5 units, ~2.9K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 5-Unit Multifamily, Hollywood (~$164K/unit)",
+   "highlights": [
+    "Investor: ~7-9% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~2.9K sq ft",
+    "Class C",
+    "value-add / below-market rents"
+   ],
+   "inv_line": [
+    "~7-9% est. cash-on-cash (25% down, IO @ ~7%)"
+   ]
+  },
+  {
+   "id": "starter-mf-corridor-2026-12-08-06",
+   "analytics_id": "A-02777",
+   "rank": 6,
+   "submarket": "Hallandale Beach",
+   "profile": "9-Unit Multifamily",
+   "price_band": "$1.5M-$2M",
+   "cap_label": "~$172K/unit",
+   "desc": "9-Unit Multifamily in Hallandale Beach; 9 units, ~3.4K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 9-Unit Multifamily, Hallandale Beach (~$172K/unit)",
+   "highlights": [
+    "~3.4K sq ft",
+    "value-add / below-market rents"
+   ],
+   "inv_line": []
+  },
+  {
+   "id": "starter-mf-corridor-2026-12-08-07",
+   "analytics_id": "A-02778",
+   "rank": 7,
+   "submarket": "Hollywood",
+   "profile": "9-Unit Multifamily",
+   "price_band": "$1.5M-$2M",
+   "cap_label": "~$177K/unit",
+   "desc": "9-Unit Multifamily in Hollywood; 9 units, ~4.4K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 9-Unit Multifamily, Hollywood (~$177K/unit)",
+   "highlights": [
+    "~4.4K sq ft"
+   ],
+   "inv_line": []
+  },
+  {
+   "id": "starter-mf-corridor-2026-12-08-08",
+   "analytics_id": "A-02779",
+   "rank": 8,
+   "submarket": "Hollywood",
+   "profile": "8-Unit Multifamily",
+   "price_band": "$1M-$1.5M",
+   "cap_label": "~$178K/unit",
+   "desc": "8-Unit Multifamily in Hollywood; ~5.30% cap, 8 units, ~3.8K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 8-Unit Multifamily, Hollywood (~$178K/unit)",
+   "highlights": [
+    "Investor: Levered spread thin at ~7% debt (rate-sensitive)",
+    "~3.8K sq ft",
+    "Class C"
+   ],
+   "inv_line": [
+    "Levered spread thin at ~7% debt (rate-sensitive)"
+   ]
+  }
+ ]
+}

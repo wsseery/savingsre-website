@@ -1,0 +1,177 @@
+{
+ "segment": "intracoastal-value",
+ "collection": "luxury",
+ "template": "luxury-value",
+ "label": "Intracoastal — Best Value by $/sqft",
+ "tagline": "Lowest $/sqft intracoastal luxury · SE Florida",
+ "search_name": "WSS-LUX-Intracoastal",
+ "generated": "2026-12-08",
+ "pdf": "pdf/intracoastal-value__2026-12-08.pdf",
+ "expires": "2027-01-07",
+ "total_results": 10,
+ "metric_label": "$/sqft",
+ "methodology": "Live Beaches MLS pull 2026-12-08 (WSS-LUX-Intracoastal), Florida only, ranked by LOWEST price per square foot (best value) from the first 100 of 261 results. Disguised: area + beds/baths + $/sqft band + price band public; exact address & photos on request.",
+ "items": [
+  {
+   "id": "intracoastal-value-2026-12-08-01",
+   "analytics_id": "A-02658",
+   "rank": 1,
+   "submarket": "Fort Pierce",
+   "profile": "8bd / 5ba — Intracoastal Residence",
+   "price_band": "$2.5M-$3M",
+   "cap_label": "~$400/sqft",
+   "thumb_url": "",
+   "desc": "Intracoastal Residence in Fort Pierce; ~$400/sqft. Exact address, photos & financials on request.",
+   "inquiry_subject": "Inquiry: Fort Pierce Intracoastal Residence (~$400/sqft)",
+   "highlights": [
+    "~7.4K sq ft · built 2000s",
+    "Lowest price/sqft in this list"
+   ]
+  },
+  {
+   "id": "intracoastal-value-2026-12-08-02",
+   "analytics_id": "A-02659",
+   "rank": 2,
+   "submarket": "Palm Coast",
+   "profile": "4bd / 4ba — Intracoastal Residence",
+   "price_band": "$1.5M-$2M",
+   "cap_label": "~$400/sqft",
+   "thumb_url": "",
+   "desc": "Intracoastal Residence in Palm Coast; ~$400/sqft. Exact address, photos & financials on request.",
+   "inquiry_subject": "Inquiry: Palm Coast Intracoastal Residence (~$400/sqft)",
+   "highlights": [
+    "~4.7K sq ft · built 1990s",
+    "#2 best value by price/sqft"
+   ]
+  },
+  {
+   "id": "intracoastal-value-2026-12-08-03",
+   "analytics_id": "A-02660",
+   "rank": 3,
+   "submarket": "Palm Coast",
+   "profile": "3bd / 3ba — Intracoastal Residence",
+   "price_band": "$1.5M-$2M",
+   "cap_label": "~$450/sqft",
+   "thumb_url": "",
+   "desc": "Intracoastal Residence in Palm Coast; ~$450/sqft. Exact address, photos & financials on request.",
+   "inquiry_subject": "Inquiry: Palm Coast Intracoastal Residence (~$450/sqft)",
+   "highlights": [
+    "~4.2K sq ft · built 2020s",
+    "#3 best value by price/sqft",
+    "new listing"
+   ]
+  },
+  {
+   "id": "intracoastal-value-2026-12-08-04",
+   "analytics_id": "A-02661",
+   "rank": 4,
+   "submarket": "Fort Pierce",
+   "profile": "4bd / 4ba — Intracoastal Residence",
+   "price_band": "$1.5M-$2M",
+   "cap_label": "~$475/sqft",
+   "thumb_url": "",
+   "desc": "Intracoastal Residence in Fort Pierce; ~$475/sqft. Exact address, photos & financials on request.",
+   "inquiry_subject": "Inquiry: Fort Pierce Intracoastal Residence (~$475/sqft)",
+   "highlights": [
+    "~3.7K sq ft · built 1980s",
+    "#4 best value by price/sqft"
+   ]
+  },
+  {
+   "id": "intracoastal-value-2026-12-08-05",
+   "analytics_id": "A-02662",
+   "rank": 5,
+   "submarket": "Fort Lauderdale",
+   "profile": "3bd / 4ba — Intracoastal Condo",
+   "price_band": "$1.5M-$2M",
+   "cap_label": "~$475/sqft",
+   "thumb_url": "",
+   "desc": "Intracoastal Condo in Fort Lauderdale; ~$475/sqft. Exact address, photos & financials on request.",
+   "inquiry_subject": "Inquiry: Fort Lauderdale Intracoastal Condo (~$475/sqft)",
+   "highlights": [
+    "~3.2K sq ft · built 2000s",
+    "#5 best value by price/sqft"
+   ]
+  },
+  {
+   "id": "intracoastal-value-2026-12-08-06",
+   "analytics_id": "A-02663",
+   "rank": 6,
+   "submarket": "Port St Lucie",
+   "profile": "5bd / 7ba — Intracoastal Residence",
+   "price_band": "$2M-$2.5M",
+   "cap_label": "~$500/sqft",
+   "thumb_url": "",
+   "desc": "Intracoastal Residence in Port St Lucie; ~$500/sqft. Exact address, photos & financials on request.",
+   "inquiry_subject": "Inquiry: Port St Lucie Intracoastal Residence (~$500/sqft)",
+   "highlights": [
+    "~4.8K sq ft · built 1990s",
+    "#6 best value by price/sqft"
+   ]
+  },
+  {
+   "id": "intracoastal-value-2026-12-08-07",
+   "analytics_id": "A-02664",
+   "rank": 7,
+   "submarket": "Fort Pierce",
+   "profile": "4bd / 4ba — Intracoastal Residence",
+   "price_band": "$2.5M-$3M",
+   "cap_label": "~$550/sqft",
+   "thumb_url": "",
+   "desc": "Intracoastal Residence in Fort Pierce; ~$550/sqft. Exact address, photos & financials on request.",
+   "inquiry_subject": "Inquiry: Fort Pierce Intracoastal Residence (~$550/sqft)",
+   "highlights": [
+    "~4.6K sq ft · built 2000s",
+    "#7 best value by price/sqft"
+   ]
+  },
+  {
+   "id": "intracoastal-value-2026-12-08-08",
+   "analytics_id": "A-02665",
+   "rank": 8,
+   "submarket": "Vero Beach",
+   "profile": "3bd / 2ba — Intracoastal Residence",
+   "price_band": "$2M-$2.5M",
+   "cap_label": "~$600/sqft",
+   "thumb_url": "",
+   "desc": "Intracoastal Residence in Vero Beach; ~$600/sqft. Exact address, photos & financials on request.",
+   "inquiry_subject": "Inquiry: Vero Beach Intracoastal Residence (~$600/sqft)",
+   "highlights": [
+    "~4.0K sq ft · built 1980s",
+    "#8 best value by price/sqft"
+   ]
+  },
+  {
+   "id": "intracoastal-value-2026-12-08-09",
+   "analytics_id": "A-02666",
+   "rank": 9,
+   "submarket": "Port St Lucie",
+   "profile": "5bd / 4ba — Intracoastal Residence",
+   "price_band": "$2M-$2.5M",
+   "cap_label": "~$600/sqft",
+   "thumb_url": "",
+   "desc": "Intracoastal Residence in Port St Lucie; ~$600/sqft. Exact address, photos & financials on request.",
+   "inquiry_subject": "Inquiry: Port St Lucie Intracoastal Residence (~$600/sqft)",
+   "highlights": [
+    "~4.0K sq ft · built 1990s",
+    "#9 best value by price/sqft"
+   ]
+  },
+  {
+   "id": "intracoastal-value-2026-12-08-10",
+   "analytics_id": "A-02667",
+   "rank": 10,
+   "submarket": "Pompano Beach",
+   "profile": "6bd / 4ba — Intracoastal Residence",
+   "price_band": "$2M-$2.5M",
+   "cap_label": "~$625/sqft",
+   "thumb_url": "",
+   "desc": "Intracoastal Residence in Pompano Beach; ~$625/sqft. Exact address, photos & financials on request.",
+   "inquiry_subject": "Inquiry: Pompano Beach Intracoastal Residence (~$625/sqft)",
+   "highlights": [
+    "~3.8K sq ft · built 1960s",
+    "#10 best value by price/sqft"
+   ]
+  }
+ ]
+}
