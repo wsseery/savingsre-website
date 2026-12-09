@@ -43,7 +43,8 @@ e = html.escape
 
 def money_date(d):
     """2026-10-31 -> October 31, 2026"""
-    return dt.date.fromisoformat(d).strftime("%B %-d, %Y")
+    x = dt.date.fromisoformat(d)
+    return f"{x:%B} {x.day}, {x.year}"
 
 
 def page_url(seg):
@@ -66,6 +67,17 @@ def hero_figure(img, eager=True):
 def is_live(seg):
     w = seg.get("weekly") or {}
     return bool(w.get("mls_url")) and w.get("result_count") is not None and bool(w.get("date"))
+
+
+def is_alerts_only(seg):
+    """A published page with no MLS feed behind it (e.g. hotels/motels): no listings or
+    counts, just the weekly-alert sign-up and a "tell us your buy box" inquiry. Indexed,
+    in the sitemap and on the hub, dated by seg["updated"]."""
+    return bool(seg.get("alerts_only")) and bool(seg.get("updated"))
+
+
+def is_published(seg):
+    return is_live(seg) or is_alerts_only(seg)
 
 
 def jsonld(seg, cfg):
@@ -97,6 +109,8 @@ def jsonld(seg, cfg):
     w = seg.get("weekly") or {}
     if w.get("date"):
         graph[0]["dateModified"] = w["date"]
+    elif is_alerts_only(seg):
+        graph[0]["dateModified"] = seg["updated"]
     if seg.get("faqs"):
         graph.append({
             "@type": "FAQPage",
@@ -237,41 +251,59 @@ def inquiry_form(seg, cfg):
 
 
 
-def alerts_box(seg, cfg):
-    """Email-only weekly listing-alerts sign-up, on the segments listed in
-    cfg["listing_alerts"]["segments"] (live pages only). Same Agile web form as
-    the inquiry form, but tagged listing-alerts + listing-alerts-<slug> ONLY, so a
-    sign-up never joins the website-inquiry welcome campaign. Not a CTA: the
-    inquiry form stays the page's single call to action."""
+def alerts_box(seg, cfg, compact=False):
+    """Email-only weekly listing-alerts sign-up (the site's best converter), placed in the
+    hero so it sits in the first mobile screen. On every segment page and the hub. Same
+    Agile web form as the inquiry form, but tagged listing-alerts + listing-alerts-<slug>
+    (plus any seg["alerts_tags"], e.g. SR-Hotel) ONLY, so a sign-up never joins the
+    website-inquiry welcome campaign. The submit handler lives in assets/js/site.js
+    (shared with the home page, investor hub and blog posts)."""
     la = cfg.get("listing_alerts") or {}
     a = cfg.get("agile") or {}
-    if (not seg["slug"] or seg["slug"] not in la.get("segments", []) or not is_live(seg)
-            or not (a.get("api_key") and a.get("form_name"))):
+    if not (a.get("api_key") and a.get("form_name")):
         return ""
-    tags = f"listing-alerts,listing-alerts-{seg['slug']}"
+    key = seg["slug"] or "listings-hub"
+    tags = ",".join(["listing-alerts", f"listing-alerts-{key}"] + list(seg.get("alerts_tags", [])))
+    heading = (la.get("labels") or {}).get(key) or la["heading"]
     consent = e(la["consent"]).format(privacy='<a href="/privacy/">Privacy Policy</a>')
+    cls = "alerts alerts-compact" if compact else "alerts"
     return f"""
-  <section class="alerts" id="alerts" aria-labelledby="alerts-h">
-    <div class="alerts-inner">
-      <h2 id="alerts-h">{e(la['heading'])}</h2>
-      <form class="alerts-form" id="alerts-form" action="https://{e(a['domain'])}.agilecrm.com/formsubmit" method="GET" data-segment="{e(seg['slug'])}">
-        <input type="hidden" name="_agile_form_name" value="{e(a['form_name'])}">
-        <input type="hidden" name="_agile_domain" value="{e(a['domain'])}">
-        <input type="hidden" name="_agile_api" value="{e(a['api_key'])}">
-        <input type="hidden" name="_agile_form_id" value="{e(a.get('form_id', ''))}">
-        <input type="hidden" name="_agile_redirect_url" value="{e(page_url(seg))}?alerts=on#alerts">
-        <input type="hidden" name="_agile_document_url" value="{e(page_url(seg))}">
-        <input type="hidden" name="_agile_confirmation_msg" value="You're signed up for weekly listings.">
-        <input type="hidden" name="tags" value="{e(tags)}">
-        <div class="alerts-row">
-          <div class="form-group"><label for="a-email">Email</label><input id="a-email" type="email" name="email" autocomplete="email" required></div>
-          <button type="submit" class="form-submit alerts-submit">Send Me Weekly Listings</button>
-        </div>
-        <p class="form-consent">{consent}</p>
-        <div class="form-success" id="alerts-on" hidden>You're signed up. New listings for this search will come to your inbox weekly.</div>
-      </form>
+    <section class="{cls}" id="alerts" aria-labelledby="alerts-h">
+      <div class="alerts-inner">
+        <h2 id="alerts-h">{e(heading)}</h2>
+        <form class="alerts-form" id="alerts-form" action="https://{e(a['domain'])}.agilecrm.com/formsubmit" method="GET" data-segment="{e(key)}">
+          <input type="hidden" name="_agile_form_name" value="{e(a['form_name'])}">
+          <input type="hidden" name="_agile_domain" value="{e(a['domain'])}">
+          <input type="hidden" name="_agile_api" value="{e(a['api_key'])}">
+          <input type="hidden" name="_agile_form_id" value="{e(a.get('form_id', ''))}">
+          <input type="hidden" name="_agile_redirect_url" value="{e(page_url(seg))}?alerts=on#alerts">
+          <input type="hidden" name="_agile_document_url" value="{e(page_url(seg))}">
+          <input type="hidden" name="_agile_confirmation_msg" value="You're signed up for weekly listings.">
+          <input type="hidden" name="tags" value="{e(tags)}">
+          <div class="alerts-row">
+            <div class="form-group"><label for="a-email">Email</label><input id="a-email" type="email" name="email" autocomplete="email" required></div>
+            <button type="submit" class="form-submit alerts-submit">Send Me Weekly Listings</button>
+          </div>
+          <p class="form-consent">{consent}</p>
+          <div class="form-success" id="alerts-on" hidden>You're signed up. New listings for this search will come to your inbox weekly.</div>
+        </form>
+      </div>
+    </section>"""
+
+
+def buy_box_card(seg):
+    """Alerts-only pages: no listings or counts, a prompt to describe the buy box instead."""
+    paras = "\n".join(f"      <p>{e(p)}</p>" for p in seg.get("buy_box") or [])
+    return f"""
+  <div class="search-card week-card buy-box-card">
+    <div class="search-card-header"><h2>Tell Us Your Buy Box</h2></div>
+    <div class="search-card-body">
+{paras}
+      <div class="listings-link-wrap">
+        <a href="#inquiry" class="listings-link">Describe what you want to buy &darr;</a>
+      </div>
     </div>
-  </section>"""
+  </div>"""
 
 
 def this_week(seg, cfg):
@@ -324,7 +356,7 @@ def this_week(seg, cfg):
     <div class="search-card-body">
 {paras}{figs}
       <div class="listings-link-wrap">
-        <a href="{e(url)}" class="listings-link" target="_blank" rel="noopener nofollow" onclick="trackMLS('{e(seg['slug'])}')">View all {n} active {noun} on FlexMLS &rarr;</a>
+        <a href="{e(url)}" class="listings-link listings-link-secondary" target="_blank" rel="noopener nofollow" onclick="trackMLS('{e(seg['slug'])}')">View all {n} active {noun} on FlexMLS &rarr;</a>
         <div class="mls-note">Opens FlexMLS in a new tab: full listing details and photos, no login needed. Link refreshed {e(money_date(w['link_generated']))}.</div>{rep}
       </div>
     </div>
@@ -332,7 +364,7 @@ def this_week(seg, cfg):
 
 
 def landing_page(seg, cfg, by_slug, header_html):
-    live = is_live(seg)
+    live = is_published(seg)
     robots = "index,follow,max-image-preview:large" if live else "noindex,follow"
     extra = f'  <script type="application/ld+json">\n{jsonld(seg, cfg)}\n  </script>\n'
     out = [head(seg["title"], seg["description"], page_url(seg), robots, extra), header_html]
@@ -342,13 +374,11 @@ def landing_page(seg, cfg, by_slug, header_html):
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/listings/">Listings</a> <span aria-hidden="true">›</span> <span aria-current="page">{e(seg['short'])}</span></nav>
     <div class="hero-badge"><span class="hero-badge-pill">{e(CAT_LABEL[seg['category']])}</span><span class="hero-badge-dot"></span><span>Palm Beach · Broward · Miami-Dade</span></div>
     <h1>{e(seg['h1'])}</h1>
-    <p class="hero-sub">{e(seg['subhead'])}</p>{hero_figure(seg.get('image'))}
+    <p class="hero-sub">{e(seg['subhead'])}</p>{alerts_box(seg, cfg, compact=True)}{hero_figure(seg.get('image'))}
   </div>
 </section>
 <main class="main landing-main">""")
-    out.append(this_week(seg, cfg))
-    alerts = alerts_box(seg, cfg)
-    out.append(alerts)
+    out.append(buy_box_card(seg) if is_alerts_only(seg) else this_week(seg, cfg))
     intro = "\n".join(f"    <p>{e(p)}</p>" for p in seg["intro"])
     crit = "\n".join(
         f'      <div class="spec"><div class="spec-val">{e(v)}</div><div class="spec-lbl">{e(k)}</div></div>'
@@ -387,51 +417,20 @@ def landing_page(seg, cfg, by_slug, header_html):
     <p>{e(cfg['attribution'])}</p>
   </aside>
 </main>
-{inquiry_script(bool(alerts))}""")
+{inquiry_script()}""")
     out.append(footer(cfg))
     return "".join(out)
 
 
-# Listing-alerts handler, emitted only on pages that carry the alerts box.
-ALERTS_JS = """  // Weekly listing alerts (only on pages with the box): sign_up, never generate_lead.
-  var af = document.getElementById('alerts-form');
-  if (af) {
-    if (location.search.indexOf('alerts=on') > -1) {
-      var on = document.getElementById('alerts-on'); if (on) on.hidden = false;
-    }
-    af.addEventListener('submit', function (ev) {
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({ event: 'sign_up', method: 'listing_alerts', segment: af.getAttribute('data-segment') });
-      if (!window.fetch || !window.URLSearchParams || !window.FormData) return;
-      ev.preventDefault();
-      var b = af.querySelector('[type=submit]');
-      if (b) { b.disabled = true; b.textContent = 'Signing up…'; }
-      var u = af.action + '?' + new URLSearchParams(new FormData(af)).toString();
-      var shown = false;
-      function done() {
-        if (shown) return; shown = true;
-        var ok = document.getElementById('alerts-on');
-        Array.prototype.forEach.call(af.children, function (c) { if (c !== ok) c.hidden = true; });
-        if (ok) { ok.hidden = false; ok.setAttribute('tabindex', '-1'); ok.focus(); }
-      }
-      var t = setTimeout(done, 2500);
-      fetch(u, { method: 'GET', mode: 'no-cors', credentials: 'omit', keepalive: true })
-        .then(done)
-        .catch(function () { clearTimeout(t); if (!shown) af.submit(); });
-    });
-  }
-"""
-
-
-def inquiry_script(alerts=False):
-    """Submit handlers shared by segment pages and the hub: GTM lead event (inquiry) or
-    sign_up event (listing alerts) + inline confirmation."""
-    return SCRIPT.replace("{alerts}", ALERTS_JS if alerts else "")
+def inquiry_script():
+    """Inquiry-form submit handler shared by segment pages and the hub: GTM lead event +
+    inline confirmation. (The listing-alerts handler is in assets/js/site.js.)"""
+    return SCRIPT
 
 
 SCRIPT = """<script>
 (function () {
-{alerts}  var f = document.getElementById('inquiry-form');
+  var f = document.getElementById('inquiry-form');
   if (location.search.indexOf('inquiry=sent') > -1) {
     var ok = document.getElementById('inquiry-sent'); if (ok) ok.hidden = false;
   }
@@ -468,7 +467,7 @@ def hub_page(segs, cfg, header_html):
     title = "South Florida Property Searches: Sale & Lease | SavingsRE"
     desc = ("Weekly-updated searches for commercial, multifamily and residential property for sale "
             "and lease in Palm Beach, Broward and Miami-Dade.")
-    live = [s for s in segs if is_live(s)]
+    live = [s for s in segs if is_published(s)]
     items = [{"@type": "ListItem", "position": i + 1, "url": page_url(s), "name": s["h1"]}
              for i, s in enumerate(live)]
     ld = json.dumps({"@context": "https://schema.org", "@graph": [
@@ -483,24 +482,26 @@ def hub_page(segs, cfg, header_html):
   <div class="hero-content">
     <div class="hero-badge"><span class="hero-badge-pill">Updated Weekly</span><span class="hero-badge-dot"></span><span>Palm Beach · Broward · Miami-Dade</span></div>
     <h1>South Florida Property Searches</h1>
-    <p class="hero-sub">Commercial, multifamily and residential property for sale and for lease, refreshed every week with a short market note.</p>{hero_figure(cfg.get('hub_image'))}
+    <p class="hero-sub">Commercial, multifamily and residential property for sale and for lease, refreshed every week with a short market note.</p>{alerts_box({"slug": ""}, cfg, compact=True)}{hero_figure(cfg.get('hub_image'))}
   </div>
 </section>
 <main class="main landing-main">""")
     for cat, label in CATEGORIES:
-        group = [s for s in segs if s["category"] == cat and is_live(s)]
+        group = [s for s in segs if s["category"] == cat and is_published(s)]
         extra = [x for x in cfg.get("hub_extra", []) if x["category"] == cat]
         if not group and not extra:
             continue
         cards = []
         for s in group:
-            w = s["weekly"]
+            w = s.get("weekly") or {}
+            meta = (f'{int(w["result_count"])} active · updated {e(money_date(w["date"]))}' if is_live(s)
+                    else "Weekly alerts · tell us your buy box")
             thumb = (f'<img class="hub-thumb" src="{IMG_DIR}{e(s["image"]["file"])}" alt="" width="1200" height="450" loading="lazy" decoding="async">'
                      if s.get("image") else "")
             cards.append(f"""      <a class="hub-card" href="/listings/{s['slug']}/">{thumb}
         <span class="hub-title">{e(s['h1'])}</span>
         <span class="hub-sub">{e(s['subhead'])}</span>
-        <span class="hub-meta">{int(w['result_count'])} active · updated {e(money_date(w['date']))}</span>
+        <span class="hub-meta">{meta}</span>
       </a>""")
         for x in extra:
             xthumb = (f'<img class="hub-thumb" src="{IMG_DIR}{e(x["image"])}" alt="" width="1200" height="450" loading="lazy" decoding="async">'
@@ -576,8 +577,9 @@ def update_sitemap(segs):
             f"  <url><loc>{SITE}/privacy/</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>",
             f"  <url><loc>{SITE}/terms/</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>"]
     for s in segs:
-        if is_live(s):
-            urls.append(f"  <url><loc>{page_url(s)}</loc><lastmod>{s['weekly']['date']}</lastmod>"
+        if is_published(s):
+            lastmod = s["weekly"]["date"] if is_live(s) else s["updated"]
+            urls.append(f"  <url><loc>{page_url(s)}</loc><lastmod>{lastmod}</lastmod>"
                         f"<changefreq>weekly</changefreq><priority>0.7</priority></url>")
     block = start + "\n" + "\n".join(urls) + "\n  " + end
     if start in xml:
@@ -606,6 +608,11 @@ def validate(segs):
             problems.append(f"{s['slug']}: title {len(s['title'])} chars (keep <= 65)")
         if not 70 <= len(s["description"]) <= 160:
             problems.append(f"{s['slug']}: description {len(s['description'])} chars (70-160)")
+        if s.get("alerts_only"):
+            if not (s.get("updated") and s.get("buy_box")):
+                problems.append(f"{s['slug']}: alerts_only needs updated and buy_box")
+            if len(s["title"]) > 60 or len(s["description"]) > 155:
+                problems.append(f"{s['slug']}: alerts_only page needs title <= 60 and description <= 155")
         w = s.get("weekly") or {}
         if is_live(s):
             if not w.get("commentary"):
@@ -637,7 +644,7 @@ def main():
         if slug in by_slug:
             (ROOT / "weekly" / old).write_text(redirect_stub(page_url(by_slug[slug])))
     update_sitemap(segs)
-    live = sum(is_live(s) for s in segs)
+    live = sum(is_published(s) for s in segs)
     print(f"Built {len(segs)} landing pages ({live} live, {len(segs) - live} pending) + hub + "
           f"{len(cfg.get('weekly_redirects', {}))} redirects.")
     if "--check" in sys.argv:

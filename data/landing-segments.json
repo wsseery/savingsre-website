@@ -3871,6 +3871,74 @@
           "result_count": 17
         }
       ]
+    },
+    {
+      "slug": "hotels-motels-for-sale",
+      "search_name": "none (alerts-only page, no MLS feed yet)",
+      "category": "commercial-sale",
+      "short": "Hotels & Motels for Sale",
+      "h1": "Hotels & Motels for Sale in South Florida",
+      "title": "Hotels & Motels for Sale in South Florida: Buyer Alerts",
+      "description": "South Florida hotel and motel investment: a buyer checklist for RevPAR, ADR, franchise PIPs and seasonality, plus weekly new-listing alerts by email.",
+      "subhead": "Hotel and motel investment property in Palm Beach, Broward and Miami-Dade. Get new listings by email and tell Bill your buy box.",
+      "about_heading": "Hotel & Motel Buyer Checklist",
+      "intro": [
+        "This page is for investors looking at hotels and motels across South Florida: franchised (flagged) hotels, independent and boutique properties, and motels in Palm Beach, Broward and Miami-Dade. Before you make an offer, check these four things.",
+        "RevPAR and ADR, as reported vs. verified. Average daily rate (ADR) and revenue per available room (RevPAR) in an offering memorandum are the seller's numbers. Ask for month-by-month operating statements, tax returns and sales and tourist-tax filings, plus any third-party report on the competitive set, and make sure they agree before you rely on a figure.",
+        "Flag and PIP obligations. A franchised hotel comes with a franchise agreement, and the brand can require a property improvement plan (PIP) when the hotel changes hands. Get the brand's PIP estimate and the agreement's remaining term and transfer terms before you settle on a price.",
+        "Seasonality. South Florida hotel demand is strongest in the winter season and softer in summer and early fall, which is also hurricane season. Judge the property on a full trailing year, month by month, not on one strong quarter.",
+        "Management agreement. Find out who runs the hotel today, whether that management agreement survives a sale, what it costs to end it, and what its fees are based on."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Palm Beach · Broward · Miami-Dade"
+        ],
+        [
+          "Property type",
+          "Hotels & motels"
+        ],
+        [
+          "Listings",
+          "Weekly email alerts"
+        ],
+        [
+          "Next step",
+          "Tell us your buy box"
+        ]
+      ],
+      "faqs": [
+        [
+          "What is RevPAR?",
+          "Revenue per available room: room revenue divided by the number of room-nights available in the period. It combines occupancy and average daily rate (ADR), so it is the usual way to compare hotels of different sizes."
+        ],
+        [
+          "What is a PIP?",
+          "A property improvement plan is the list of upgrades a hotel brand (the flag) can require, often when the hotel is sold, to keep the franchise. Its cost can change what a hotel is worth to you, so get the estimate before you agree on a price."
+        ],
+        [
+          "Can I use a 1031 exchange to buy a hotel?",
+          "Hotels held for investment can often be acquired through a 1031 exchange. The rules and deadlines are strict, so work with a qualified intermediary and your tax adviser; Bill can coordinate the property side."
+        ]
+      ],
+      "buy_box": [
+        "There is no hotel and motel listing feed on this page yet, so instead of a list, tell Bill what you want to buy: the area, how many rooms, flagged or independent, your price range and how you plan to finance it.",
+        "He'll reply personally and send matching hotels and motels as they come on the market. Or use the weekly email sign-up at the top of this page."
+      ],
+      "related": [
+        "nnn-net-lease-properties-for-sale",
+        "mixed-use-properties-for-sale",
+        "short-term-rental-investment-properties",
+        "land-development-sites-for-sale"
+      ],
+      "agile_tag": "seg-com-hotel",
+      "alerts_tags": [
+        "SR-Hotel"
+      ],
+      "form_heading": "Tell Bill your hotel or motel buy box",
+      "form_placeholder": "e.g. flagged or independent, number of rooms, area and price range",
+      "alerts_only": true,
+      "updated": "2026-12-09"
     }
   ]
 }

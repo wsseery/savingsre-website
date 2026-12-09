@@ -101,9 +101,39 @@
     }
   },
   "listing_alerts": {
-    "_note": "Email-only 'new listings every week' box on these segment pages (live pages only). Posts to the same Agile web form as the inquiry form, tagged listing-alerts and listing-alerts-<slug> only, so sign-ups never enter the website-inquiry welcome campaign. Pages chosen by Search Console impressions (2026-11-19 SEO weekly report).",
+    "_note": "Email-only 'new listings every week' sign-up, the site's proven converter. Since 2026-12-09 (W3) it sits in the hero (first mobile screen) of every /listings/ segment page and the hub, and is copied by hand onto the home page and investor hub; assets/js/site.js adds it to blog posts and handles every submit. Posts to the same Agile web form as the inquiry form, tagged listing-alerts and listing-alerts-<slug> (hub: listing-alerts-listings-hub) plus a segment's alerts_tags only, so sign-ups never enter the website-inquiry welcome campaign. labels: per-page heading; heading is the fallback.",
     "heading": "Get new listings like these every week",
     "consent": "Weekly email from Bill Seery, Savings RE / United Realty Group. Unsubscribe anytime. {privacy}.",
-    "segments": ["retail-space-for-lease", "industrial-warehouse-for-lease", "retail-strip-centers-for-sale"]
+    "labels": {
+      "retail-space-for-lease": "Get new retail space for lease weekly",
+      "office-space-for-lease": "Get new office space for lease weekly",
+      "industrial-warehouse-for-lease": "Get new warehouse space for lease weekly",
+      "medical-office-for-lease": "Get new medical office space for lease weekly",
+      "retail-strip-centers-for-sale": "Get new strip-center listings weekly",
+      "industrial-warehouse-for-sale": "Get new industrial & warehouse listings weekly",
+      "office-buildings-for-sale": "Get new office building listings weekly",
+      "medical-office-for-sale": "Get new medical office listings weekly",
+      "owner-user-office-flex-for-sale": "Get new owner-user office & flex listings weekly",
+      "mixed-use-properties-for-sale": "Get new mixed-use listings weekly",
+      "land-development-sites-for-sale": "Get new land & development site listings weekly",
+      "nnn-net-lease-properties-for-sale": "Get new NNN net-lease listings weekly",
+      "nnn-properties-1m-to-10m": "Get new $1M–$10M NNN listings weekly",
+      "hotels-motels-for-sale": "Get new hotel & motel listings weekly",
+      "multifamily-under-1m": "Get new multifamily listings under $1M weekly",
+      "small-multifamily-1m-to-3m": "Get new $1M–$3M multifamily listings weekly",
+      "apartment-buildings-5-plus-units": "Get new 5+ unit apartment building listings weekly",
+      "apartment-complexes-20-plus-units": "Get new 20+ unit apartment complex listings weekly",
+      "west-palm-beach-multifamily-for-sale": "Get new West Palm Beach multifamily listings weekly",
+      "short-term-rental-investment-properties": "Get new short-term rental investment listings weekly",
+      "luxury-homes-for-sale": "Get new luxury home listings weekly",
+      "oceanfront-homes-for-sale": "Get new oceanfront listings weekly",
+      "intracoastal-homes-for-sale": "Get new Intracoastal home listings weekly",
+      "country-club-homes-for-sale": "Get new country club home listings weekly",
+      "condos-for-sale-under-500k": "Get new condo listings under $500K weekly",
+      "homes-for-rent": "Get new rental listings weekly",
+      "seasonal-furnished-rentals": "Get new seasonal rental listings weekly",
+      "ocean-view-rentals": "Get new ocean-view rental listings weekly",
+      "listings-hub": "Get new South Florida listings weekly"
+    }
   }
 }
