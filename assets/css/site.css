@@ -1515,3 +1515,50 @@ label:has(> input[type="checkbox"]), label:has(> input[type="radio"]) { display:
   /* Wide blog tables scroll inside themselves instead of widening the page */
   table.mkt-table { display: block; overflow-x: auto; max-width: 100%; }
 }
+
+/* ── Weekly listing-alerts sign-up (2026-12-09) ─────────────────────────────
+   One email field. Built into the hero of every /listings/ page by
+   scripts/build_landing_pages.py, copied onto the home page and investor hub,
+   and added to blog posts by site.js. site.js handles every submit. */
+.alerts { border: 1px solid var(--color-border); border-left: 4px solid var(--color-primary); border-radius: 6px; margin: 2rem 0; background: #fff; scroll-margin-top: 5.5rem; text-align: left; }
+.alerts-inner { padding: 1.4rem 1.5rem; max-width: 680px; margin: 0 auto; }
+.alerts h2 { font-family: var(--font-display); font-size: 1.35rem; line-height: 1.2; color: var(--color-text); margin: 0 0 0.9rem; }
+.alerts-row { display: grid; grid-template-columns: 1fr auto; gap: 0.75rem; align-items: end; }
+.alerts-row .form-group { margin-bottom: 0; }
+.alerts .alerts-submit { width: auto; white-space: nowrap; margin-top: 0; }
+.alerts .form-consent { font-size: 0.75rem; line-height: 1.55; color: var(--color-text-muted); margin: 0.75rem 0 0; }
+.alerts .form-consent a { color: var(--color-primary); text-decoration: underline; }
+.alerts .form-success { margin-top: 0; }
+.alerts-compact { margin: 1.25rem 0 0; max-width: 620px; box-shadow: 0 6px 18px rgba(15,23,42,0.06); }
+.alerts-compact .alerts-inner { padding: 1rem 1.1rem; margin: 0; }
+.alerts-compact h2 { font-size: 1.2rem; margin-bottom: 0.6rem; }
+.hero .alerts-compact + .hero-actions { margin-top: 1.5rem; }
+.market-note .alerts, .blog-wrap .alerts { margin: 1.5rem 0 2rem; }
+@media (max-width: 560px) {
+  .alerts-row { grid-template-columns: 1fr; gap: 0.5rem; }
+  .alerts .alerts-submit { width: 100%; }
+  .alerts-compact .form-group label { margin-bottom: 0.25rem; }
+  .hero .hero-sub:has(+ .alerts-compact) { margin-bottom: 0; }
+}
+
+/* ── Mobile Call / Text bar (2026-12-09) ─────────────────────────────────────
+   Added by site.js on the home page, /listings/ pages and blog posts; phones only. */
+.sr-sticky { display: none; }
+@media (max-width: 767px) {
+  .sr-sticky {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1px;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 900;
+    background: var(--color-border); box-shadow: 0 -4px 14px rgba(15,23,42,0.12);
+    padding-bottom: env(safe-area-inset-bottom);
+    transition: transform 0.2s;
+  }
+  .sr-sticky a {
+    display: flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 52px;
+    background: #fff; color: var(--color-primary); font-weight: 700; font-size: 0.85rem;
+    letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none;
+  }
+  .sr-sticky a.sr-sticky-call { background: var(--color-primary); color: #fff; }
+  .sr-sticky svg { width: 18px; height: 18px; }
+  body.has-sr-sticky { padding-bottom: calc(53px + env(safe-area-inset-bottom)); }
+  body.sr-typing .sr-sticky, body.sr-menu-open .sr-sticky { transform: translateY(110%); }
+}

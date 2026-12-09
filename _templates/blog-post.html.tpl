@@ -19,6 +19,9 @@
     post date ("October 29") and terms like "30-year" count, so list them too.
   - Header and footer are copies of the live site's; if the site nav changes,
     update them here as well.
+  - Don't add a sign-up form or a Call/Text bar. site.js puts the weekly-listings
+    email sign-up under the post's first paragraph and, on phones, a Call/Text bar
+    at the bottom of every post (2026-12-09), so the post stays a content PR.
   The same PR may add a card to blog/index.html (inside the card grid only),
   a <url> entry to sitemap.xml and an OG image under assets/. Anything under
   links/, market/, top3/ or data/ makes it a code PR: leave those out.

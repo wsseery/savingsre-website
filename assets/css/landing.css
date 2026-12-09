@@ -61,6 +61,9 @@
 .listings-link-wrap { text-align: center; padding: 1.5rem 0 0.75rem; }
 .listings-link { display: inline-block; padding: 0.9rem 1.6rem; border: 2px solid var(--color-primary); border-radius: 4px; color: var(--color-primary); font-weight: 600; font-size: 0.85rem; letter-spacing: 0.06em; text-decoration: none; }
 .listings-link:hover { background: var(--color-primary-tint); }
+/* FlexMLS is the secondary path now (2026-12-09): a plain text link, the hero sign-up is the first CTA. */
+.listings-link.listings-link-secondary { padding: 0.6rem 0; border: 0; border-radius: 0; text-decoration: underline; text-underline-offset: 3px; letter-spacing: 0.02em; }
+.listings-link.listings-link-secondary:hover { background: none; color: var(--color-primary-hover); }
 
 /* Illustrative hero images (assets/img/listings/*.svg) — generic, not listed properties. */
 .landing-hero .hero-content { max-width: none; }
@@ -70,15 +73,7 @@
 .landing-figure figcaption { margin-top: 0.4rem; font-size: 0.75rem; color: var(--color-text-muted); letter-spacing: 0.02em; }
 .hub-card .hub-thumb { display: block; width: calc(100% + 2.5rem); max-width: none; margin: -1.2rem -1.25rem 0.6rem; height: auto; aspect-ratio: 1200 / 450; object-fit: cover; border-radius: 6px 6px 0 0; }
 
-/* Weekly listing-alerts box (data/landing-config.json "listing_alerts"). Email only; not a CTA. */
-.alerts { border: 1px solid var(--color-border); border-left: 4px solid var(--color-primary); border-radius: 6px; margin: 2rem 0; background: #fff; scroll-margin-top: 5.5rem; }
-.alerts-inner { padding: 1.4rem 1.5rem; max-width: 680px; margin: 0 auto; }
-.alerts h2 { font-size: 1.35rem; margin: 0 0 0.9rem; }
-.alerts-row { display: grid; grid-template-columns: 1fr auto; gap: 0.75rem; align-items: end; }
-.alerts-row .form-group { margin-bottom: 0; }
-.alerts-submit { width: auto; white-space: nowrap; }
-.alerts .form-consent { margin-top: 0.75rem; }
-@media (max-width: 560px) { .alerts-row { grid-template-columns: 1fr; } .alerts-submit { width: 100%; } }
+/* Weekly listing-alerts box: moved to site.css (2026-12-09), it is used site-wide now. */
 /* Mobile readability (2026-12-01): 16px body copy on phones; underlined breadcrumb links */
 .crumbs a { text-decoration: underline; text-underline-offset: 2px; display: inline-block; padding: 0.4rem 0; }
 @media (max-width: 600px) {

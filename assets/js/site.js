@@ -96,3 +96,117 @@
     }
   });
 })();
+
+/* Weekly listing-alerts sign-up + mobile Call/Text bar (2026-12-09).
+   - Every form.alerts-form on the site (listing pages, hub, home, investor hub, and
+     blog posts, where it is added below) posts to Agile in the background and pushes
+     the same GTM event as before: sign_up / method listing_alerts / segment.
+   - Phones (<768px) get a fixed Call / Text bar on the home page, /listings/ pages and
+     blog posts. Clicks push click_call / click_text to the dataLayer (GTM -> GA4). */
+(function () {
+  'use strict';
+  var PHONE = '+15612200402';
+  var AGILE = { action: 'https://savingsre.agilecrm.com/formsubmit', form: 'Website Listings Inquiry',
+    domain: 'savingsre', api: 'o8d0am3m1ras18l8f0r0qai4hq', id: '6520129726382080' };
+  var path = location.pathname;
+  var isHome = path === '/' || path === '/index.html';
+  var isListing = path.indexOf('/listings/') === 0;
+  var isPost = /^\/blog\/[^\/]+\.html$/.test(path) && !/\/index\.html$/.test(path);
+
+  function push(o) { window.dataLayer = window.dataLayer || []; window.dataLayer.push(o); }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;'); }
+
+  function blogSignup() {
+    var page = location.origin + path;
+    var div = document.createElement('section');
+    div.className = 'alerts alerts-compact';
+    div.id = 'alerts';
+    div.setAttribute('aria-labelledby', 'alerts-h');
+    div.innerHTML =
+      '<div class="alerts-inner"><h2 id="alerts-h">Get new South Florida listings weekly</h2>' +
+      '<form class="alerts-form" id="alerts-form" action="' + AGILE.action + '" method="GET" data-segment="blog">' +
+      '<input type="hidden" name="_agile_form_name" value="' + esc(AGILE.form) + '">' +
+      '<input type="hidden" name="_agile_domain" value="' + AGILE.domain + '">' +
+      '<input type="hidden" name="_agile_api" value="' + AGILE.api + '">' +
+      '<input type="hidden" name="_agile_form_id" value="' + AGILE.id + '">' +
+      '<input type="hidden" name="_agile_redirect_url" value="' + esc(page) + '?alerts=on#alerts">' +
+      '<input type="hidden" name="_agile_document_url" value="' + esc(page) + '">' +
+      '<input type="hidden" name="_agile_confirmation_msg" value="You\'re signed up for weekly listings.">' +
+      '<input type="hidden" name="tags" value="listing-alerts,listing-alerts-blog">' +
+      '<div class="alerts-row"><div class="form-group"><label for="a-email">Email</label>' +
+      '<input id="a-email" type="email" name="email" autocomplete="email" required></div>' +
+      '<button type="submit" class="form-submit alerts-submit">Send Me Weekly Listings</button></div>' +
+      '<p class="form-consent">Weekly email from Bill Seery, Savings RE / United Realty Group. Unsubscribe anytime. <a href="/privacy/">Privacy Policy</a>.</p>' +
+      '<div class="form-success" id="alerts-on" hidden>You\'re signed up. New listings will come to your inbox weekly.</div>' +
+      '</form></div>';
+    return div;
+  }
+
+  function bindAlerts(af) {
+    if (location.search.indexOf('alerts=on') > -1) {
+      var on = af.querySelector('.form-success'); if (on) on.hidden = false;
+    }
+    af.addEventListener('submit', function (ev) {
+      push({ event: 'sign_up', method: 'listing_alerts', segment: af.getAttribute('data-segment') });
+      if (!window.fetch || !window.URLSearchParams || !window.FormData) return;
+      ev.preventDefault();
+      var b = af.querySelector('[type=submit]');
+      if (b) { b.disabled = true; b.textContent = 'Signing up…'; }
+      var u = af.action + '?' + new URLSearchParams(new FormData(af)).toString();
+      var shown = false;
+      function done() {
+        if (shown) return; shown = true;
+        var ok = af.querySelector('.form-success');
+        Array.prototype.forEach.call(af.children, function (c) { if (c !== ok) c.hidden = true; });
+        if (ok) { ok.hidden = false; ok.setAttribute('tabindex', '-1'); ok.focus(); }
+      }
+      var t = setTimeout(done, 2500);
+      fetch(u, { method: 'GET', mode: 'no-cors', credentials: 'omit', keepalive: true })
+        .then(done)
+        .catch(function () { clearTimeout(t); if (!shown) af.submit(); });
+    });
+  }
+
+  function stickyBar() {
+    var bar = document.createElement('div');
+    bar.className = 'sr-sticky';
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', 'Call or text Bill Seery');
+    bar.innerHTML =
+      '<a class="sr-sticky-call" href="tel:' + PHONE + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>' +
+      '<a class="sr-sticky-text" href="sms:' + PHONE + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Text</a>';
+    bar.querySelector('.sr-sticky-call').addEventListener('click', function () {
+      push({ event: 'click_call', phone_number: PHONE, link_label: 'mobile_sticky_bar', page_path: path });
+    });
+    bar.querySelector('.sr-sticky-text').addEventListener('click', function () {
+      push({ event: 'click_text', phone_number: PHONE, link_label: 'mobile_sticky_bar', page_path: path });
+    });
+    document.body.appendChild(bar);
+    document.body.classList.add('has-sr-sticky');
+    // Get out of the way of the on-screen keyboard and the open menu.
+    document.addEventListener('focusin', function (e) {
+      if (e.target.matches && e.target.matches('input, textarea, select')) document.body.classList.add('sr-typing');
+    });
+    document.addEventListener('focusout', function () { document.body.classList.remove('sr-typing'); });
+    var toggle = document.getElementById('mobile-toggle'), nav = document.getElementById('nav-links');
+    if (toggle && nav) toggle.addEventListener('click', function () {
+      setTimeout(function () { document.body.classList.toggle('sr-menu-open', nav.classList.contains('open')); }, 0);
+    });
+  }
+
+  function init() {
+    if (isPost && !document.getElementById('alerts-form')) {
+      var h1 = document.querySelector('main.blog-wrap h1');
+      if (h1) {
+        var after = h1.nextElementSibling;
+        while (after && after.tagName !== 'P') after = after.nextElementSibling;
+        var box = blogSignup();
+        (after || h1).insertAdjacentElement('afterend', box);
+      }
+    }
+    Array.prototype.forEach.call(document.querySelectorAll('form.alerts-form'), bindAlerts);
+    if (isHome || isListing || isPost) stickyBar();
+  }
+  if (document.readyState !== 'loading') init();
+  else document.addEventListener('DOMContentLoaded', init);
+})();
