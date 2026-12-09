@@ -1529,7 +1529,7 @@ section.alerts, .alerts { border: 1px solid var(--color-border); border-left: 4p
 .alerts .form-consent { font-size: 0.75rem; line-height: 1.55; color: var(--color-text-muted); margin: 0.75rem 0 0; }
 .alerts .form-consent a { color: var(--color-primary); text-decoration: underline; }
 .alerts .form-success { margin-top: 0; }
-.alerts-compact { margin: 1.25rem 0 0; max-width: 620px; box-shadow: 0 6px 18px rgba(15,23,42,0.06); }
+.alerts-compact { margin: 1.25rem 0 0; max-width: 620px; }
 .alerts-compact .alerts-inner { padding: 1rem 1.1rem; margin: 0; }
 .alerts-compact h2 { font-size: 1.2rem; margin-bottom: 0.6rem; }
 .hero .alerts-compact + .hero-actions { margin-top: 1.5rem; }
@@ -1541,7 +1541,7 @@ section.alerts, .alerts { border: 1px solid var(--color-border); border-left: 4p
   .alerts-row { grid-template-columns: 1fr; gap: 0.5rem; }
   .alerts .alerts-submit { width: 100%; }
   .alerts-compact .form-group label { margin-bottom: 0.25rem; }
-  .hero .hero-sub:has(+ .alerts-compact) { margin-bottom: 0; }
+  .hero .hero-sub + .alerts-compact { margin-top: -1.5rem; }
 }
 
 /* ── Mobile Call / Text bar (2026-12-09) ─────────────────────────────────────
