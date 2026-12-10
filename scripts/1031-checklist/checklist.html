@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!--
+  Source for assets/2026-12-09_savingsre_doc_1031-45-day-identification-checklist_v01.pdf,
+  the lead magnet on /1031-exchange-replacement-properties/.
+  scripts/ is excluded from the site (_config.yml), so this file is never served.
+
+  Render (Playwright's Chromium, Letter, print backgrounds), from the repo root:
+    node scripts/1031-checklist/render.mjs
+  Never overwrite a published PDF: bump _v01 -> _v02 here, in render.mjs and on the page.
+
+  Rules: real estate only (licence 3333692, SavingsRE signature from 00_Global/SIGNATURES.md,
+  Real estate block from 00_Global/LEGAL_DISCLAIMERS.md verbatim). General information, not tax
+  or legal advice. Every rule cited to 26 U.S.C. 1031 or Treas. Reg. 1.1031(k)-1, read 2026-12-09.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>1031 Exchange: 45-Day Identification Checklist | SavingsRE</title>
+<style>
+  @page { size: Letter; margin: 0.45in 0.55in 0.45in; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Arial, Helvetica, sans-serif; color: #1f2937; font-size: 9.5pt; line-height: 1.34; margin: 0; }
+  .brand { font-family: Georgia, "Times New Roman", serif; font-size: 15pt; color: #0a1628; }
+  .brand span { color: #2563EB; }
+  .top { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #0a1628; padding-bottom: 6px; }
+  .top .tag { font-size: 8.5pt; letter-spacing: 0.12em; text-transform: uppercase; color: #64748b; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; font-size: 19pt; color: #0a1628; margin: 10px 0 2px; }
+  .dek { color: #475569; margin: 0 0 7px; }
+  .note { background: #eff6ff; border-left: 3px solid #2563EB; padding: 6px 9px; font-size: 9pt; margin: 0 0 9px; }
+  .dates { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0 0 6px; }
+  .date { border: 1px solid #cbd5e1; border-radius: 4px; padding: 7px 9px; }
+  .date b { display: block; font-size: 8.5pt; letter-spacing: 0.06em; text-transform: uppercase; color: #2563EB; }
+  .date .line { border-bottom: 1px solid #94a3b8; height: 18px; margin-top: 3px; }
+  .date small { display: block; color: #64748b; font-size: 8pt; margin-top: 3px; }
+  h2 { font-size: 11pt; letter-spacing: 0.04em; text-transform: uppercase; color: #0a1628; margin: 9px 0 3px; border-bottom: 1px solid #e2e8f0; padding-bottom: 2px; }
+  ul.check { list-style: none; padding: 0; margin: 0; }
+  ul.check li { position: relative; padding: 2px 0 2px 20px; break-inside: avoid; }
+  ul.check li::before { content: ""; position: absolute; left: 0; top: 4px; width: 10px; height: 10px; border: 1.3px solid #0a1628; border-radius: 2px; }
+  .cite { color: #64748b; font-size: 8.5pt; }
+  .sig { margin-top: 10px; display: flex; gap: 24px; align-items: flex-start; border-top: 2px solid #0a1628; padding-top: 6px; font-size: 8.5pt; }
+  .sig pre { font-family: inherit; margin: 0; white-space: pre-line; }
+  .sources { font-size: 8pt; color: #475569; }
+  .sources ol { margin: 2px 0 0; padding-left: 16px; }
+  .legal { font-size: 7.5pt; color: #475569; margin-top: 6px; }
+</style>
+</head>
+<body>
+<div class="top"><div class="brand">Savings<span>RE</span></div><div class="tag">1031 exchange · replacement property</div></div>
+
+<h1>45-Day Identification Checklist</h1>
+<p class="dek">For investors selling investment real estate and buying a replacement through a 1031 exchange. Use it to keep the property search on schedule.</p>
+<p class="note"><b>Your CPA and qualified intermediary confirm the tax side.</b> This checklist summarizes the federal rules as written and covers the property search. It is general information, not tax or legal advice, and it does not apply the rules to your situation.</p>
+
+<div class="dates">
+  <div class="date"><b>Day 0 · transfer</b><div class="line"></div><small>The date the property you are giving up is transferred. Both periods start here. [2]</small></div>
+  <div class="date"><b>Day 45 · identify</b><div class="line"></div><small>Identification period ends at midnight on the 45th day after the transfer. [1][2]</small></div>
+  <div class="date"><b>Day 180 · receive</b><div class="line"></div><small>The 180th day after the transfer or your return due date (including extensions), whichever is earlier. Confirm with your CPA. [1][2][3]</small></div>
+</div>
+
+<h2>Before the sale closes</h2>
+<ul class="check">
+  <li>Talk to your CPA and a qualified intermediary about the exchange before the sale of the property you are giving up closes.</li>
+  <li>Write down your buy box: property type (multifamily, NNN, retail or other), area, price range, and how you plan to finance.</li>
+  <li>Start the replacement search now, so the 45 days are spent choosing rather than searching.</li>
+  <li>Ask your QI who should receive your identification and how they want it sent.</li>
+</ul>
+
+<h2>Days 1–45: build the short list</h2>
+<ul class="check">
+  <li>Tour and underwrite candidates. Request rent rolls, leases and operating statements, and check them against each other.</li>
+  <li>Decide with your QI which identification limit fits your plan: three properties of any value, or any number of properties whose total fair market value is not more than 200 percent of the property you are giving up. <span class="cite">[2] (c)(4)</span></li>
+  <li>Describe each property unambiguously, by legal description, street address or distinguishable name. <span class="cite">[2] (c)(3)</span></li>
+  <li>Line up backups in case a first choice falls through, within the limit you chose.</li>
+</ul>
+
+<h2>By midnight on day 45: identify in writing</h2>
+<ul class="check">
+  <li>Put the identification in a written document signed by you. <span class="cite">[2] (c)(2)</span></li>
+  <li>Send it before the period ends (hand delivered, mailed, faxed or otherwise sent) to the person obligated to transfer the replacement property to you, or to another person involved in the exchange who is not you or a disqualified person, often your QI. <span class="cite">[2] (c)(2)</span></li>
+  <li>Get written confirmation that it was received, and keep a copy.</li>
+</ul>
+
+<h2>Day 46 to the receipt deadline</h2>
+<ul class="check">
+  <li>Put identified property under contract and finish due diligence and financing.</li>
+  <li>Close on identified property before the receipt deadline above.</li>
+</ul>
+
+<div class="sig">
+  <pre>Bill Seery, MBA · Realtor
+Savings RE / United Realty Group
+FL Real Estate License 3333692
+bill@savingsre.com · (917) 805-4262
+5550 Glades Road Suite 305-3, Boca Raton, FL 33431</pre>
+  <div class="sources"><b>Sources</b> (read December 9, 2026)
+    <ol>
+      <li>26 U.S.C. §1031(a)(3), law.cornell.edu/uscode/text/26/1031</li>
+      <li>Treas. Reg. §1.1031(k)-1(b)(2), (c)(2)–(c)(4), law.cornell.edu/cfr/text/26/1.1031(k)-1</li>
+      <li>IRS, Instructions for Form 8824 (2026), irs.gov/instructions/i8824</li>
+    </ol>
+  </div>
+</div>
+<p class="legal">William "Bill" Seery is a licensed Florida Realtor (License 3333692). This content is not legal, tax, or financial advice. All property information is believed to be accurate but not guaranteed; buyers and sellers should verify all details independently. Equal Housing Opportunity.</p>
+</body>
+</html>
