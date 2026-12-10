@@ -79,3 +79,25 @@
 @media (max-width: 600px) {
   .landing-main .detail-section p, .faq p, .week-card .search-card-body p { font-size: 1rem; }
 }
+
+/* 1031 exchange page (/1031-exchange-replacement-properties/, 2026-12-09). */
+.landing-main.x1031-main { padding-top: 0.5rem; }
+.x1031-main .inquiry { margin-top: 0; }
+.x1031-main .form-group select { width: 100%; }
+.x1031-main .opt { font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--color-text-muted); }
+.x1031-main .form-success a { color: var(--color-primary); font-weight: 600; text-decoration: underline; }
+.x1031-clocks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin: 1.25rem 0 1.25rem; }
+.x1031-clock { border: 1px solid var(--color-border); border-top: 3px solid var(--color-primary); border-radius: 4px; padding: 0.9rem 1rem; background: #fff; }
+.x1031-clock-k { font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-primary); font-weight: 600; }
+.x1031-clock-v { font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; color: var(--color-accent); margin: 0.1rem 0 0.35rem; }
+.landing-main .x1031-clock p { font-size: 0.88rem; margin: 0; line-height: 1.55; }
+.x1031-callout { background: var(--color-primary-tint); border-left: 3px solid var(--color-primary); padding: 0.8rem 1rem; }
+.landing-main .x1031-src { font-size: 0.78rem; color: var(--color-text-muted); }
+.x1031-src a, .x1031-main .detail-section p a { color: var(--color-primary); text-decoration: underline; text-underline-offset: 2px; }
+.x1031-types { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin: 1rem 0 1.25rem; }
+.x1031-type { border: 1px solid var(--color-border); border-radius: 6px; padding: 1rem 1.1rem; display: flex; flex-direction: column; gap: 0.35rem; background: #fff; }
+.x1031-type h3 { font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; color: var(--color-accent); margin: 0; }
+.landing-main .x1031-type p { font-size: 0.88rem; margin: 0 0 0.35rem; line-height: 1.55; }
+.x1031-type a { color: var(--color-primary); font-weight: 600; font-size: 0.85rem; text-decoration: none; padding: 0.3rem 0; }
+.x1031-type a:hover { text-decoration: underline; }
+@media (max-width: 760px) { .x1031-clocks, .x1031-types { grid-template-columns: 1fr; } }
