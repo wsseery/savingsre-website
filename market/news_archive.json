@@ -1,11 +1,66 @@
 {
   "meta": {
     "created": "2026-07-06",
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "note": "Archive of items rotated off the live market/news_data.json 16-item list. Weekly refresh APPENDS dropped items here (newest first) - never delete. Same item schema as news_data.json. Not rendered on the site; kept for content reuse, history, and a future archive/search section.",
-    "count": 268
+    "count": 273
   },
   "items": [
+    {
+      "id": 279,
+      "date": "2026-12-03",
+      "title": "Fortune International lands $50M pre-development loan for Ora by Casa Tua in Brickell",
+      "summary": "Fortune International Group secured a $50M pre-development loan for the Ora by Casa Tua tower at 1210 Brickell Avenue, with Banesco and Pacific National Bank as lenders. The article notes Fortune's $817M Faena-branded construction loan, described as Florida's biggest construction loan.",
+      "source": "Commercial Observer",
+      "sourceUrl": "https://commercialobserver.com/2026/12/fortune-international-ora-casa-tua-brickell-miami/",
+      "category": "Development",
+      "importance": "low",
+      "archivedOn": "2026-12-11"
+    },
+    {
+      "id": 278,
+      "date": "2026-12-03",
+      "title": "S3 Capital lends $125M for Sabet Properties' 33-story 1600 Edgewater in Miami",
+      "summary": "S3 Capital provided a $125M construction loan for Sabet Properties' 33-story 1600 Edgewater in Miami's Arts & Entertainment district. Construction has been underway since August, with completion expected by summer 2029.",
+      "source": "Commercial Observer",
+      "sourceUrl": "https://commercialobserver.com/2026/12/s3-capital-sabet-properties-1600-edgewater/",
+      "category": "Development",
+      "importance": "medium",
+      "archivedOn": "2026-12-11"
+    },
+    {
+      "id": 277,
+      "date": "2026-12-03",
+      "title": "Riviera Beach approves Turnberry's 54-unit, 200-foot Singer Island condo",
+      "summary": "Riviera Beach's council voted 4-1 to approve a text amendment and site plan letting Turnberry build a 54-unit, 200-foot condo at 3930 North Ocean Drive, over a two-story parking pedestal with 121 spaces. The amendment relaxes setbacks in exchange for a minimum $100,000 payment to the city's parks fund. Turnberry paid $265,450 for the 3.3-acre site in 2019.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/03/turnberry-wins-approval-for-condo-on-singer-island/",
+      "category": "Development",
+      "importance": "medium",
+      "archivedOn": "2026-12-11"
+    },
+    {
+      "id": 276,
+      "date": "2026-12-03",
+      "title": "Miami's 15,400-unit rental pipeline ranks sixth nationally, Yardi finds",
+      "summary": "A Yardi analysis finds nearly 15,400 apartments under construction in Miami through 2030, the sixth-biggest pipeline in the U.S. and the largest among midsized cities. That equals 13% of the city's roughly 118,000-unit inventory. Florida has nearly 150K units underway, second only to Texas. South Florida only recently emerged from a three-year oversupply.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/03/miamis-rental-pipeline-ranks-6th-nationwide/",
+      "category": "Multifamily",
+      "importance": "medium",
+      "archivedOn": "2026-12-11"
+    },
+    {
+      "id": 275,
+      "date": "2026-12-03",
+      "title": "Nick Valenti sells non-waterfront Palm Beach home at 150 Clarke Ave for $49.9M",
+      "summary": "Restaurateur Nick Valenti and his wife sold their 9,260-SF, five-bedroom house at 150 Clarke Avenue off-market for $49.9M, about $5,400 per SF, to an entity named for the address. They paid $14.1M in 2016, a more than threefold gain. The 1930s home sits on a 0.78-acre double lot. Brown Harris Stevens brought the buyer.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/03/restauranteur-nick-valenti-sells-palm-beach-mansion/",
+      "category": "Luxury",
+      "importance": "medium",
+      "archivedOn": "2026-12-11"
+    },
     {
       "id": 274,
       "date": "2026-12-03",

@@ -1,5 +1,55 @@
 [
   {
+    "id": 295,
+    "date": "2026-12-11",
+    "title": "Integra pays $30M for Venetian Islands parcels beside Standard Miami Beach site",
+    "summary": "Entities tied to Integra Investments, planned developer of the Standard Spa, Miami Beach expansion, bought 0.9 acres near 40 Island Avenue for a combined $30 million in early December, per records and Vizzda. Includes a 30-unit building at 36 Island Ave and a $22M house at 10 Farrey Lane. TRD says the purchases are likely tied to the larger redevelopment.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/miami/2026/12/11/integra-buys-waterfront-land-near-standard-miami-beach-project/",
+    "category": "Development",
+    "importance": "medium"
+  },
+  {
+    "id": 294,
+    "date": "2026-12-11",
+    "title": "Sagard sells 241,620-SF Pembroke Pines warehouse for $74M to Bridge Logistics buyer",
+    "summary": "An affiliate of Sagard Real Estate sold the warehouse at 20351 Sheridan Street in Pembroke Pines, once home to Bang Energy, for $74 million, about $300 per square foot for 241,620 SF. The buyer's address is that of Bridge Logistics Properties, acquired last year by Apollo Global Management. Sagard last traded the property for $58.3M in 2021.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/data/miami/2026/top-deals-sagard-real-estate-sells-pembroke-pines-warehouse/",
+    "category": "Commercial/CRE",
+    "importance": "medium"
+  },
+  {
+    "id": 293,
+    "date": "2026-12-11",
+    "title": "Moishe Mana to buy two downtown Miami office towers for $45M in 1031 exchange",
+    "summary": "Moishe Mana, downtown Miami's biggest landlord with 80-plus buildings, has agreed to buy 44 West Flagler Street (23 stories, 1974) and 200 Southeast First Street (10 stories) for $45 million, a source told TRD. The deal is expected to be a 1031 exchange using proceeds from his Wynwood sale to Ken Griffin. The towers went through foreclosure on a $49.4M debt; the foreclosure judgment is under appeal.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/miami/2026/12/11/moishe-mana-to-pay-45-million-for-downtown-miami-offices/",
+    "category": "Commercial/CRE",
+    "importance": "medium"
+  },
+  {
+    "id": 292,
+    "date": "2026-12-11",
+    "title": "Terra, 1789 secure $94M Bank OZK loan for 405-unit Belvedere Park at ex-Palm Beach Kennel Club",
+    "summary": "Terra and the 1789 Real Estate Development Fund I landed a $94 million Bank OZK loan for Belvedere Park, a 405-unit multifamily project on 16 of the 42 acres at 1111 North Congress Avenue in unincorporated Palm Beach County. Easton Street Capital is operating partner. The group paid $20.9M for the site in 2025 and added land for $7.8M and $19.5M. Construction is slated to start next year.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/miami/2026/12/11/terra-1789-secure-94-million-palm-beach-construction-loan/",
+    "category": "Multifamily",
+    "importance": "high"
+  },
+  {
+    "id": 291,
+    "date": "2026-12-10",
+    "title": "Citizens board questions $2.9M broker fee as reinsurance costs fall to $2.8B",
+    "summary": "Florida Citizens pays Gallagher Re about $2.9M a year for reinsurance brokerage; Chairman Carlos Beruff says it should be $1.25M if coverage is halved. Reinsurance costs fell from $4.5B for 2025 to $2.8B for 2026 and are expected to drop again. About 3,700 commercial policies remain; the board meets Jan. 7 to consider rate decreases.",
+    "source": "Insurance Journal",
+    "sourceUrl": "https://www.insurancejournal.com/news/southeast/2026/12/10/895207.htm",
+    "category": "Policy/Insurance",
+    "importance": "medium"
+  },
+  {
     "id": 290,
     "date": "2026-12-09",
     "title": "Florida OIR touts rate-decrease filings from 8 more property insurers, avg. nearly 6%",
@@ -108,55 +158,5 @@
     "sourceUrl": "https://therealdeal.com/data/miami/2026/tv-mogul-ted-baums-palm-beach-home-sells-for-75-million/",
     "category": "Luxury",
     "importance": "high"
-  },
-  {
-    "id": 279,
-    "date": "2026-12-03",
-    "title": "Fortune International lands $50M pre-development loan for Ora by Casa Tua in Brickell",
-    "summary": "Fortune International Group secured a $50M pre-development loan for the Ora by Casa Tua tower at 1210 Brickell Avenue, with Banesco and Pacific National Bank as lenders. The article notes Fortune's $817M Faena-branded construction loan, described as Florida's biggest construction loan.",
-    "source": "Commercial Observer",
-    "sourceUrl": "https://commercialobserver.com/2026/12/fortune-international-ora-casa-tua-brickell-miami/",
-    "category": "Development",
-    "importance": "low"
-  },
-  {
-    "id": 278,
-    "date": "2026-12-03",
-    "title": "S3 Capital lends $125M for Sabet Properties' 33-story 1600 Edgewater in Miami",
-    "summary": "S3 Capital provided a $125M construction loan for Sabet Properties' 33-story 1600 Edgewater in Miami's Arts & Entertainment district. Construction has been underway since August, with completion expected by summer 2029.",
-    "source": "Commercial Observer",
-    "sourceUrl": "https://commercialobserver.com/2026/12/s3-capital-sabet-properties-1600-edgewater/",
-    "category": "Development",
-    "importance": "medium"
-  },
-  {
-    "id": 277,
-    "date": "2026-12-03",
-    "title": "Riviera Beach approves Turnberry's 54-unit, 200-foot Singer Island condo",
-    "summary": "Riviera Beach's council voted 4-1 to approve a text amendment and site plan letting Turnberry build a 54-unit, 200-foot condo at 3930 North Ocean Drive, over a two-story parking pedestal with 121 spaces. The amendment relaxes setbacks in exchange for a minimum $100,000 payment to the city's parks fund. Turnberry paid $265,450 for the 3.3-acre site in 2019.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/miami/2026/12/03/turnberry-wins-approval-for-condo-on-singer-island/",
-    "category": "Development",
-    "importance": "medium"
-  },
-  {
-    "id": 276,
-    "date": "2026-12-03",
-    "title": "Miami's 15,400-unit rental pipeline ranks sixth nationally, Yardi finds",
-    "summary": "A Yardi analysis finds nearly 15,400 apartments under construction in Miami through 2030, the sixth-biggest pipeline in the U.S. and the largest among midsized cities. That equals 13% of the city's roughly 118,000-unit inventory. Florida has nearly 150K units underway, second only to Texas. South Florida only recently emerged from a three-year oversupply.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/miami/2026/12/03/miamis-rental-pipeline-ranks-6th-nationwide/",
-    "category": "Multifamily",
-    "importance": "medium"
-  },
-  {
-    "id": 275,
-    "date": "2026-12-03",
-    "title": "Nick Valenti sells non-waterfront Palm Beach home at 150 Clarke Ave for $49.9M",
-    "summary": "Restaurateur Nick Valenti and his wife sold their 9,260-SF, five-bedroom house at 150 Clarke Avenue off-market for $49.9M, about $5,400 per SF, to an entity named for the address. They paid $14.1M in 2016, a more than threefold gain. The 1930s home sits on a 0.78-acre double lot. Brown Harris Stevens brought the buyer.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/miami/2026/12/03/restauranteur-nick-valenti-sells-palm-beach-mansion/",
-    "category": "Luxury",
-    "importance": "medium"
   }
 ]
