@@ -1,11 +1,22 @@
 {
   "meta": {
     "created": "2026-07-06",
-    "updated": "2026-12-11",
+    "updated": "2026-12-13",
     "note": "Archive of items rotated off the live market/news_data.json 16-item list. Weekly refresh APPENDS dropped items here (newest first) - never delete. Same item schema as news_data.json. Not rendered on the site; kept for content reuse, history, and a future archive/search section.",
-    "count": 273
+    "count": 274
   },
   "items": [
+    {
+      "id": 280,
+      "date": "2026-12-04",
+      "title": "Ted Baum estate on Palm Beach's Billionaires Row sells for full ask, $75M ($7,497/SF)",
+      "summary": "A Delaware-registered entity bought the Palm Beach waterfront estate at 1409 South Ocean Boulevard for its full $75 million asking price, about $7,497 per square foot. The 10,000-SF house sits on a 1.4-acre lot on the island's Billionaires Row. TV mogul Theodore Baum and his wife, Ruth, paid $7 million for the property in 2000.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/data/miami/2026/tv-mogul-ted-baums-palm-beach-home-sells-for-75-million/",
+      "category": "Luxury",
+      "importance": "high",
+      "archivedOn": "2026-12-13"
+    },
     {
       "id": 279,
       "date": "2026-12-03",
