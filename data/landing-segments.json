@@ -22,11 +22,11 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Property type",
-          "Commercial lease · Retail"
+          "Commercial lease \u00b7 Retail"
         ],
         [
           "Status",
@@ -54,7 +54,7 @@
         "nnn-net-lease-properties-for-sale"
       ],
       "agile_tag": "seg-lease-retail",
-      "form_placeholder": "e.g. 1,500–2,500 sq ft, Boca Raton or Delray, restaurant use, open by spring",
+      "form_placeholder": "e.g. 1,500\u20132,500 sq ft, Boca Raton or Delray, restaurant use, open by spring",
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
@@ -154,11 +154,11 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Property type",
-          "Commercial lease · Office"
+          "Commercial lease \u00b7 Office"
         ],
         [
           "Status",
@@ -286,11 +286,11 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Property type",
-          "Commercial lease · Industrial"
+          "Commercial lease \u00b7 Industrial"
         ],
         [
           "Status",
@@ -418,11 +418,11 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Property type",
-          "Commercial lease · Office"
+          "Commercial lease \u00b7 Office"
         ],
         [
           "Listing mentions",
@@ -554,7 +554,7 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Property type",
@@ -700,7 +700,7 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Property type",
@@ -736,7 +736,7 @@
         "mixed-use-properties-for-sale"
       ],
       "agile_tag": "seg-com-industrial",
-      "form_placeholder": "e.g. 10,000–20,000 sq ft warehouse to own, dock loading, Broward",
+      "form_placeholder": "e.g. 10,000\u201320,000 sq ft warehouse to own, dock loading, Broward",
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
@@ -846,7 +846,7 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Property type",
@@ -882,7 +882,7 @@
         "mixed-use-properties-for-sale"
       ],
       "agile_tag": "seg-com-office",
-      "form_placeholder": "e.g. 5,000–10,000 sq ft building for my firm to occupy, Palm Beach County",
+      "form_placeholder": "e.g. 5,000\u201310,000 sq ft building for my firm to occupy, Palm Beach County",
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
@@ -992,7 +992,7 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Property type",
@@ -1028,7 +1028,7 @@
         "retail-strip-centers-for-sale"
       ],
       "agile_tag": "seg-com-medical",
-      "form_placeholder": "e.g. 2,000–4,000 sq ft medical condo to own, near a hospital in Broward",
+      "form_placeholder": "e.g. 2,000\u20134,000 sq ft medical condo to own, near a hospital in Broward",
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
@@ -1121,7 +1121,7 @@
       "slug": "owner-user-office-flex-for-sale",
       "search_name": "WSS-LP-COM-OwnerUser",
       "category": "commercial-sale",
-      "short": "Owner-User Office & Flex $250K–$2M",
+      "short": "Owner-User Office & Flex $250K\u2013$2M",
       "h1": "Owner-User Office & Flex Condos for Sale Under $2M",
       "title": "Owner-User Office & Flex Condos Under $2M: South Florida",
       "description": "Office, flex and industrial property from $250K to $2M for business owners in Palm Beach, Broward and Miami-Dade. Refreshed weekly.",
@@ -1138,15 +1138,15 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Property type",
-          "Office · Industrial"
+          "Office \u00b7 Industrial"
         ],
         [
           "Price",
-          "$250K–$2M"
+          "$250K\u2013$2M"
         ],
         [
           "Status",
@@ -1284,7 +1284,7 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Property type",
@@ -1419,7 +1419,7 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Property type",
@@ -1455,7 +1455,7 @@
         "apartment-complexes-20-plus-units"
       ],
       "agile_tag": "seg-com-land",
-      "form_placeholder": "e.g. 1–3 acre site zoned for a medical building, Palm Beach County",
+      "form_placeholder": "e.g. 1\u20133 acre site zoned for a medical building, Palm Beach County",
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
@@ -1554,11 +1554,11 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Property type",
-          "Retail · Office · Industrial · Mixed use"
+          "Retail \u00b7 Office \u00b7 Industrial \u00b7 Mixed use"
         ],
         [
           "Lease",
@@ -1700,7 +1700,7 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Units",
@@ -1839,9 +1839,9 @@
       "slug": "small-multifamily-1m-to-3m",
       "search_name": "WSS-LP-MF-1Mto3M",
       "category": "multifamily",
-      "short": "Small Multifamily $1M–$3M",
+      "short": "Small Multifamily $1M\u2013$3M",
       "h1": "Small Multifamily for Sale: $1M to $3M",
-      "title": "Small Multifamily for Sale $1M–$3M in South Florida",
+      "title": "Small Multifamily for Sale $1M\u2013$3M in South Florida",
       "description": "Duplexes to small apartment buildings priced $1M to $3M in Palm Beach, Broward and Miami-Dade. Active listings refreshed weekly with commentary.",
       "subhead": "Premium small multifamily from $1M to $3M, updated every week.",
       "image": {
@@ -1856,7 +1856,7 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Units",
@@ -1864,7 +1864,7 @@
         ],
         [
           "Price",
-          "$1M–$3M"
+          "$1M\u2013$3M"
         ],
         [
           "Status",
@@ -1892,7 +1892,7 @@
         "mixed-use-properties-for-sale"
       ],
       "agile_tag": "seg-mf-small-1to3m",
-      "form_placeholder": "e.g. 4–8 units, $1.5M–$2.5M, near the beach in Broward",
+      "form_placeholder": "e.g. 4\u20138 units, $1.5M\u2013$2.5M, near the beach in Broward",
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
@@ -2012,7 +2012,7 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Units",
@@ -2048,7 +2048,7 @@
         "multifamily-under-1m"
       ],
       "agile_tag": "seg-mf-mid-5plus",
-      "form_placeholder": "e.g. 8–16 units, value-add, under $4M, Palm Beach or Broward",
+      "form_placeholder": "e.g. 8\u201316 units, value-add, under $4M, Palm Beach or Broward",
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
@@ -2168,7 +2168,7 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Units",
@@ -2204,7 +2204,7 @@
         "small-multifamily-1m-to-3m"
       ],
       "agile_tag": "seg-mf-large-20plus",
-      "form_placeholder": "e.g. 40–100 units, Class B value-add, Broward or Miami-Dade",
+      "form_placeholder": "e.g. 40\u2013100 units, Class B value-add, Broward or Miami-Dade",
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
@@ -2324,7 +2324,7 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Property type",
@@ -2459,7 +2459,7 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Property type",
@@ -2495,7 +2495,7 @@
         "condos-for-sale-under-500k"
       ],
       "agile_tag": "seg-res-lux-sfr",
-      "form_placeholder": "e.g. 4+ bedrooms, pool, east Boca or Fort Lauderdale, $2.5M–$4M",
+      "form_placeholder": "e.g. 4+ bedrooms, pool, east Boca or Fort Lauderdale, $2.5M\u2013$4M",
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
@@ -2594,15 +2594,15 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "View",
           "Direct ocean"
         ],
         [
-          "Size · Pool",
-          "3,000+ sq ft · Private pool"
+          "Size \u00b7 Pool",
+          "3,000+ sq ft \u00b7 Private pool"
         ],
         [
           "Price",
@@ -2630,7 +2630,7 @@
         "condos-for-sale-under-500k"
       ],
       "agile_tag": "seg-lux-oceanfront",
-      "form_placeholder": "e.g. oceanfront condo, 2–3 bedrooms, Highland Beach to Fort Lauderdale",
+      "form_placeholder": "e.g. oceanfront condo, 2\u20133 bedrooms, Highland Beach to Fort Lauderdale",
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
@@ -2729,15 +2729,15 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "View",
           "Intracoastal"
         ],
         [
-          "Size · Pool",
-          "3,000+ sq ft · Private pool"
+          "Size \u00b7 Pool",
+          "3,000+ sq ft \u00b7 Private pool"
         ],
         [
           "Price",
@@ -2864,7 +2864,7 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Communities",
@@ -2896,7 +2896,7 @@
         "condos-for-sale-under-500k"
       ],
       "agile_tag": "seg-lux-countryclub",
-      "form_placeholder": "e.g. golf community, non-mandatory membership, 3–4 bedrooms, Boca or Delray",
+      "form_placeholder": "e.g. golf community, non-mandatory membership, 3\u20134 bedrooms, Boca or Delray",
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
@@ -2978,24 +2978,24 @@
       "slug": "condos-for-sale-under-500k",
       "search_name": "WSS-LP-RES-Condo500K",
       "category": "residential-sale",
-      "short": "Condos Under $500K",
-      "h1": "Condos for Sale Under $500K in South Florida",
-      "title": "Condos for Sale Under $500K: Palm Beach, Broward, Dade",
-      "description": "Condos for sale under $500K in Palm Beach, Broward and Miami-Dade, with weekly counts of price changes as condo inventory grows. Updated weekly.",
-      "subhead": "Condominiums priced up to $500K, with weekly price-change counts.",
+      "short": "Water-View Condos Under $500K",
+      "h1": "Water-View Condos Under $500K, Recently Updated",
+      "title": "Water-View Condos Under $500K, Recently Updated",
+      "description": "Water-view condos under $500K, updated or remodeled, in Palm Beach, Broward and Miami-Dade. Current count and a link to every active listing.",
+      "subhead": "Water-view condominiums up to $500K that are listed as updated or remodeled.",
       "image": {
         "file": "condo-tower.svg",
         "alt": "Illustration of condominium towers by the water"
       },
       "intro": [
-        "This search tracks condominiums priced up to $500,000 across Palm Beach, Broward and Miami-Dade.",
-        "Condo inventory has been rising in South Florida, which gives buyers more choice and more room to negotiate, and many sellers have already adjusted their prices. A lower price is only a good deal if the building is sound, so Bill helps buyers review each association's reserves, inspection reports and any assessments before making an offer.",
-        "The search is refreshed weekly with the current count, how many listings have changed price, and a link to every active listing."
+        "This search tracks water-view condominiums priced up to $500,000 that are listed as updated or remodeled, across Palm Beach, Broward and Miami-Dade.",
+        "The View and Property Condition fields are entered by each listing agent, so they are a starting point, not a guarantee. A recent update says little about the building itself, so Bill helps buyers review each association's reserves, inspection reports and any assessments before making an offer.",
+        "The search is refreshed weekly with the current count and a link to every active listing."
       ],
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Property type",
@@ -3006,11 +3006,23 @@
           "Up to $500K"
         ],
         [
+          "View",
+          "Water"
+        ],
+        [
+          "Condition",
+          "Updated / Remodeled"
+        ],
+        [
           "Status",
           "Active"
         ]
       ],
       "faqs": [
+        [
+          "What does \"updated or remodeled\" mean here?",
+          "It is the Property Condition value a listing agent selects in the MLS. It does not describe the scope or quality of the work, so ask for details and have the unit inspected."
+        ],
         [
           "Why are some condo prices falling?",
           "Rising inventory, higher association fees and assessments in some older buildings, and insurance costs have all affected condo pricing. Conditions vary building by building."
@@ -3020,7 +3032,7 @@
           "The association's budget and reserve study, milestone or structural inspection reports, any current or approved special assessments, insurance, and rules on rentals and pets."
         ],
         [
-          "Can I negotiate below the reduced price?",
+          "Can I negotiate below the asking price?",
           "Often yes. Days on market, the building's financial health and recent sales in the same building all shape how much room there is."
         ]
       ],
@@ -3035,46 +3047,20 @@
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-07",
-        "result_count": 16361,
-        "prior_count": 16445,
+        "date": "2026-12-15",
+        "result_count": 334,
         "mls_url": "https://www.flexmls.com/link.html?1zfy78m4kgta,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=condos-for-sale-under-500k",
         "link_generated": "2026-12-07",
         "link_expires": "2027-01-06",
         "commentary": [
-          "This week the search shows 16,361 active listings across Palm Beach, Broward and Miami-Dade, down 84 from Nov 30, with a median asking price of $234,900. The median listing has been on the market 101 days, and 7,679 listings (47%) have changed price since they were listed.",
+          "This week the search shows 334 active water-view condos priced up to $500K and listed as updated or remodeled across Palm Beach, Broward and Miami-Dade.",
           "In October 2026, MIAMI REALTORS reported median condo sale prices of $397,500 in Miami-Dade (down from $400,000 a year earlier), $300,000 in Palm Beach (down from $315,000) and $240,300 in Broward (down from $259,000). Condo inventory stood at 12.7 months of supply in Miami-Dade, 10.6 months in Broward and 7.1 months in Palm Beach."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "16,361",
-            "source": "FlexMLS saved search WSS-LP-RES-Condo500K, run Dec 7, 2026"
-          },
-          {
-            "label": "Change in active listings since Nov 30, 2026",
-            "value": "-84",
-            "source": "16,445 on Nov 30 vs 16,361 on Dec 7, 2026, FlexMLS saved search WSS-LP-RES-Condo500K, run Dec 7, 2026"
-          },
-          {
-            "label": "Median list price",
-            "value": "$234,900",
-            "source": "FlexMLS saved search WSS-LP-RES-Condo500K, run Dec 7, 2026"
-          },
-          {
-            "label": "Median days on market",
-            "value": "101",
-            "source": "FlexMLS saved search WSS-LP-RES-Condo500K, run Dec 7, 2026"
-          },
-          {
-            "label": "Listings with a price change since listing",
-            "value": "7,679",
-            "source": "FlexMLS saved search WSS-LP-RES-Condo500K, run Dec 7, 2026"
-          },
-          {
-            "label": "Share of listings with a price change",
-            "value": "47%",
-            "source": "7,679 of 16,361, FlexMLS saved search WSS-LP-RES-Condo500K, run Dec 7, 2026"
+            "value": "334",
+            "source": "FlexMLS saved search WSS-LP-RES-Condo500K, run Dec 15, 2026"
           },
           {
             "label": "Miami-Dade median condo sale price, Oct 2026",
@@ -3125,35 +3111,11 @@
       },
       "history": [
         {
-          "date": "2026-10-31",
-          "result_count": 16097
-        },
-        {
-          "date": "2026-11-02",
-          "result_count": 15927
-        },
-        {
-          "date": "2026-11-09",
-          "result_count": 16096
-        },
-        {
-          "date": "2026-11-16",
-          "result_count": 16310
-        },
-        {
-          "date": "2026-11-23",
-          "result_count": 16410
-        },
-        {
-          "date": "2026-11-30",
-          "result_count": 16445
-        },
-        {
-          "date": "2026-12-07",
-          "result_count": 16361
+          "date": "2026-12-15",
+          "result_count": 334
         }
       ],
-      "source_search": "new (no price-reduced field exists in FlexMLS)"
+      "source_search": "new (criteria narrowed 2026-12-15: View = Water, Property Condition = Updated/Remodeled; earlier counts were for the broader search and are not comparable)"
     },
     {
       "slug": "homes-for-rent",
@@ -3161,7 +3123,7 @@
       "category": "residential-lease",
       "short": "Homes & Condos for Rent",
       "h1": "Homes & Condos for Rent: $2,500 to $5,000 a Month",
-      "title": "Homes & Condos for Rent $2,500–$5,000: South Florida",
+      "title": "Homes & Condos for Rent $2,500\u2013$5,000: South Florida",
       "description": "Annual-lease homes, townhomes and condos for rent from $2,500 to $5,000 a month in Palm Beach, Broward and Miami-Dade. Updated weekly.",
       "subhead": "Annual-lease homes, townhomes and condos from $2,500 to $5,000 a month, updated every week.",
       "image": {
@@ -3176,7 +3138,7 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Lease",
@@ -3184,7 +3146,7 @@
         ],
         [
           "Rent",
-          "$2,500–$5,000 / month"
+          "$2,500\u2013$5,000 / month"
         ],
         [
           "Status",
@@ -3198,7 +3160,7 @@
         ],
         [
           "Who pays the agent fee on a rental?",
-          "In most rentals the landlord pays the agent fee — we'll confirm before you sign."
+          "In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign."
         ],
         [
           "How much move-in money should I plan for?",
@@ -3327,11 +3289,11 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Lease",
-          "Monthly (1–11 months)"
+          "Monthly (1\u201311 months)"
         ],
         [
           "Furnished",
@@ -3363,7 +3325,7 @@
         "oceanfront-homes-for-sale"
       ],
       "agile_tag": "seg-rent-seasonal",
-      "form_placeholder": "e.g. furnished 2-bed condo near the beach, January–March, Delray or Boca",
+      "form_placeholder": "e.g. furnished 2-bed condo near the beach, January\u2013March, Delray or Boca",
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
@@ -3457,7 +3419,7 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Lease",
@@ -3479,7 +3441,7 @@
         ],
         [
           "Who pays the agent fee on a rental?",
-          "In most rentals the landlord pays the agent fee — we'll confirm before you sign."
+          "In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign."
         ],
         [
           "Do oceanfront condo buildings have extra approval steps?",
@@ -3566,7 +3528,7 @@
       "slug": "west-palm-beach-multifamily-for-sale",
       "search_name": "WSS-LP-MF-WPB-750Kto5M",
       "category": "multifamily",
-      "short": "West Palm Beach Multifamily $750K–$5M",
+      "short": "West Palm Beach Multifamily $750K\u2013$5M",
       "h1": "West Palm Beach Multifamily for Sale, $750K to $5M",
       "title": "West Palm Beach Multifamily for Sale: $750K to $5M",
       "description": "Triplexes, fourplexes and small apartment buildings for sale in West Palm Beach from $750K to $5M. Active listings refreshed weekly.",
@@ -3721,7 +3683,7 @@
       "slug": "nnn-properties-1m-to-10m",
       "search_name": "WSS-LP-COM-NNN-1Mto10M",
       "category": "commercial-sale",
-      "short": "NNN Properties $1M–$10M",
+      "short": "NNN Properties $1M\u2013$10M",
       "h1": "NNN Net-Lease Properties for Sale, $1M to $10M",
       "title": "NNN Properties for Sale $1M to $10M: South Florida",
       "description": "Triple-net leased retail, office, industrial and mixed-use properties from $1M to $10M in Palm Beach, Broward and Miami-Dade, refreshed weekly.",
@@ -3738,11 +3700,11 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Property type",
-          "Retail · Office · Industrial · Mixed use"
+          "Retail \u00b7 Office \u00b7 Industrial \u00b7 Mixed use"
         ],
         [
           "Lease",
@@ -3774,7 +3736,7 @@
         "west-palm-beach-multifamily-for-sale"
       ],
       "agile_tag": "seg-com-nnn-1m10m",
-      "form_placeholder": "e.g. single-tenant NNN $2M–$5M, 7%+ cap, 10+ years left on the lease",
+      "form_placeholder": "e.g. single-tenant NNN $2M\u2013$5M, 7%+ cap, 10+ years left on the lease",
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
@@ -3821,7 +3783,7 @@
           },
           {
             "label": "Listings by sub-type, Nov 1 run",
-            "value": "10 retail · 3 office · 2 industrial · 1 mixed use",
+            "value": "10 retail \u00b7 3 office \u00b7 2 industrial \u00b7 1 mixed use",
             "source": "FlexMLS saved search WSS-LP-COM-NNN-1Mto10M, run Nov 1, 2026"
           },
           {
@@ -3892,7 +3854,7 @@
       "criteria": [
         [
           "Area",
-          "Palm Beach · Broward · Miami-Dade"
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
         ],
         [
           "Property type",
