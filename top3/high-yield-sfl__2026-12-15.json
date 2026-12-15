@@ -1,0 +1,224 @@
+{
+ "segment": "high-yield-sfl",
+ "collection": "curated",
+ "template": "curated-generic",
+ "label": "High-Yield Multifamily — 8%+ Cap",
+ "tagline": "Top 10 · Florida statewide · 5-25 units · $1-5M · ranked by cap rate",
+ "search_name": "Crexi (FL pull)",
+ "generated": "2026-12-15",
+ "pdf": "pdf/high-yield-sfl__2026-12-15.pdf",
+ "expires": "2027-01-14",
+ "total_results": 10,
+ "metric_label": "Cap rate",
+ "methodology": "Crexi Florida pull 2026-12-15 from the signed-in Crexi search (Florida/county/city location, property-type, price, unit and cap-rate filters, cap-rate sort) with each shortlisted listing's detail page read for Sub Type, units, square footage, class and NOI. 5-25 unit multifamily, $1-5M, cap floor 8% (relaxed to 7% where thin). Hospitality, RV/mobile-home mixes, development sites, mixed-use and 'subject-to' structured listings excluded, along with listings whose cap rate is a pro-forma or projected figure; implausible caps dropped. This run: 56 statewide listings met 5-25 units / $1-5M / 7%+ after screens (14 at 8%+); top 10 shown.",
+ "items": [
+  {
+   "id": "high-yield-sfl-2026-12-15-01",
+   "analytics_id": "A-02822",
+   "rank": 1,
+   "submarket": "Daytona Beach",
+   "profile": "23-Unit Multifamily",
+   "price_band": "$2M-$2.5M",
+   "cap_label": "~11.45% cap",
+   "desc": "23-Unit Multifamily in Daytona Beach; ~11.45% cap, 23 units, ~7.0K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 23-Unit Multifamily, Daytona Beach (~11.45% cap)",
+   "highlights": [
+    "Investor: ~24-26% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~7.0K sq ft",
+    "value-add / below-market rents"
+   ],
+   "inv_line": [
+    "~24-26% est. cash-on-cash (25% down, IO @ ~7%)"
+   ]
+  },
+  {
+   "id": "high-yield-sfl-2026-12-15-02",
+   "analytics_id": "A-02823",
+   "rank": 2,
+   "submarket": "Miami",
+   "profile": "10-Unit Multifamily",
+   "price_band": "$2.5M-$3M",
+   "cap_label": "~9.80% cap",
+   "desc": "10-Unit Multifamily in Miami; ~9.80% cap, 10 units, ~2.8K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 10-Unit Multifamily, Miami (~9.80% cap)",
+   "highlights": [
+    "Investor: ~17-19% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~2.8K sq ft",
+    "Class B",
+    "income from short-term-rental operations"
+   ],
+   "inv_line": [
+    "~17-19% est. cash-on-cash (25% down, IO @ ~7%)",
+    "income from short-term-rental operations"
+   ]
+  },
+  {
+   "id": "high-yield-sfl-2026-12-15-03",
+   "analytics_id": "A-02824",
+   "rank": 3,
+   "submarket": "Daytona Beach",
+   "profile": "13-Unit Multifamily",
+   "price_band": "$1M-$1.5M",
+   "cap_label": "~9.78% cap",
+   "desc": "13-Unit Multifamily in Daytona Beach; ~9.78% cap, 13 units, ~6.6K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 13-Unit Multifamily, Daytona Beach (~9.78% cap)",
+   "highlights": [
+    "Investor: ~17-19% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~6.6K sq ft",
+    "value-add / below-market rents",
+    "seller financing available"
+   ],
+   "inv_line": [
+    "~17-19% est. cash-on-cash (25% down, IO @ ~7%)",
+    "seller financing available"
+   ]
+  },
+  {
+   "id": "high-yield-sfl-2026-12-15-04",
+   "analytics_id": "A-02825",
+   "rank": 4,
+   "submarket": "Miami",
+   "profile": "10-Unit Multifamily",
+   "price_band": "$3M-$4M",
+   "cap_label": "~9.50% cap",
+   "desc": "10-Unit Multifamily in Miami; ~9.50% cap, 10 units, ~5.6K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 10-Unit Multifamily, Miami (~9.50% cap)",
+   "highlights": [
+    "Investor: ~16-18% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~5.6K sq ft",
+    "Class B",
+    "price reduced"
+   ],
+   "inv_line": [
+    "~16-18% est. cash-on-cash (25% down, IO @ ~7%)",
+    "price reduced"
+   ]
+  },
+  {
+   "id": "high-yield-sfl-2026-12-15-05",
+   "analytics_id": "A-02826",
+   "rank": 5,
+   "submarket": "Fort Lauderdale",
+   "profile": "9-Unit Multifamily",
+   "price_band": "$2M-$2.5M",
+   "cap_label": "~9.38% cap",
+   "desc": "9-Unit Multifamily in Fort Lauderdale; ~9.38% cap, 9 units, ~3.8K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 9-Unit Multifamily, Fort Lauderdale (~9.38% cap)",
+   "highlights": [
+    "Investor: ~16-18% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~3.8K sq ft",
+    "Class B",
+    "price reduced",
+    "income from short-term-rental operations"
+   ],
+   "inv_line": [
+    "~16-18% est. cash-on-cash (25% down, IO @ ~7%)",
+    "price reduced",
+    "income from short-term-rental operations"
+   ]
+  },
+  {
+   "id": "high-yield-sfl-2026-12-15-06",
+   "analytics_id": "A-02827",
+   "rank": 6,
+   "submarket": "Jacksonville",
+   "profile": "10-Unit Multifamily",
+   "price_band": "$1M-$1.5M",
+   "cap_label": "~9.37% cap",
+   "desc": "10-Unit Multifamily in Jacksonville; ~9.37% cap, 10 units, ~8.4K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 10-Unit Multifamily, Jacksonville (~9.37% cap)",
+   "highlights": [
+    "Investor: ~15-17% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~8.4K sq ft",
+    "Class B",
+    "Opportunity Zone"
+   ],
+   "inv_line": [
+    "~15-17% est. cash-on-cash (25% down, IO @ ~7%)",
+    "Opportunity Zone"
+   ]
+  },
+  {
+   "id": "high-yield-sfl-2026-12-15-07",
+   "analytics_id": "A-02828",
+   "rank": 7,
+   "submarket": "Panama City",
+   "profile": "14-Unit Multifamily",
+   "price_band": "$1M-$1.5M",
+   "cap_label": "~9.25% cap",
+   "desc": "14-Unit Multifamily in Panama City; ~9.25% cap, 14 units, ~4.3K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 14-Unit Multifamily, Panama City (~9.25% cap)",
+   "highlights": [
+    "Investor: ~15-17% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~4.3K sq ft",
+    "Class B"
+   ],
+   "inv_line": [
+    "~15-17% est. cash-on-cash (25% down, IO @ ~7%)"
+   ]
+  },
+  {
+   "id": "high-yield-sfl-2026-12-15-08",
+   "analytics_id": "A-02829",
+   "rank": 8,
+   "submarket": "Hudson",
+   "profile": "11-Unit Multifamily",
+   "price_band": "$1.5M-$2M",
+   "cap_label": "~9.13% cap",
+   "desc": "11-Unit Multifamily in Hudson; ~9.13% cap, 11 units, ~7.3K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 11-Unit Multifamily, Hudson (~9.13% cap)",
+   "highlights": [
+    "Investor: ~15-17% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~7.3K sq ft",
+    "Class B",
+    "Opportunity Zone",
+    "reported fully occupied"
+   ],
+   "inv_line": [
+    "~15-17% est. cash-on-cash (25% down, IO @ ~7%)",
+    "Opportunity Zone"
+   ]
+  },
+  {
+   "id": "high-yield-sfl-2026-12-15-09",
+   "analytics_id": "A-02830",
+   "rank": 9,
+   "submarket": "Venice",
+   "profile": "5-Unit Multifamily",
+   "price_band": "$1M-$1.5M",
+   "cap_label": "~9.00% cap",
+   "desc": "5-Unit Multifamily in Venice; ~9.00% cap, 5 units, ~1.6K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 5-Unit Multifamily, Venice (~9.00% cap)",
+   "highlights": [
+    "Investor: ~14-16% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~1.6K sq ft",
+    "Class B"
+   ],
+   "inv_line": [
+    "~14-16% est. cash-on-cash (25% down, IO @ ~7%)"
+   ]
+  },
+  {
+   "id": "high-yield-sfl-2026-12-15-10",
+   "analytics_id": "A-02831",
+   "rank": 10,
+   "submarket": "St. Petersburg",
+   "profile": "24-Unit Condo Rental Portfolio",
+   "price_band": "$3M-$4M",
+   "cap_label": "~8.44% cap",
+   "desc": "24-Unit Condo Rental Portfolio in St. Petersburg; ~8.44% cap, 24 units, ~18.9K sq ft. Exact address & financials on request.",
+   "inquiry_subject": "Inquiry: 24-Unit Condo Rental Portfolio, St. Petersburg (~8.44% cap)",
+   "highlights": [
+    "Investor: ~12-14% est. cash-on-cash (25% down, IO @ ~7%)",
+    "~18.9K sq ft",
+    "Class A",
+    "seller financing available",
+    "value-add / below-market rents"
+   ],
+   "inv_line": [
+    "~12-14% est. cash-on-cash (25% down, IO @ ~7%)",
+    "seller financing available"
+   ]
+  }
+ ]
+}
