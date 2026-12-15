@@ -3718,6 +3718,90 @@
       ]
     },
     {
+      "slug": "multifamily-2-to-8-units-near-beach",
+      "search_name": "WSS-LP-MF-2to8-NearBeach",
+      "category": "multifamily",
+      "short": "Multifamily 2–8 Units Near the Beach",
+      "h1": "Multifamily 2–8 Units for Sale Near the Beach",
+      "title": "Multifamily 2–8 Units Near the Beach: Jupiter to Hollywood",
+      "description": "Duplexes through eight-unit buildings for sale near the beach from Jupiter to Hollywood, $500K to $5M. Active listings refreshed weekly.",
+      "subhead": "Two- to eight-unit income properties near the beach, Jupiter to Hollywood, $500K to $5M, updated every week.",
+      "image": {
+        "file": "small-mf.svg",
+        "alt": "Illustration of a two-story fourplex with palm trees"
+      },
+      "intro": [
+        "This search tracks residential income property with two to eight units for sale along the coast from Jupiter and Tequesta south to about Hollywood: duplexes, triplexes, fourplexes and small apartment buildings priced from $500,000 to $5 million, east of the Intracoastal and within walking distance of the beach.",
+        "Near-beach small multifamily is often valued for its location, so it pays to check rents, expenses, insurance (including wind and flood) and the age and condition of the building before the numbers are trusted. Bill helps buyers do that and pulls the income detail when a listing does not publish it.",
+        "Each week the search is re-run, and this page shows the count and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Jupiter to Hollywood, east of the Intracoastal / walking distance to the beach"
+        ],
+        [
+          "Units",
+          "2 to 8"
+        ],
+        [
+          "Price",
+          "$500K to $5M"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "How near the beach are these properties?",
+          "The search covers three coastal areas between Jupiter/Tequesta and about Hollywood, drawn to capture properties east of the Intracoastal and within walking distance of the beach. Exact distance varies by listing, so check the address on the map before you count on it."
+        ],
+        [
+          "What expenses should I budget for?",
+          "Property taxes, insurance (including wind and flood where required), repairs and reserves, utilities you pay, and vacancy. Insurance is a major line item near the coast, so get a quote early."
+        ],
+        [
+          "Can I finance a duplex or fourplex with a residential loan?",
+          "Properties with up to four units can often use residential financing, including owner-occupied options. Five- to eight-unit buildings are typically financed as commercial loans. A lender confirms what applies to you."
+        ]
+      ],
+      "related": [
+        "multifamily-under-1m",
+        "small-multifamily-1m-to-3m",
+        "apartment-buildings-5-plus-units",
+        "west-palm-beach-multifamily-for-sale"
+      ],
+      "agile_tag": "seg-mf-2to8-nearbeach",
+      "form_placeholder": "e.g. fourplex within walking distance of the beach, under $2M, with current rent roll",
+      "new_search": true,
+      "criteria_verified": true,
+      "weekly": {
+        "date": "2026-12-15",
+        "result_count": 165,
+        "mls_url": "https://my.flexmls.com/williamseery/search/email_links/20261215185139151340000000/listings",
+        "link_generated": "2026-12-15",
+        "link_expires": "2027-01-14",
+        "commentary": [
+          "This week the search shows 165 active listings from Jupiter to Hollywood, 2 to 8 units, $500K to $5M. This is the first run of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "165",
+            "source": "FlexMLS saved search WSS-LP-MF-2to8-NearBeach, run Dec 15, 2026"
+          }
+        ]
+      },
+      "history": [
+        {
+          "date": "2026-12-15",
+          "result_count": 165
+        }
+      ]
+    },
+    {
       "slug": "nnn-properties-1m-to-10m",
       "search_name": "WSS-LP-COM-NNN-1Mto10M",
       "category": "commercial-sale",
