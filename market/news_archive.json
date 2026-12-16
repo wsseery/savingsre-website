@@ -1,11 +1,55 @@
 {
   "meta": {
     "created": "2026-07-06",
-    "updated": "2026-12-13",
+    "updated": "2026-12-15",
     "note": "Archive of items rotated off the live market/news_data.json 16-item list. Weekly refresh APPENDS dropped items here (newest first) - never delete. Same item schema as news_data.json. Not rendered on the site; kept for content reuse, history, and a future archive/search section.",
-    "count": 274
+    "count": 278
   },
   "items": [
+    {
+      "id": 284,
+      "date": "2026-12-07",
+      "title": "Bucs owner Joel Glazer buys Palm Beach mansion at 5 Via Los Incas for $68M",
+      "summary": "Tampa Bay Buccaneers owner Joel Glazer bought 5 Via Los Incas in Palm Beach for $68 million, about $8,680/SF for the 7,800-SF house. The seller was the Finneran Family Foundation, which took over the property earlier this year; William Buckley Finneran paid $17 million for it in 2007. The deal closed Dec. 4 per TRD's top-deals digest.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/data/miami/2026/top-deals-tampa-bay-bucs-owners-palm-beach-mansion/",
+      "category": "Luxury",
+      "importance": "medium",
+      "archivedOn": "2026-12-15"
+    },
+    {
+      "id": 283,
+      "date": "2026-12-07",
+      "title": "Aldo Stark's 'Villa Skyfall' sells for $59.5M, a Delray Beach area record",
+      "summary": "The 22,440-SF spec mansion at 16121 Quiet Vista Circle in Stone Creek Ranch sold for $59.5 million, about $2,650/SF, after going under contract in November asking $85 million. Wells Fargo provided a $35.5 million loan. Stark paid $5.9 million for the 2.5-acre lot in 2024. Mark Wahlberg's nearby estate also sold, for $38 million (about $2,080/SF), for a combined $97.5 million.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/07/aldo-starks-villa-skyfall-mansion-sells-for-60-million/",
+      "category": "Luxury",
+      "importance": "high",
+      "archivedOn": "2026-12-15"
+    },
+    {
+      "id": 282,
+      "date": "2026-12-07",
+      "title": "Related Ross takes 50% of West Palm's Transit Village; Boston Children's eyes 1M SF hospital",
+      "summary": "Steve Ross' Related Ross bought a 50 percent stake, for an undisclosed price, in the long-stalled Transit Village at 150 Clearwater Drive in West Palm Beach, alongside Related Group, BH Group, Teddy Sagi and Michael Masanoff. Boston Children's Hospital is slated to open a roughly 1 million-square-foot nonprofit hospital on the 6.6-acre site, so the 2022-approved plan of nearly 1,000 units may be reconfigured.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/07/steve-ross-partners-on-perez-and-toledanos-transit-village-lines-up-boston-childrens-hospital/",
+      "category": "Development",
+      "importance": "high",
+      "archivedOn": "2026-12-15"
+    },
+    {
+      "id": 281,
+      "date": "2026-12-04",
+      "title": "Canada Global lands $90M refi on Aventura Corporate Center after Flow asset swap",
+      "summary": "Bank Hapoalim provided a three-year, $90 million refinancing for the 251,770-SF Aventura Corporate Center, which closed Nov. 4. A day earlier, Adam Neumann's Flow swapped its Aventura interests for Canada Global's stake in the 15.9-acre Biscayne 85 site near El Portal, with no cash exchanged. Aventura plans for two 32-story towers with 720 apartments continue without the Flow brand.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/04/adam-neumanns-flow-canada-global-swap-projects/",
+      "category": "Commercial/CRE",
+      "importance": "medium",
+      "archivedOn": "2026-12-15"
+    },
     {
       "id": 280,
       "date": "2026-12-04",

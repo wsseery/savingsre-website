@@ -1,5 +1,45 @@
 [
   {
+    "id": 300,
+    "date": "2026-12-15",
+    "title": "PPG plans 22-story, 286,000-SF office tower 'The Layne' in Hallandale Beach Opportunity Zone",
+    "summary": "PPG Development plans The Layne, a 286,000-square-foot, 22-story office building at 1800 E. Hallandale Beach Blvd that will serve as its headquarters. It includes 696 parking spaces, 9,060 SF of ground-floor retail and 40,000 SF of amenities. The site falls in a newly designated Opportunity Zone under the OZ 2.0 designations that take effect Jan. 1 and run through the end of 2036.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/miami/2026/12/15/ari-pearl-plans-hallandale-beach-office-tower-in-oz-2-0/",
+    "category": "Development",
+    "importance": "medium"
+  },
+  {
+    "id": 299,
+    "date": "2026-12-15",
+    "title": "Coral Gables nearly doubles allowed heights to 190.5 ft on block near Miracle Mile",
+    "summary": "The Coral Gables City Commission voted unanimously to raise allowed building heights from 97 feet to 190.5 feet, about 19 stories, on a 1-acre block of six parcels along Aragon Avenue, Salzedo Street and Le Jeune Road. The Mediterranean Bonus can add one or two more stories, or up to 25 percent more residential density. The change follows the city's 2002 plan to channel taller projects onto parallel corridors.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/miami/2026/12/15/coral-gables-ups-building-heights-near-miracle-mile/",
+    "category": "Development",
+    "importance": "medium"
+  },
+  {
+    "id": 298,
+    "date": "2026-12-15",
+    "title": "Florida Peninsula Insurance affiliate pays $18M for 60,600-SF Boca Raton office from AmTrust",
+    "summary": "An entity linked to Florida Peninsula Insurance Company bought the 60,600-square-foot Congress Corporate Center at 903 NW 65th Street in Boca Raton for $18 million, roughly $300 per square foot. The seller was an AmTrust Financial-linked entity, and the 3.2-acre property last traded for $5.5 million in 2010. Cushman & Wakefield represented the buyer and CBRE the seller.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/data/miami/2026/florida-peninsula-insurance-co-buys-boca-office-building/",
+    "category": "Commercial/CRE",
+    "importance": "medium"
+  },
+  {
+    "id": 297,
+    "date": "2026-12-15",
+    "title": "Miami's top 10 listings ask $85M+ for $1.3B combined as ultra-luxury inventory mismatch persists",
+    "summary": "The top 10 homes listed in Miami-Dade ask $85 million and up, a combined $1.3 billion, led by John Devaney's 485 West Matheson Drive estate in Key Biscayne at $237 million. Agents say buyers seeking $50 million to $100 million homes still struggle to find turnkey waterfront properties in prime locations, while some sellers are asking prices brokers call 'insane.' Brokers still describe strong demand for trophy properties.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/miami/2026/12/15/miamis-ultra-luxury-housing-market-faces-inventory-mismatch/",
+    "category": "Luxury",
+    "importance": "high"
+  },
+  {
     "id": 296,
     "date": "2026-12-11",
     "title": "Cat Fund 'buffer layer' idea gets mixed reactions at Florida Chamber insurance summit",
@@ -117,46 +157,6 @@
     "source": "The Real Deal",
     "sourceUrl": "https://therealdeal.com/miami/2026/12/07/united-developers-usa-sphere-properties-jv-on-multifamily/",
     "category": "Multifamily",
-    "importance": "medium"
-  },
-  {
-    "id": 284,
-    "date": "2026-12-07",
-    "title": "Bucs owner Joel Glazer buys Palm Beach mansion at 5 Via Los Incas for $68M",
-    "summary": "Tampa Bay Buccaneers owner Joel Glazer bought 5 Via Los Incas in Palm Beach for $68 million, about $8,680/SF for the 7,800-SF house. The seller was the Finneran Family Foundation, which took over the property earlier this year; William Buckley Finneran paid $17 million for it in 2007. The deal closed Dec. 4 per TRD's top-deals digest.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/data/miami/2026/top-deals-tampa-bay-bucs-owners-palm-beach-mansion/",
-    "category": "Luxury",
-    "importance": "medium"
-  },
-  {
-    "id": 283,
-    "date": "2026-12-07",
-    "title": "Aldo Stark's 'Villa Skyfall' sells for $59.5M, a Delray Beach area record",
-    "summary": "The 22,440-SF spec mansion at 16121 Quiet Vista Circle in Stone Creek Ranch sold for $59.5 million, about $2,650/SF, after going under contract in November asking $85 million. Wells Fargo provided a $35.5 million loan. Stark paid $5.9 million for the 2.5-acre lot in 2024. Mark Wahlberg's nearby estate also sold, for $38 million (about $2,080/SF), for a combined $97.5 million.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/miami/2026/12/07/aldo-starks-villa-skyfall-mansion-sells-for-60-million/",
-    "category": "Luxury",
-    "importance": "high"
-  },
-  {
-    "id": 282,
-    "date": "2026-12-07",
-    "title": "Related Ross takes 50% of West Palm's Transit Village; Boston Children's eyes 1M SF hospital",
-    "summary": "Steve Ross' Related Ross bought a 50 percent stake, for an undisclosed price, in the long-stalled Transit Village at 150 Clearwater Drive in West Palm Beach, alongside Related Group, BH Group, Teddy Sagi and Michael Masanoff. Boston Children's Hospital is slated to open a roughly 1 million-square-foot nonprofit hospital on the 6.6-acre site, so the 2022-approved plan of nearly 1,000 units may be reconfigured.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/miami/2026/12/07/steve-ross-partners-on-perez-and-toledanos-transit-village-lines-up-boston-childrens-hospital/",
-    "category": "Development",
-    "importance": "high"
-  },
-  {
-    "id": 281,
-    "date": "2026-12-04",
-    "title": "Canada Global lands $90M refi on Aventura Corporate Center after Flow asset swap",
-    "summary": "Bank Hapoalim provided a three-year, $90 million refinancing for the 251,770-SF Aventura Corporate Center, which closed Nov. 4. A day earlier, Adam Neumann's Flow swapped its Aventura interests for Canada Global's stake in the 15.9-acre Biscayne 85 site near El Portal, with no cash exchanged. Aventura plans for two 32-story towers with 720 apartments continue without the Flow brand.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/miami/2026/12/04/adam-neumanns-flow-canada-global-swap-projects/",
-    "category": "Commercial/CRE",
     "importance": "medium"
   }
 ]
