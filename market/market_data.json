@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-15",
-    "period": "Residential through October 2026; rates as of December 15, 2026",
+    "updated": "2026-12-16",
+    "period": "Residential through November 2026; rates as of December 15, 2026",
     "coverage": "SE Florida (Miami-Dade, Broward, Palm Beach, Martin, St. Lucie) + statewide FL",
     "disclaimer": "Figures compiled from public market reports (Florida Realtors, MIAMI Realtors, CBRE, Freddie Mac, FL OIR) and are informational only - not investment, tax, or financial advice. Deemed reliable but not guaranteed.",
     "note_source": "County residential metrics are pulled monthly from the MIAMI REALTORS + RWorld county statistics releases (miamirealtors.com, MIAMI MLS + BeachesMLS), published ~the 16th-17th for the prior month; the statewide row comes from the Florida Realtors Monthly Market Summary (floridarealtors.org/newsroom/market-data). Note: as of September 2026 the Florida Realtors county report generator requires member login, so the public MIAMI REALTORS county releases are the county source. This replaced the RAPB-GFLR ShowingTime MMI as the residential source on 2026-07-23."
@@ -15,56 +15,56 @@
       "Closed Sales YoY",
       "Homes for Sale YoY"
     ],
-    "source": "October 2026. County rows: MIAMI REALTORS + RWorld October 2026 county statistics (released November 16, 2026; MIAMI MLS + BeachesMLS). Statewide row: Florida Realtors Monthly Market Summary, October 2026 (released November 16, 2026). Next release December 16, 2026.",
+    "source": "November 2026. County rows: MIAMI REALTORS + RWorld November 2026 county statistics (released December 15, 2026; MIAMI MLS + BeachesMLS). Statewide row: Florida Realtors Research November 2026 figures as reported by MIAMI REALTORS (December 15, 2026); statewide inventory not yet published.",
     "note": "SF Median = single-family median sale price; Condo Median = townhouse/condo median sale price. Closed Sales YoY and Homes for Sale YoY are single-family, year-over-year.",
     "rows": [
       {
         "area": "Miami-Dade County",
-        "sfMedian": "$706,000",
-        "sfYoy": "+3.5%",
-        "condoMedian": "$397,500",
-        "closedYoy": "-11.8%",
-        "homesYoy": "-13.8%"
+        "sfMedian": "$700,000",
+        "sfYoy": "+4.3%",
+        "condoMedian": "$397,490",
+        "closedYoy": "-11.9%",
+        "homesYoy": "-13.1%"
       },
       {
         "area": "Broward County",
-        "sfMedian": "$610,000",
-        "sfYoy": "-0.2%",
-        "condoMedian": "$240,300",
-        "closedYoy": "-14.0%",
-        "homesYoy": "-16.7%"
+        "sfMedian": "$650,000",
+        "sfYoy": "+8.3%",
+        "condoMedian": "$257,000",
+        "closedYoy": "-17.5%",
+        "homesYoy": "-13.8%"
       },
       {
         "area": "Palm Beach County",
-        "sfMedian": "$682,500",
-        "sfYoy": "+6.1%",
-        "condoMedian": "$300,000",
-        "closedYoy": "-13.8%",
-        "homesYoy": "-16.8%"
+        "sfMedian": "$673,000",
+        "sfYoy": "+11.2%",
+        "condoMedian": "$302,000",
+        "closedYoy": "-12.6%",
+        "homesYoy": "-12.9%"
       },
       {
         "area": "Martin County",
-        "sfMedian": "$628,000",
-        "sfYoy": "+4.7%",
-        "condoMedian": "$235,000",
-        "closedYoy": "-17.7%",
-        "homesYoy": "-11.9%"
+        "sfMedian": "$595,000",
+        "sfYoy": "+0.5%",
+        "condoMedian": "$230,000",
+        "closedYoy": "-13.9%",
+        "homesYoy": "-5.1%"
       },
       {
         "area": "St. Lucie County",
-        "sfMedian": "$399,950",
-        "sfYoy": "+2.6%",
-        "condoMedian": "$320,000",
-        "closedYoy": "-19.5%",
-        "homesYoy": "+0.4%"
+        "sfMedian": "$399,900",
+        "sfYoy": "+2.1%",
+        "condoMedian": "$286,000",
+        "closedYoy": "-17.8%",
+        "homesYoy": "+1.4%"
       },
       {
         "area": "Florida (statewide)",
-        "sfMedian": "$420,000",
-        "sfYoy": "+2.2%",
-        "condoMedian": "$290,000",
-        "closedYoy": "-10.1%",
-        "homesYoy": "-7.4%"
+        "sfMedian": "$416,185",
+        "sfYoy": "+1.5%",
+        "condoMedian": "$295,000",
+        "closedYoy": "-10.8%",
+        "homesYoy": "n/a"
       }
     ]
   },
