@@ -1,11 +1,66 @@
 {
   "meta": {
     "created": "2026-07-06",
-    "updated": "2026-12-15",
+    "updated": "2026-12-17",
     "note": "Archive of items rotated off the live market/news_data.json 16-item list. Weekly refresh APPENDS dropped items here (newest first) - never delete. Same item schema as news_data.json. Not rendered on the site; kept for content reuse, history, and a future archive/search section.",
-    "count": 278
+    "count": 283
   },
   "items": [
+    {
+      "id": 289,
+      "date": "2026-12-09",
+      "title": "Miami-Dade backs 'two-hotel solution' at MIA; Ross-Soffer Westin revived at 498 keys",
+      "summary": "Miami-Dade commissioners directed the mayor to pursue two airport hotels and return within 30 days with term sheets: a Parmco Hotel Holdings proposal and a revised deal with FDR Miami Hotel, the Related Ross-Fontainebleau JV. FDR now proposes a 498-key, nine-level Westin on 1.8 acres, up from 451 keys, subject to FAA and Marriott approval. Opening is estimated for late 2030.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/09/miami-airport-hotel-plan-back-on-for-steve-ross-jeff-soffer/",
+      "category": "Commercial/CRE",
+      "importance": "medium",
+      "archivedOn": "2026-12-17"
+    },
+    {
+      "id": 288,
+      "date": "2026-12-09",
+      "title": "Related Group pitches 520 Live Local apartments in two Fort Lauderdale projects",
+      "summary": "Related Group's Galt West (290 apartments, two 22-story towers, 3115 NE 32nd Ave) and Galt East (230 apartments, 16 stories, 3200 NE 32nd Ave) went before Fort Lauderdale's development review committee. Together 81 units would be affordable or workforce housing. The sites hold Bokamper's Sports Bar & Grill and are under contract. Related seeks processing under the Live Local option requiring 10% affordable units at up to 80% AMI.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/09/related-group-plans-two-fort-lauderdale-live-local-projects/",
+      "category": "Multifamily",
+      "importance": "medium",
+      "archivedOn": "2026-12-17"
+    },
+    {
+      "id": 287,
+      "date": "2026-12-09",
+      "title": "Denise Coates revealed as buyer of $311M Naples Port Royal beachfront assemblage",
+      "summary": "Bet365 co-founder Denise Coates is the mystery buyer behind two deals totaling $311M for nearly 19 acres and 1,000 feet of Gulf beachfront on Gordon Drive in Naples' Port Royal, Forbes reported. She paid $225M for three properties (2170, 2200, 2340 Gordon Drive), a Florida residential record, then $86M for 2100 Gordon Drive in an off-market June sale. Buyers used land trusts to conceal her identity.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/09/denise-coates-is-mystery-buyer-behind-record-naples-purchase/",
+      "category": "Luxury",
+      "importance": "high",
+      "archivedOn": "2026-12-17"
+    },
+    {
+      "id": 286,
+      "date": "2026-12-08",
+      "title": "Ken Griffin secures $127.5M Citibank mortgage on Palm Beach estate at 1295 S. Ocean Blvd",
+      "summary": "Public records show Ken Griffin's Wemio LLC took a $127.5M mortgage, due by 2056, on the 4.7-acre lake-to-ocean property at 1295 South Ocean Boulevard, which he bought for $105M in 2019. The 18,400-SF, 13-bedroom house built in 1995 still stands. It is one part of Griffin's Billionaires Row holdings, which TRD estimates cost more than $500M.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/08/ken-griffin-secures-128-million-mortgage-in-palm-beach/",
+      "category": "Luxury",
+      "importance": "medium",
+      "archivedOn": "2026-12-17"
+    },
+    {
+      "id": 285,
+      "date": "2026-12-07",
+      "title": "United Developers, Sphere Properties launch JV for 500-plus workforce apartments in Miami",
+      "summary": "Brickell-based United Developers USA and Coral Gables-based Sphere Properties plan more than 500 units in 2027-2028 in Allapattah, Civic Center, Overtown and Little Havana, aimed at households earning up to 120 percent of AMI. First site, 0.7 acres in Highland Park near the Health District, is under contract for a 150-170 unit building. They plan to use Live Local Act and transit zoning incentives.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/07/united-developers-usa-sphere-properties-jv-on-multifamily/",
+      "category": "Multifamily",
+      "importance": "medium",
+      "archivedOn": "2026-12-17"
+    },
     {
       "id": 284,
       "date": "2026-12-07",
