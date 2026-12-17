@@ -8,7 +8,7 @@
       "short": "Retail Space for Lease",
       "h1": "Retail Space for Lease in South Florida",
       "title": "Florida Retail & Storefront Space for Lease | South Florida",
-      "description": "Florida retail and storefront space for lease in Palm Beach, Broward and Miami-Dade: strip-center bays, restaurant and free-standing retail. Weekly updates.",
+      "description": "Florida retail and storefront space for lease in Palm Beach, Broward and Miami-Dade: strip-center bays, restaurant and pad-site space. Weekly updates.",
       "subhead": "Storefronts, strip-center bays, restaurant and free-standing retail space, updated every week.",
       "image": {
         "file": "storefronts.svg",
@@ -540,7 +540,7 @@
       "short": "Retail & Strip Centers for Sale",
       "h1": "Retail Buildings & Strip Centers for Sale in South Florida",
       "title": "Strip Centers & Shopping Centers for Sale: South Florida",
-      "description": "Strip centers, shopping centers and retail buildings for sale in Palm Beach, Broward and Miami-Dade, from $750K. Refreshed weekly with commentary.",
+      "description": "Strip centers, strip malls and retail buildings for sale in Miami-Dade, Broward and Palm Beach, from $750K. Refreshed weekly with commentary.",
       "subhead": "Strip centers, retail buildings and free-standing retail from $750K, updated every week.",
       "image": {
         "file": "strip-center.svg",
@@ -1539,15 +1539,15 @@
       "category": "commercial-sale",
       "short": "NNN Net-Lease Properties",
       "h1": "NNN Net-Lease Investment Properties for Sale in Florida",
-      "title": "NNN Net-Lease Properties for Sale: South Florida Investors",
-      "description": "Triple-net (NNN) leased investment properties for sale, with tenants paying taxes, insurance and maintenance. Active listings refreshed weekly.",
+      "title": "NNN Properties for Sale: Miami-Dade, Broward, Palm Beach",
+      "description": "NNN (triple-net) properties for sale in Miami-Dade, Broward and Palm Beach counties: the tenant pays taxes, insurance and maintenance. Refreshed weekly.",
       "subhead": "Single-tenant properties where the tenant pays taxes, insurance and maintenance, updated every week.",
       "image": {
         "file": "nnn.svg",
         "alt": "Illustration of a single-tenant retail building with a drive-through lane"
       },
       "intro": [
-        "This search tracks triple-net (NNN) leased investment property for sale: single-tenant retail, restaurant, medical and service buildings where the tenant pays the property's taxes, insurance and maintenance in addition to rent.",
+        "This search tracks triple-net (NNN) leased investment property for sale in Miami-Dade, Broward and Palm Beach counties: single-tenant retail, restaurant, medical and service buildings where the tenant pays the property's taxes, insurance and maintenance in addition to rent.",
         "NNN property is popular with investors who want predictable income and light management, including buyers completing 1031 exchanges. Value depends on tenant credit, remaining lease term, rent increases and the real estate underneath. Bill helps buyers compare those factors across listings.",
         "The search is refreshed weekly with the current count and a link to every active listing."
       ],
@@ -2154,7 +2154,7 @@
       "short": "Apartment Complexes, 20+ Units",
       "h1": "Apartment Complexes for Sale: 20+ Units in South Florida",
       "title": "Apartment Complexes for Sale, 20+ Units: South Florida",
-      "description": "Larger apartment complexes with 20+ units for sale in South Florida, for syndicators and institutional buyers. Active listings refreshed weekly.",
+      "description": "Apartment complexes and 20+ unit apartment buildings for sale in South Florida, for syndicators and institutional buyers. Refreshed weekly.",
       "subhead": "Larger apartment communities for experienced operators and investor groups, updated every week.",
       "image": {
         "file": "apartment-complex.svg",
