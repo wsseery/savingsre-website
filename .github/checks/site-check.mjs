@@ -45,14 +45,31 @@ const keyOf = (text) => text
   .replace(/:nth-child\(\d+\)/g, ':nth-child(n)')
   .replace(/\d+px/g, 'Npx');
 
+// External hosts that have already timed out once in this run. flsenate.gov
+// drops every request from GitHub's runners; one full wait per host is enough
+// evidence, so later links on that host go straight to the timeout note.
+const timedOutHosts = new Set();
+
 async function checkLink(request, href, external) {
   if (linkCache.has(href)) return linkCache.get(href);
+  const host = external ? new URL(href).host : null;
+  if (host && timedOutHosts.has(host)) {
+    const skipped = `unreachable (Timeout: ${host} already timed out in this run)`;
+    linkCache.set(href, skipped);
+    return skipped;
+  }
   let result;
   try {
-    let res = await request.head(href, { timeout: 20000, maxRedirects: 10 });
-    if (res.status() >= 400) res = await request.get(href, { timeout: 20000, maxRedirects: 10 });
+    // Some hosts never answer a HEAD from the runner, so a HEAD that throws
+    // falls back to GET exactly as a HEAD that returns 4xx/5xx does.
+    let res = null;
+    try {
+      res = await request.head(href, { timeout: 20000, maxRedirects: 10 });
+    } catch {}
+    if (!res || res.status() >= 400) res = await request.get(href, { timeout: 20000, maxRedirects: 10 });
     result = res.status();
   } catch (e) {
+    if (host && /timeout/i.test(e.message)) timedOutHosts.add(host);
     result = external ? `unreachable (${e.message.split('\n')[0]})` : 'unreachable';
   }
   linkCache.set(href, result);
@@ -85,7 +102,14 @@ async function checkSite(port) {
 
       let res;
       try {
-        res = await page.goto(base + path, { waitUntil: 'load', timeout: 45000 });
+        res = await page.goto(base + path, { waitUntil: 'domcontentloaded', timeout: 45000 });
+        // 'load' also waits for third-party embeds. The flexmls frames on
+        // /luxury-rentals.html sometimes never finish on a runner, which the
+        // change cannot fix, so a slow 'load' is a note. Our own images, links
+        // and console errors are still checked below.
+        await page.waitForLoadState('load', { timeout: 45000 }).catch(() => {
+          notes.push(`\`${where}\`: not fully loaded after 45s (usually a third-party embed) — check it by hand`);
+        });
       } catch (e) {
         add(where, `did not load (${e.message.split('\n')[0]})`);
         await context.close();
@@ -129,6 +153,13 @@ async function checkSite(port) {
           if (typeof status === 'number' && status < 400) continue;
           if (!internal && BOT_WALL.has(status)) {
             notes.push(`\`${path}\`: ${url} answered ${status} to an automated request — check it by hand`);
+          } else if (!internal && typeof status === 'string' && /timeout|ECONNRESET/i.test(status)) {
+            // A host that drops the runner's requests instead of refusing them
+            // is a bot wall too: a timeout or a reset is not evidence that the
+            // page is gone. A 404 or an unknown domain (ENOTFOUND) still fails.
+            // Same rule as alphagen-website's copy of this check.
+            const why = /ECONNRESET/i.test(status) ? 'connection reset' : 'timeout';
+            notes.push(`\`${path}\`: ${url} did not answer an automated request (${why}) — check it by hand`);
           } else {
             add(path, `broken link ${url} (${status})`);
           }
