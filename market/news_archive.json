@@ -1,11 +1,44 @@
 {
   "meta": {
     "created": "2026-07-06",
-    "updated": "2026-12-17",
+    "updated": "2026-12-19",
     "note": "Archive of items rotated off the live market/news_data.json 16-item list. Weekly refresh APPENDS dropped items here (newest first) - never delete. Same item schema as news_data.json. Not rendered on the site; kept for content reuse, history, and a future archive/search section.",
-    "count": 283
+    "count": 286
   },
   "items": [
+    {
+      "id": 292,
+      "date": "2026-12-11",
+      "title": "Terra, 1789 secure $94M Bank OZK loan for 405-unit Belvedere Park at ex-Palm Beach Kennel Club",
+      "summary": "Terra and the 1789 Real Estate Development Fund I landed a $94 million Bank OZK loan for Belvedere Park, a 405-unit multifamily project on 16 of the 42 acres at 1111 North Congress Avenue in unincorporated Palm Beach County. Easton Street Capital is operating partner. The group paid $20.9M for the site in 2025 and added land for $7.8M and $19.5M. Construction is slated to start next year.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/11/terra-1789-secure-94-million-palm-beach-construction-loan/",
+      "category": "Multifamily",
+      "importance": "high",
+      "archivedOn": "2026-12-19"
+    },
+    {
+      "id": 291,
+      "date": "2026-12-10",
+      "title": "Citizens board questions $2.9M broker fee as reinsurance costs fall to $2.8B",
+      "summary": "Florida Citizens pays Gallagher Re about $2.9M a year for reinsurance brokerage; Chairman Carlos Beruff says it should be $1.25M if coverage is halved. Reinsurance costs fell from $4.5B for 2025 to $2.8B for 2026 and are expected to drop again. About 3,700 commercial policies remain; the board meets Jan. 7 to consider rate decreases.",
+      "source": "Insurance Journal",
+      "sourceUrl": "https://www.insurancejournal.com/news/southeast/2026/12/10/895207.htm",
+      "category": "Policy/Insurance",
+      "importance": "medium",
+      "archivedOn": "2026-12-19"
+    },
+    {
+      "id": 290,
+      "date": "2026-12-09",
+      "title": "Florida OIR touts rate-decrease filings from 8 more property insurers, avg. nearly 6%",
+      "summary": "Commissioner Mike Yaworsky announced rate-decrease filings from eight more Florida property insurers, averaging almost 6%, from 1.4% (American Traditions) to 11.6% (Safe Harbor HO3). The cuts took effect between Nov. 1 and Dec. 1 and cover homeowners, condo and rental policies. At least 52 insurers have filed decreases over three years, and up to 177,000 policyholders may be affected.",
+      "source": "Insurance Journal",
+      "sourceUrl": "https://www.insurancejournal.com/news/southeast/2026/12/09/895006.htm",
+      "category": "Policy/Insurance",
+      "importance": "medium",
+      "archivedOn": "2026-12-19"
+    },
     {
       "id": 289,
       "date": "2026-12-09",
