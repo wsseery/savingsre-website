@@ -406,6 +406,12 @@ def hub_html():
 <ul>
 {items}</ul>
 
+<div class="cta-box">
+  <div class="cta-title">Search every South Florida listing</div>
+  <p>Browse every search by town, school zone, rentals and investment property.</p>
+  <a href="../listings/" class="btn-gold" data-cta>Browse all searches</a>
+</div>
+
 <div class="disclaimer">{e(DISCLAIMER)}</div>
 </article>
 </main>'''
