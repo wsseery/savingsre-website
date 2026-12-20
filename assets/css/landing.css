@@ -101,3 +101,9 @@
 .x1031-type a { color: var(--color-primary); font-weight: 600; font-size: 0.85rem; text-decoration: none; padding: 0.3rem 0; }
 .x1031-type a:hover { text-decoration: underline; }
 @media (max-width: 760px) { .x1031-clocks, .x1031-types { grid-template-columns: 1fr; } }
+/* Search gate (2026-12-20): sign-up before the full FlexMLS search. */
+button.listings-link { background: none; cursor: pointer; font-family: inherit; }
+.search-gate .gate-form { text-align: left; max-width: 560px; margin: 0.25rem auto 0; }
+.landing-main .search-gate .gate-intro { font-size: 0.95rem; margin: 0 0 0.75rem; }
+.search-gate .gate-done[hidden], .search-gate [hidden] { display: none; }
+.info-card .listings-link-wrap { padding-top: 1rem; }

@@ -33,7 +33,7 @@
   <link rel="icon" href="/assets/img/savingsre-icon-192_v01.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/assets/css/site.css?v=20261015">
-  <link rel="stylesheet" href="/assets/css/landing.css?v=20261123">
+  <link rel="stylesheet" href="/assets/css/landing.css?v=20261220">
   <script defer src="/assets/js/site.js?v=20261015"></script>
   <script type="application/ld+json">
 {
@@ -326,6 +326,47 @@
   </aside>
 </main>
 <script>
+(function () {
+  // Search gate (2026-12-20): the FlexMLS link shows after a short sign-up.
+  var g = document.getElementById('search-gate');
+  if (g) {
+    var KEY = 'sre_gate_ok', btn = g.querySelector('.gate-open'), gf = document.getElementById('gate-form'),
+        done = document.getElementById('gate-done');
+    var ok = false;
+    try { ok = localStorage.getItem(KEY) === '1'; } catch (x) {}
+    if (location.search.indexOf('gate=open') > -1) ok = true;
+    function unlock(fromForm) {
+      try { localStorage.setItem(KEY, '1'); } catch (x) {}
+      if (btn) btn.hidden = true;
+      if (gf) gf.hidden = true;
+      done.hidden = false;
+      if (fromForm) { var a = done.querySelector('a'); if (a) a.focus(); }
+    }
+    if (ok) { done.hidden = false; }
+    else if (btn && gf) {
+      done.hidden = true; btn.hidden = false;
+      btn.addEventListener('click', function () {
+        gf.hidden = false; btn.setAttribute('aria-expanded', 'true'); btn.hidden = true;
+        var em = document.getElementById('g-email'); if (em) em.focus();
+      });
+      gf.addEventListener('submit', function (ev) {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: 'generate_lead', form_name: 'search_gate', segment: gf.getAttribute('data-segment') });
+        if (!window.fetch || !window.URLSearchParams || !window.FormData) return;
+        ev.preventDefault();
+        var sb = gf.querySelector('[type=submit]');
+        if (sb) { sb.disabled = true; sb.textContent = 'Sending…'; }
+        var url = gf.action + '?' + new URLSearchParams(new FormData(gf)).toString();
+        var shown = false;
+        function fin() { if (shown) return; shown = true; unlock(true); }
+        var t = setTimeout(fin, 2500);
+        fetch(url, { method: 'GET', mode: 'no-cors', credentials: 'omit', keepalive: true })
+          .then(fin)
+          .catch(function () { clearTimeout(t); if (!shown) gf.submit(); });
+      });
+    }
+  }
+})();
 (function () {
   var f = document.getElementById('inquiry-form');
   if (location.search.indexOf('inquiry=sent') > -1) {

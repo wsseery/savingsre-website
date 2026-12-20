@@ -64,6 +64,15 @@ def hero_figure(img, eager=True):
             f'width="1200" height="450" {load} decoding="async"><figcaption>{IMG_NOTE}</figcaption></figure>')
 
 
+DEFAULT_AREA = "Palm Beach · Broward · Miami-Dade"
+DEFAULT_PLACE = "Palm Beach, Broward and Miami-Dade Counties, Florida"
+
+
+def area_label(seg):
+    """Hero badge text. Town, school-zone and statewide pages set their own."""
+    return seg.get("area_label") or DEFAULT_AREA
+
+
 def is_live(seg):
     w = seg.get("weekly") or {}
     return bool(w.get("mls_url")) and w.get("result_count") is not None and bool(w.get("date"))
@@ -73,7 +82,7 @@ def is_alerts_only(seg):
     """A published page with no MLS feed behind it (e.g. hotels/motels): no listings or
     counts, just the weekly-alert sign-up and a "tell us your buy box" inquiry. Indexed,
     in the sitemap and on the hub, dated by seg["updated"]."""
-    return bool(seg.get("alerts_only")) and bool(seg.get("updated"))
+    return (bool(seg.get("alerts_only")) or bool(seg.get("info_card"))) and bool(seg.get("updated"))
 
 
 def is_published(seg):
@@ -91,7 +100,7 @@ def jsonld(seg, cfg):
             "description": seg["description"],
             "inLanguage": "en-US",
             "isPartOf": {"@id": SITE + "/#website"},
-            "about": {"@type": "Place", "name": "Palm Beach, Broward and Miami-Dade Counties, Florida"},
+            "about": {"@type": "Place", "name": seg.get("place_name") or DEFAULT_PLACE},
             "provider": {"@id": SITE + "/#agent"},
             "breadcrumb": {"@id": url + "#breadcrumb"},
         },
@@ -160,7 +169,7 @@ def head(title, desc, canonical, robots, extra=""):
   <link rel="icon" href="/assets/img/savingsre-icon-192_v01.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/assets/css/site.css?v=20261015">
-  <link rel="stylesheet" href="/assets/css/landing.css?v=20261123">
+  <link rel="stylesheet" href="/assets/css/landing.css?v=20261220">
   <script defer src="/assets/js/site.js?v=20261015"></script>
 {extra}</head>
 <body>
@@ -260,7 +269,7 @@ def alerts_box(seg, cfg, compact=False):
     (shared with the home page, investor hub and blog posts)."""
     la = cfg.get("listing_alerts") or {}
     a = cfg.get("agile") or {}
-    if not (a.get("api_key") and a.get("form_name")):
+    if not (a.get("api_key") and a.get("form_name")) or seg.get("no_alerts"):
         return ""
     key = seg["slug"] or "listings-hub"
     tags = ",".join(["listing-alerts", f"listing-alerts-{key}"] + list(seg.get("alerts_tags", [])))
@@ -289,6 +298,41 @@ def alerts_box(seg, cfg, compact=False):
         </form>
       </div>
     </section>"""
+
+
+def info_card(seg):
+    """Seller / landlord pages: a short card with sourced figures and a jump to the form.
+    seg["info_card"] = {"heading", "paras": [...], "figures": [{label, value, source}], "cta"}."""
+    c = seg["info_card"]
+    paras = "\n".join(f"      <p>{e(p)}</p>" for p in c.get("paras") or [])
+    return f"""
+  <div class="search-card week-card info-card">
+    <div class="search-card-header"><h2>{e(c['heading'])}</h2></div>
+    <div class="search-card-body">
+{paras}{figures_table(c.get('figures'), c.get('figures_summary', "Sources for these figures"))}
+      <div class="listings-link-wrap">
+        <a href="#inquiry" class="listings-link">{e(c.get('cta') or 'Ask Bill')} &darr;</a>
+      </div>
+    </div>
+  </div>"""
+
+
+def figures_table(figs, summary="Sources for this week's figures"):
+    if not figs:
+        return ""
+    rows = "\n".join(
+        f"          <tr><td>{e(f['label'])}</td><td>{e(f['value'])}</td><td>{e(f['source'])}</td></tr>"
+        for f in figs)
+    return f"""
+      <details class="figures">
+        <summary>{e(summary)}</summary>
+        <table>
+          <thead><tr><th>Figure</th><th>Value</th><th>Source</th></tr></thead>
+          <tbody>
+{rows}
+          </tbody>
+        </table>
+      </details>"""
 
 
 def buy_box_card(seg):
@@ -321,21 +365,7 @@ def this_week(seg, cfg):
         diff = n - prior
         delta = f' <span class="delta">({"+" if diff > 0 else ""}{diff} vs. last week)</span>' if diff else ' <span class="delta">(unchanged vs. last week)</span>'
     paras = "\n".join(f"      <p>{e(p)}</p>" for p in w.get("commentary") or [])
-    figs = ""
-    if w.get("figures"):
-        rows = "\n".join(
-            f"          <tr><td>{e(f['label'])}</td><td>{e(f['value'])}</td><td>{e(f['source'])}</td></tr>"
-            for f in w["figures"])
-        figs = f"""
-      <details class="figures">
-        <summary>Sources for this week's figures</summary>
-        <table>
-          <thead><tr><th>Figure</th><th>Value</th><th>Source</th></tr></thead>
-          <tbody>
-{rows}
-          </tbody>
-        </table>
-      </details>"""
+    figs = figures_table(w.get("figures"))
     noun = "listing" if n == 1 else "listings"
     url = w["mls_url"]
     rep = ""
@@ -349,18 +379,66 @@ def this_week(seg, cfg):
       <h2>This Week's Market Update</h2>
       <div class="search-meta">
         <div class="search-meta-item">Updated: <span><time datetime="{e(w['date'])}">{e(money_date(w['date']))}</time></span></div>
-        <div class="search-meta-item">Active {noun}: <span>{n}</span>{delta}</div>
+        <div class="search-meta-item">Active {noun}: <span>{n:,}</span>{delta}</div>
         <div class="search-meta-item">Source: <span>FlexMLS</span></div>
       </div>
     </div>
     <div class="search-card-body">
 {paras}{figs}
-      <div class="listings-link-wrap">
-        <a href="{e(url)}" class="listings-link listings-link-secondary" target="_blank" rel="noopener nofollow" onclick="trackMLS('{e(seg['slug'])}')">View all {n} active {noun} on FlexMLS &rarr;</a>
-        <div class="mls-note">Opens FlexMLS in a new tab: full listing details and photos, no login needed. Link refreshed {e(money_date(w['link_generated']))}.</div>{rep}
-      </div>
+{search_gate(seg, cfg, url, n, noun, w, rep)}
     </div>
   </div>"""
+
+
+def search_gate(seg, cfg, url, n, noun, w, rep):
+    """The full FlexMLS search sits behind a short sign-up (Bill, 2026-12-20). The page
+    text, counts and figures stay public for search engines. The form posts to the same
+    Agile web form, tagged search-gate + search-gate-<slug> (and listing-alerts, so they
+    get the weekly email); the click-to-subscription task turns each sign-up into a
+    FlexMLS Monday subscription for this search. Once a visitor has signed up on any page,
+    the link shows directly (per-browser flag). Without JavaScript the link shows as before.
+    Set "gate": false on a segment to keep its link open."""
+    a = cfg.get("agile") or {}
+    slug = seg["slug"]
+    open_link = (f'<a href="{e(url)}" class="listings-link listings-link-secondary" target="_blank" rel="noopener nofollow" '
+                 f'onclick="trackMLS(\'{e(slug)}\')">View all {n:,} active {noun} on FlexMLS &rarr;</a>')
+    note = (f'<div class="mls-note">Opens FlexMLS in a new tab: full listing details and photos, no login needed. '
+            f'Link refreshed {e(money_date(w["link_generated"]))}.</div>')
+    if seg.get("gate") is False or not (a.get("api_key") and a.get("form_name")):
+        return f"""      <div class="listings-link-wrap">
+        {open_link}
+        {note}{rep}
+      </div>"""
+    tags = ",".join(["search-gate", f"search-gate-{slug}", "listing-alerts", f"listing-alerts-{slug}",
+                     "landing-page", seg["agile_tag"]])
+    consent = e(cfg["form_consent"]).format(
+        privacy='<a href="/privacy/">Privacy Policy</a>', terms='<a href="/terms/">Terms</a>')
+    return f"""      <div class="listings-link-wrap search-gate" id="search-gate" data-segment="{e(slug)}">
+        <button type="button" class="listings-link gate-open" aria-expanded="false" aria-controls="gate-form" hidden>See all {n:,} active {noun} &rarr;</button>
+        <form class="inquiry-form gate-form" id="gate-form" action="https://{e(a['domain'])}.agilecrm.com/formsubmit" method="GET" data-segment="{e(slug)}" hidden>
+          <p class="gate-intro">Where should we send the full list? You'll get every active listing in this search now, with photos and details, and new matches every Monday.</p>
+          <input type="hidden" name="_agile_form_name" value="{e(a['form_name'])}">
+          <input type="hidden" name="_agile_domain" value="{e(a['domain'])}">
+          <input type="hidden" name="_agile_api" value="{e(a['api_key'])}">
+          <input type="hidden" name="_agile_form_id" value="{e(a.get('form_id', ''))}">
+          <input type="hidden" name="_agile_redirect_url" value="{e(page_url(seg))}?gate=open#search-gate">
+          <input type="hidden" name="_agile_document_url" value="{e(page_url(seg))}">
+          <input type="hidden" name="_agile_confirmation_msg" value="Thanks. Your listings are on the way.">
+          <input type="hidden" name="tags" value="{e(tags)}">
+          <input type="hidden" name="{e(a.get('segment_field', 'segment'))}" value="{e(seg['h1'])}">
+          <div class="form-row">
+            <div class="form-group"><label for="g-first">First name</label><input id="g-first" name="first_name" autocomplete="given-name"></div>
+            <div class="form-group"><label for="g-email">Email</label><input id="g-email" type="email" name="email" autocomplete="email" required></div>
+          </div>
+          <div class="form-group"><label for="g-phone">Phone (optional)</label><input id="g-phone" type="tel" name="phone" autocomplete="tel"></div>
+          <p class="form-consent">{consent}</p>
+          <button type="submit" class="form-submit">Show Me the Listings</button>
+        </form>
+        <div class="gate-done" id="gate-done" data-href="{e(url)}">
+          {open_link}
+          {note}{rep}
+        </div>
+      </div>"""
 
 
 def landing_page(seg, cfg, by_slug, header_html):
@@ -372,13 +450,16 @@ def landing_page(seg, cfg, by_slug, header_html):
 <section class="hero landing-hero">
   <div class="hero-content">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/listings/">Listings</a> <span aria-hidden="true">›</span> <span aria-current="page">{e(seg['short'])}</span></nav>
-    <div class="hero-badge"><span class="hero-badge-pill">{e(CAT_LABEL[seg['category']])}</span><span class="hero-badge-dot"></span><span>Palm Beach · Broward · Miami-Dade</span></div>
+    <div class="hero-badge"><span class="hero-badge-pill">{e(CAT_LABEL[seg['category']])}</span><span class="hero-badge-dot"></span><span>{e(area_label(seg))}</span></div>
     <h1>{e(seg['h1'])}</h1>
     <p class="hero-sub">{e(seg['subhead'])}</p>{alerts_box(seg, cfg, compact=True)}{hero_figure(seg.get('image'))}
   </div>
 </section>
 <main class="main landing-main">""")
-    out.append(buy_box_card(seg) if is_alerts_only(seg) else this_week(seg, cfg))
+    if seg.get("info_card") and is_alerts_only(seg):
+        out.append(info_card(seg))
+    else:
+        out.append(buy_box_card(seg) if is_alerts_only(seg) else this_week(seg, cfg))
     intro = "\n".join(f"    <p>{e(p)}</p>" for p in seg["intro"])
     crit = "\n".join(
         f'      <div class="spec"><div class="spec-val">{e(v)}</div><div class="spec-lbl">{e(k)}</div></div>'
@@ -429,6 +510,47 @@ def inquiry_script():
 
 
 SCRIPT = """<script>
+(function () {
+  // Search gate (2026-12-20): the FlexMLS link shows after a short sign-up.
+  var g = document.getElementById('search-gate');
+  if (g) {
+    var KEY = 'sre_gate_ok', btn = g.querySelector('.gate-open'), gf = document.getElementById('gate-form'),
+        done = document.getElementById('gate-done');
+    var ok = false;
+    try { ok = localStorage.getItem(KEY) === '1'; } catch (x) {}
+    if (location.search.indexOf('gate=open') > -1) ok = true;
+    function unlock(fromForm) {
+      try { localStorage.setItem(KEY, '1'); } catch (x) {}
+      if (btn) btn.hidden = true;
+      if (gf) gf.hidden = true;
+      done.hidden = false;
+      if (fromForm) { var a = done.querySelector('a'); if (a) a.focus(); }
+    }
+    if (ok) { done.hidden = false; }
+    else if (btn && gf) {
+      done.hidden = true; btn.hidden = false;
+      btn.addEventListener('click', function () {
+        gf.hidden = false; btn.setAttribute('aria-expanded', 'true'); btn.hidden = true;
+        var em = document.getElementById('g-email'); if (em) em.focus();
+      });
+      gf.addEventListener('submit', function (ev) {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: 'generate_lead', form_name: 'search_gate', segment: gf.getAttribute('data-segment') });
+        if (!window.fetch || !window.URLSearchParams || !window.FormData) return;
+        ev.preventDefault();
+        var sb = gf.querySelector('[type=submit]');
+        if (sb) { sb.disabled = true; sb.textContent = 'Sending…'; }
+        var url = gf.action + '?' + new URLSearchParams(new FormData(gf)).toString();
+        var shown = false;
+        function fin() { if (shown) return; shown = true; unlock(true); }
+        var t = setTimeout(fin, 2500);
+        fetch(url, { method: 'GET', mode: 'no-cors', credentials: 'omit', keepalive: true })
+          .then(fin)
+          .catch(function () { clearTimeout(t); if (!shown) gf.submit(); });
+      });
+    }
+  }
+})();
 (function () {
   var f = document.getElementById('inquiry-form');
   if (location.search.indexOf('inquiry=sent') > -1) {
@@ -494,8 +616,8 @@ def hub_page(segs, cfg, header_html):
         cards = []
         for s in group:
             w = s.get("weekly") or {}
-            meta = (f'{int(w["result_count"])} active · updated {e(money_date(w["date"]))}' if is_live(s)
-                    else "Weekly alerts · tell us your buy box")
+            meta = (f'{int(w["result_count"]):,} active · updated {e(money_date(w["date"]))}' if is_live(s)
+                    else e(s.get("hub_meta") or "Weekly alerts · tell us your buy box"))
             thumb = (f'<img class="hub-thumb" src="{IMG_DIR}{e(s["image"]["file"])}" alt="" width="1200" height="450" loading="lazy" decoding="async">'
                      if s.get("image") else "")
             cards.append(f"""      <a class="hub-card" href="/listings/{s['slug']}/">{thumb}
@@ -556,6 +678,7 @@ def redirect_stub(target):
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <script>location.replace("{t}" + location.search + location.hash);</script>
   <title>Moved | SavingsRE</title>
   <link rel="canonical" href="{t}">
   <meta name="robots" content="noindex,follow">

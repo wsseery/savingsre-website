@@ -4,7 +4,11 @@
   "buyer_rep": {
     "notice": "Using this listing link means you agree to work with William \"Bill\" Seery Jr. (SavingsRE / United Realty Group) as your buyer's agent under our buyer representation agreement.",
     "url": "https://bit.ly/buyer_rep_agreement",
-    "categories": ["commercial-sale", "multifamily", "residential-sale"]
+    "categories": [
+      "commercial-sale",
+      "multifamily",
+      "residential-sale"
+    ]
   },
   "attribution": "Listings are shown courtesy of their listing brokerages, named on each FlexMLS listing, and are not necessarily listed by SavingsRE. Details come from the MLS, are refreshed weekly and can change at any time, so please verify anything that matters to you.",
   "form_intro": "Tell Bill what you're looking for. He'll reply personally, send matching properties as they come on the market, and answer your questions. No obligation.",
@@ -134,7 +138,32 @@
       "homes-for-rent": "Get new rental listings weekly",
       "seasonal-furnished-rentals": "Get new seasonal rental listings weekly",
       "ocean-view-rentals": "Get new ocean-view rental listings weekly",
-      "listings-hub": "Get new South Florida listings weekly"
+      "listings-hub": "Get new South Florida listings weekly",
+      "florida-apartment-buildings-for-sale": "Get new Florida apartment building listings weekly",
+      "small-warehouse-flex-space-for-lease": "Get new small warehouse & flex space weekly",
+      "palm-beach-county-office-space-for-lease": "Get new Palm Beach County office space weekly",
+      "palm-beach-county-retail-space-for-lease": "Get new Palm Beach County retail space weekly",
+      "palm-beach-county-industrial-space-for-lease": "Get new Palm Beach County industrial space weekly",
+      "duplexes-and-rental-homes-for-sale": "Get new duplex to fourplex listings weekly",
+      "55-plus-community-homes-for-sale": "Get new 55+ community listings weekly",
+      "branded-residences-for-sale": "Get new branded residence listings weekly",
+      "boca-raton-homes-for-sale": "Get new Boca Raton listings weekly",
+      "delray-beach-homes-for-sale": "Get new Delray Beach listings weekly",
+      "west-palm-beach-homes-for-sale": "Get new West Palm Beach listings weekly",
+      "jupiter-homes-for-sale": "Get new Jupiter listings weekly",
+      "palm-beach-gardens-homes-for-sale": "Get new Palm Beach Gardens listings weekly",
+      "fort-lauderdale-homes-for-sale": "Get new Fort Lauderdale listings weekly",
+      "boca-raton-homes-for-rent": "Get new Boca Raton rentals weekly",
+      "delray-beach-homes-for-rent": "Get new Delray Beach rentals weekly",
+      "west-palm-beach-homes-for-rent": "Get new West Palm Beach rentals weekly",
+      "jupiter-homes-for-rent": "Get new Jupiter rentals weekly",
+      "palm-beach-gardens-homes-for-rent": "Get new Palm Beach Gardens rentals weekly",
+      "fort-lauderdale-homes-for-rent": "Get new Fort Lauderdale rentals weekly",
+      "homes-for-sale-west-boca-raton-high-school-zone": "Get new West Boca Raton High zone listings weekly",
+      "homes-for-sale-spanish-river-high-school-zone": "Get new Spanish River High zone listings weekly",
+      "homes-for-sale-boca-raton-high-school-zone": "Get new Boca Raton High zone listings weekly",
+      "homes-for-sale-jupiter-high-school-zone": "Get new Jupiter High zone listings weekly",
+      "boca-raton-delray-beach-home-values": "Get new Boca Raton & Delray listings weekly"
     }
   }
 }

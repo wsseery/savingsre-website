@@ -3997,6 +3997,2649 @@
       "form_placeholder": "e.g. flagged or independent, number of rooms, area and price range",
       "alerts_only": true,
       "updated": "2026-12-09"
+    },
+    {
+      "slug": "florida-apartment-buildings-for-sale",
+      "search_name": "WSS-LP-MF-5plus-FL",
+      "category": "multifamily",
+      "short": "Florida Apartment Buildings for Sale",
+      "h1": "Apartment Buildings for Sale in Florida (5+ Units)",
+      "title": "Apartment Buildings & Complexes for Sale in Florida: 5+ Units",
+      "description": "Florida apartment buildings and apartment complexes for sale, 5 units and up, from $750K. Weekly count, median price and a link to every active MLS listing.",
+      "subhead": "Five-plus-unit apartment buildings and complexes listed for sale in the MLS, statewide, updated every week.",
+      "image": {
+        "file": "apartments.svg",
+        "alt": "Illustration of a mid-rise apartment building"
+      },
+      "intro": [
+        "This search tracks apartment buildings and complexes with five or more units listed for sale at $750,000 and up, with no county limit. It runs on the FlexMLS system Bill uses, so most of the listings are in Southeast Florida, with some elsewhere in the state.",
+        "Buyers looking at larger multifamily property usually start with the rent roll, operating statements and the property's insurance and repair history. Bill helps investors request and review those documents, compare listings on price per unit, and line up lenders who finance five-plus-unit property.",
+        "Each week the search is re-run, and this page shows the current count and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Florida (no county limit)"
+        ],
+        [
+          "Property type",
+          "Commercial sale \u00b7 Multi Family"
+        ],
+        [
+          "Units",
+          "5 or more"
+        ],
+        [
+          "Price",
+          "$750K and up"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Why does a statewide search show mostly South Florida listings?",
+          "The search runs on the MLS Bill belongs to, whose members list mostly in Southeast Florida. Listings entered only in other Florida MLS systems may not appear. Tell Bill the area you want and he can check other sources."
+        ],
+        [
+          "How is a five-plus-unit building financed?",
+          "Buildings with five or more units are usually financed with commercial or multifamily loans, which are underwritten on the property's income as well as the buyer's finances. Terms vary by lender, so compare several."
+        ],
+        [
+          "What documents should I ask for?",
+          "A current rent roll, the trailing twelve months of income and expenses, leases, utility and tax bills, insurance policies and claims history, and any inspection or repair records."
+        ]
+      ],
+      "related": [
+        "apartment-buildings-5-plus-units",
+        "apartment-complexes-20-plus-units",
+        "small-multifamily-1m-to-3m",
+        "duplexes-and-rental-homes-for-sale"
+      ],
+      "agile_tag": "seg-mf-florida-5plus",
+      "form_placeholder": "e.g. 10\u201330 units, under $5M, value-add OK, anywhere in Florida",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "Florida (statewide MLS search)",
+      "place_name": "Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 89,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2tzgb2698,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=florida-apartment-buildings-for-sale",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 89 active listings with no county limit, with a median asking price of $1,950,000. The median listing has been on the market 110 days, and 34 listings (38%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "89",
+            "source": "FlexMLS saved search WSS-LP-MF-5plus-FL, run Dec 20, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$1,950,000",
+            "source": "FlexMLS saved search WSS-LP-MF-5plus-FL, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "110",
+            "source": "FlexMLS saved search WSS-LP-MF-5plus-FL, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "34",
+            "source": "FlexMLS saved search WSS-LP-MF-5plus-FL, run Dec 20, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "38%",
+            "source": "34 of 89, FlexMLS saved search WSS-LP-MF-5plus-FL, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "small-warehouse-flex-space-for-lease",
+      "search_name": "WSS-LP-LSE-SmallWarehouse",
+      "category": "commercial-lease",
+      "short": "Small Warehouse & Flex Space for Lease",
+      "h1": "Small Warehouse & Flex Space for Lease in South Florida",
+      "title": "Small Warehouse & Flex Space for Lease: South Florida",
+      "description": "Small warehouse, flex and industrial bays for lease up to 5,000 sq ft in Palm Beach, Broward and Miami-Dade. Weekly count and a link to every active listing.",
+      "subhead": "Industrial and flex space up to 5,000 square feet for contractors, storage, e-commerce and light assembly.",
+      "image": {
+        "file": "flex.svg",
+        "alt": "Illustration of a row of small flex warehouse bays"
+      },
+      "intro": [
+        "This search tracks industrial space for lease in buildings of up to 5,000 square feet across Palm Beach, Broward and Miami-Dade: small warehouse bays, flex units with a front office, and workshop space.",
+        "Small spaces suit contractors, e-commerce sellers, storage and light assembly. Bill helps tenants compare loading (grade-level or dock), clear height, power, parking and zoning for the intended use, and works through rent, term and the landlord's charges before you sign.",
+        "Each week the search is refreshed with the current number of spaces and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
+        ],
+        [
+          "Property type",
+          "Commercial lease \u00b7 Industrial"
+        ],
+        [
+          "Building size",
+          "Up to 5,000 sq ft"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Is building size the same as the space for lease?",
+          "Not always. The search uses the building area each listing agent enters, so a small building may be leased whole or split. Check the listing for the size of the space itself."
+        ],
+        [
+          "Can I lease warehouse space for a short term?",
+          "Some landlords offer shorter terms, especially for smaller bays, usually at a higher rent. Tell Bill the term you need and he can ask landlords directly."
+        ],
+        [
+          "Who pays the broker on an industrial lease?",
+          "Usually the landlord pays the leasing commissions, including the tenant's broker. Bill confirms the arrangement for each space."
+        ]
+      ],
+      "related": [
+        "industrial-warehouse-for-lease",
+        "palm-beach-county-industrial-space-for-lease",
+        "owner-user-office-flex-for-sale",
+        "industrial-warehouse-for-sale"
+      ],
+      "agile_tag": "seg-lease-small-warehouse",
+      "form_placeholder": "e.g. 1,500\u20133,000 sq ft, one roll-up door, Boca or Pompano, start in March",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 157,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2tvyvjfpf,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=small-warehouse-flex-space-for-lease",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 157 active listings across Palm Beach, Broward and Miami-Dade. The median space has been on the market 76 days, and 40 listings have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "157",
+            "source": "FlexMLS saved search WSS-LP-LSE-SmallWarehouse, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "76",
+            "source": "FlexMLS saved search WSS-LP-LSE-SmallWarehouse, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "40",
+            "source": "FlexMLS saved search WSS-LP-LSE-SmallWarehouse, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "palm-beach-county-office-space-for-lease",
+      "search_name": "WSS-LP-LSE-Office-PBC",
+      "category": "commercial-lease",
+      "short": "Palm Beach County Office Space for Lease",
+      "h1": "Palm Beach County Office Space for Lease",
+      "title": "Palm Beach County Office Space for Lease: Boca to Jupiter",
+      "description": "Palm Beach County office space for lease, from Boca Raton and Delray Beach to West Palm Beach and Jupiter. Weekly count and a link to every active listing.",
+      "subhead": "Executive suites, professional offices and full floors for lease in Palm Beach County, updated every week.",
+      "image": {
+        "file": "office-tower.svg",
+        "alt": "Illustration of an office building"
+      },
+      "intro": [
+        "This search tracks office space listed for lease in Palm Beach County only, from Boca Raton and Delray Beach north through Boynton Beach, West Palm Beach, Palm Beach Gardens and Jupiter: executive suites, professional offices and full floors.",
+        "A Palm Beach County search is smaller than the three-county one, so it is quicker to review. Bill helps tenants compare each space on location, size, parking and zoning for the intended use, and negotiates rent, term and build-out with the landlord.",
+        "Each week the search is refreshed with the current number of spaces and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Palm Beach County"
+        ],
+        [
+          "Property type",
+          "Commercial lease \u00b7 Office"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Why does this search show fewer spaces than the South Florida search?",
+          "It covers Palm Beach County only. The three-county search adds Broward and Miami-Dade, where many more spaces are listed."
+        ],
+        [
+          "What costs come on top of the base rent?",
+          "Many commercial leases add the tenant's share of taxes, insurance and common-area maintenance, sales tax on rent where it applies, and utilities. Ask for the full monthly figure before comparing spaces."
+        ],
+        [
+          "Who pays the broker on a commercial lease?",
+          "Usually the landlord pays the leasing commissions, including the tenant's broker. Bill confirms the arrangement for each space."
+        ]
+      ],
+      "related": [
+        "office-space-for-lease",
+        "medical-office-for-lease",
+        "palm-beach-county-retail-space-for-lease",
+        "owner-user-office-flex-for-sale"
+      ],
+      "agile_tag": "seg-lease-office-pbc",
+      "form_placeholder": "e.g. 1,200 sq ft, 3 offices + reception, Boca or West Palm",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "Palm Beach County",
+      "place_name": "Palm Beach County, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 78,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2tvi5ijao,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=palm-beach-county-office-space-for-lease",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 78 active listings in Palm Beach County. The median space has been on the market 101.5 days, and 11 listings have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "78",
+            "source": "FlexMLS saved search WSS-LP-LSE-Office-PBC, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "101.5",
+            "source": "FlexMLS saved search WSS-LP-LSE-Office-PBC, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "11",
+            "source": "FlexMLS saved search WSS-LP-LSE-Office-PBC, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "palm-beach-county-retail-space-for-lease",
+      "search_name": "WSS-LP-LSE-Retail-PBC",
+      "category": "commercial-lease",
+      "short": "Palm Beach County Retail Space for Lease",
+      "h1": "Palm Beach County Retail Space for Lease",
+      "title": "Palm Beach County Retail Space for Lease: Boca to Jupiter",
+      "description": "Palm Beach County retail space for lease, from Boca Raton and Delray Beach to West Palm Beach and Jupiter. Weekly count and a link to every active listing.",
+      "subhead": "Storefronts, shopping-center bays and restaurant space for lease in Palm Beach County, updated every week.",
+      "image": {
+        "file": "storefronts.svg",
+        "alt": "Illustration of a row of retail storefronts"
+      },
+      "intro": [
+        "This search tracks retail space listed for lease in Palm Beach County only, from Boca Raton and Delray Beach north through Boynton Beach, West Palm Beach, Palm Beach Gardens and Jupiter: storefronts, shopping-center bays and restaurant space.",
+        "A Palm Beach County search is smaller than the three-county one, so it is quicker to review. Bill helps tenants compare each space on location, size, parking and zoning for the intended use, and negotiates rent, term and build-out with the landlord.",
+        "Each week the search is refreshed with the current number of spaces and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Palm Beach County"
+        ],
+        [
+          "Property type",
+          "Commercial lease \u00b7 Retail"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Why does this search show fewer spaces than the South Florida search?",
+          "It covers Palm Beach County only. The three-county search adds Broward and Miami-Dade, where many more spaces are listed."
+        ],
+        [
+          "What costs come on top of the base rent?",
+          "Many commercial leases add the tenant's share of taxes, insurance and common-area maintenance, sales tax on rent where it applies, and utilities. Ask for the full monthly figure before comparing spaces."
+        ],
+        [
+          "Who pays the broker on a commercial lease?",
+          "Usually the landlord pays the leasing commissions, including the tenant's broker. Bill confirms the arrangement for each space."
+        ]
+      ],
+      "related": [
+        "retail-space-for-lease",
+        "retail-strip-centers-for-sale",
+        "palm-beach-county-office-space-for-lease",
+        "palm-beach-county-industrial-space-for-lease"
+      ],
+      "agile_tag": "seg-lease-retail-pbc",
+      "form_placeholder": "e.g. 1,500 sq ft storefront, Delray or Boynton, caf\u00e9 use",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "Palm Beach County",
+      "place_name": "Palm Beach County, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 35,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2tvkmad31,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=palm-beach-county-retail-space-for-lease",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 35 active listings in Palm Beach County. The median space has been on the market 135 days, and 6 listings have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "35",
+            "source": "FlexMLS saved search WSS-LP-LSE-Retail-PBC, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "135",
+            "source": "FlexMLS saved search WSS-LP-LSE-Retail-PBC, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "6",
+            "source": "FlexMLS saved search WSS-LP-LSE-Retail-PBC, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "palm-beach-county-industrial-space-for-lease",
+      "search_name": "WSS-LP-LSE-Industrial-PBC",
+      "category": "commercial-lease",
+      "short": "Palm Beach County Industrial & Warehouse Space for Lease",
+      "h1": "Palm Beach County Industrial & Warehouse Space for Lease",
+      "title": "Palm Beach County Industrial & Warehouse Space for Lease",
+      "description": "Palm Beach County industrial space for lease, from Boca Raton and Delray Beach to West Palm Beach and Jupiter. Weekly count and a link to every active listing.",
+      "subhead": "Warehouses, flex units and industrial buildings for lease in Palm Beach County, updated every week.",
+      "image": {
+        "file": "warehouse.svg",
+        "alt": "Illustration of a warehouse with loading docks"
+      },
+      "intro": [
+        "This search tracks industrial space listed for lease in Palm Beach County only, from Boca Raton and Delray Beach north through Boynton Beach, West Palm Beach, Palm Beach Gardens and Jupiter: warehouses, flex units and industrial buildings.",
+        "A Palm Beach County search is smaller than the three-county one, so it is quicker to review. Bill helps tenants compare each space on location, size, parking and zoning for the intended use, and negotiates rent, term and build-out with the landlord.",
+        "Each week the search is refreshed with the current number of spaces and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Palm Beach County"
+        ],
+        [
+          "Property type",
+          "Commercial lease \u00b7 Industrial"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Why does this search show fewer spaces than the South Florida search?",
+          "It covers Palm Beach County only. The three-county search adds Broward and Miami-Dade, where many more spaces are listed."
+        ],
+        [
+          "What costs come on top of the base rent?",
+          "Many commercial leases add the tenant's share of taxes, insurance and common-area maintenance, sales tax on rent where it applies, and utilities. Ask for the full monthly figure before comparing spaces."
+        ],
+        [
+          "Who pays the broker on a commercial lease?",
+          "Usually the landlord pays the leasing commissions, including the tenant's broker. Bill confirms the arrangement for each space."
+        ]
+      ],
+      "related": [
+        "industrial-warehouse-for-lease",
+        "small-warehouse-flex-space-for-lease",
+        "palm-beach-county-office-space-for-lease",
+        "industrial-warehouse-for-sale"
+      ],
+      "agile_tag": "seg-lease-industrial-pbc",
+      "form_placeholder": "e.g. 4,000 sq ft warehouse, dock door, Riviera Beach or Lake Worth",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "Palm Beach County",
+      "place_name": "Palm Beach County, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 26,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2tvqa73v8,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=palm-beach-county-industrial-space-for-lease",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 26 active listings in Palm Beach County. The median space has been on the market 146.5 days, and 11 listings have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "26",
+            "source": "FlexMLS saved search WSS-LP-LSE-Industrial-PBC, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "146.5",
+            "source": "FlexMLS saved search WSS-LP-LSE-Industrial-PBC, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "11",
+            "source": "FlexMLS saved search WSS-LP-LSE-Industrial-PBC, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "duplexes-and-rental-homes-for-sale",
+      "search_name": "WSS-LP-MF-2to4-Duplex",
+      "category": "multifamily",
+      "short": "Duplexes & Small Rental Properties for Sale",
+      "h1": "Duplexes, Triplexes & Fourplexes for Sale in South Florida",
+      "title": "Duplexes & Rental Properties for Sale: South Florida 2\u20134 Units",
+      "description": "Duplexes, triplexes and fourplexes for sale in Palm Beach, Broward and Miami-Dade: rental properties for investors and owner-occupants. Updated weekly.",
+      "subhead": "Two-to-four-unit rental properties for investors and owner-occupants, updated every week.",
+      "image": {
+        "file": "small-mf.svg",
+        "alt": "Illustration of a small two-story duplex"
+      },
+      "intro": [
+        "This search tracks residential income property with two to four units, duplexes, triplexes and fourplexes, for sale across Palm Beach, Broward and Miami-Dade, at any price.",
+        "Two-to-four-unit property can be financed with residential mortgages, and some buyers live in one unit and rent the others. Bill helps compare each listing's current rents, leases, insurance and condition, and connects buyers with lenders who finance small rental property.",
+        "Each week the search is re-run, and this page shows the current count and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
+        ],
+        [
+          "Property type",
+          "Residential income"
+        ],
+        [
+          "Units",
+          "2 to 4"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Can I live in one unit and rent the others?",
+          "Many buyers do. Loan programs for owner-occupied two-to-four-unit property have their own rules on down payment and how rental income is counted, so talk with a lender early."
+        ],
+        [
+          "What should I check on a duplex?",
+          "Current leases and rents, security deposits, separate meters, the age of the roof and systems, insurance cost and wind mitigation, and any open permits."
+        ],
+        [
+          "Are rental properties near the beach included?",
+          "Yes, any duplex to fourplex in the three counties is included. For two to eight units near the coast, see the near-the-beach search."
+        ]
+      ],
+      "related": [
+        "multifamily-2-to-8-units-near-beach",
+        "multifamily-under-1m",
+        "short-term-rental-investment-properties",
+        "small-multifamily-1m-to-3m"
+      ],
+      "agile_tag": "seg-mf-2to4",
+      "form_placeholder": "e.g. duplex under $800K, live in one unit, Lake Worth to Delray",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 1099,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2tzjx3hxs,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=duplexes-and-rental-homes-for-sale",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 1,099 active listings across Palm Beach, Broward and Miami-Dade, with a median asking price of $845,000. The median listing has been on the market 95 days, and 481 listings (44%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "1,099",
+            "source": "FlexMLS saved search WSS-LP-MF-2to4-Duplex, run Dec 20, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$845,000",
+            "source": "FlexMLS saved search WSS-LP-MF-2to4-Duplex, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "95",
+            "source": "FlexMLS saved search WSS-LP-MF-2to4-Duplex, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "481",
+            "source": "FlexMLS saved search WSS-LP-MF-2to4-Duplex, run Dec 20, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "44%",
+            "source": "481 of 1,099, FlexMLS saved search WSS-LP-MF-2to4-Duplex, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "55-plus-community-homes-for-sale",
+      "search_name": "WSS-LP-RES-55Plus",
+      "category": "residential-sale",
+      "short": "55+ Community Homes for Sale",
+      "h1": "55+ Community Homes & Condos for Sale in Palm Beach & Broward",
+      "title": "55+ Community Homes & Condos for Sale: Palm Beach & Broward",
+      "description": "Homes, villas and condos for sale in 55-and-over communities in Palm Beach and Broward counties. Weekly count, median price and a link to every active listing.",
+      "subhead": "Homes, villas and condos in communities listed as 55-and-over, updated every week.",
+      "image": {
+        "file": "country-club.svg",
+        "alt": "Illustration of a single-story villa by a golf course"
+      },
+      "intro": [
+        "This search tracks residential listings that the listing agent has marked as being in a senior (55-and-over) community, across Palm Beach and Broward counties: condominiums, villas, townhomes and single-family homes.",
+        "Each 55-and-over community sets its own rules on age, occupancy, leasing, pets and association approval, and fees and amenities differ widely. Bill helps buyers compare communities and review the association's documents, budget and approval process before making an offer.",
+        "Each week the search is re-run, and this page shows the current count and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Palm Beach \u00b7 Broward"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Community",
+          "Senior (55+) community"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "How is a 55+ community defined here?",
+          "By the MLS field Senior Community, which the listing agent fills in. Always confirm a community's age and occupancy rules in its association documents."
+        ],
+        [
+          "Is there an association approval process?",
+          "Most 55-and-over condominiums and many homeowners associations require an application and approval before closing. Allow time for it in the contract."
+        ],
+        [
+          "Can I rent out a home in a 55+ community?",
+          "It depends on the community. Many limit or prohibit leasing, or require a waiting period after purchase. Check the rules before you buy."
+        ],
+        [
+          "What do association fees cover?",
+          "It varies: often building insurance, exterior maintenance, common areas and amenities, and sometimes cable or water. Ask for the budget and any planned assessments."
+        ]
+      ],
+      "related": [
+        "condos-for-sale-under-500k",
+        "country-club-homes-for-sale",
+        "boca-raton-homes-for-sale",
+        "delray-beach-homes-for-sale"
+      ],
+      "agile_tag": "seg-res-55plus",
+      "form_placeholder": "e.g. 2-bed condo or villa, under $300K, Boynton or Delray, golf nearby",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "Palm Beach \u00b7 Broward",
+      "place_name": "Palm Beach and Broward Counties, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 6792,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2tx7ltd4d,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=55-plus-community-homes-for-sale",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 6,792 active listings across Palm Beach and Broward, with a median asking price of $169,000. The median listing has been on the market 90 days, and 3,369 listings (50%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "6,792",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus, run Dec 20, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$169,000",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "90",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "3,369",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus, run Dec 20, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "50%",
+            "source": "3,369 of 6,792, FlexMLS saved search WSS-LP-RES-55Plus, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "branded-residences-for-sale",
+      "search_name": "WSS-LP-RES-Branded",
+      "category": "residential-sale",
+      "short": "Branded Residences for Sale",
+      "h1": "Branded Residences for Sale in South Florida",
+      "title": "Branded Residences for Sale in South Florida",
+      "description": "Branded residences for sale in Palm Beach, Broward and Miami-Dade: condos tied to hotel, auto and design brands. Weekly count and a link to every listing.",
+      "subhead": "Residences whose MLS listing describes them as branded, updated every week.",
+      "image": {
+        "file": "condo-tower.svg",
+        "alt": "Illustration of a luxury condominium tower by the water"
+      },
+      "intro": [
+        "This search tracks residential listings in Palm Beach, Broward and Miami-Dade whose MLS description mentions the word \"branded\", most often condominiums in towers tied to a hotel, auto or design brand.",
+        "Branded buildings usually come with hotel-style services and higher association fees, and some allow or run rental programs. Bill helps buyers compare what each brand actually provides, review the association budget and rental rules, and weigh resale history in the building.",
+        "Each week the search is re-run, and this page shows the current count and a link to every active listing. Because the search reads listing descriptions, some branded buildings may not appear; ask Bill about a specific building."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
+        ],
+        [
+          "Property type",
+          "Residential"
+        ],
+        [
+          "Listing remarks",
+          "Mention \"branded\""
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "What is a branded residence?",
+          "A home, usually a condominium, in a building developed or managed under a hotel, automotive, fashion or design brand, often with services such as concierge, housekeeping or dining."
+        ],
+        [
+          "Do branded residences cost more to own?",
+          "Association fees in branded buildings are often higher because of staffing and services. Ask for the budget, what the fees include and any planned assessments."
+        ],
+        [
+          "Can I rent out a branded residence?",
+          "Some buildings run a rental program or allow short-term rentals and others restrict them. Rules are set by each building's documents."
+        ]
+      ],
+      "related": [
+        "oceanfront-homes-for-sale",
+        "luxury-homes-for-sale",
+        "intracoastal-homes-for-sale",
+        "fort-lauderdale-homes-for-sale"
+      ],
+      "agile_tag": "seg-res-branded",
+      "form_placeholder": "e.g. 2\u20133 bed branded condo, ocean view, Fort Lauderdale or Miami",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 31,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2tzp8wf8o,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=branded-residences-for-sale",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 31 active listings across Palm Beach, Broward and Miami-Dade, with a median asking price of $900,000. The median listing has been on the market 195 days, and 15 listings (48%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "31",
+            "source": "FlexMLS saved search WSS-LP-RES-Branded, run Dec 20, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$900,000",
+            "source": "FlexMLS saved search WSS-LP-RES-Branded, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "195",
+            "source": "FlexMLS saved search WSS-LP-RES-Branded, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "15",
+            "source": "FlexMLS saved search WSS-LP-RES-Branded, run Dec 20, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "48%",
+            "source": "15 of 31, FlexMLS saved search WSS-LP-RES-Branded, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "boca-raton-homes-for-sale",
+      "search_name": "WSS-LP-RES-BocaRaton",
+      "category": "residential-sale",
+      "short": "Boca Raton Homes for Sale",
+      "h1": "Boca Raton Homes & Condos for Sale",
+      "title": "Boca Raton Homes for Sale: Houses, Condos & Townhomes",
+      "description": "Boca Raton, FL homes for sale: single-family houses, condos, townhomes and villas. Weekly count, median price and a link to every active MLS listing.",
+      "subhead": "Every active home, condo and townhome listed for sale in Boca Raton, updated weekly.",
+      "image": {
+        "file": "luxury-home.svg",
+        "alt": "Illustration of a Mediterranean-style home with palm trees"
+      },
+      "intro": [
+        "This search tracks every active residential listing in the city of Boca Raton, Palm Beach County: single-family homes, condominiums, townhomes and villas at any price.",
+        "Boca Raton covers Mizner Park, the beaches and the neighborhoods east and west of I-95, and prices, association rules and flood zones differ a lot from one neighborhood to the next. Bill helps buyers narrow the search, compare recent sales nearby, and review insurance, association and inspection details before making an offer.",
+        "Each week the search is re-run, and this page shows the current count, the median asking price and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Boca Raton (Palm Beach County)"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Price",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Does this include condos and townhomes in Boca Raton?",
+          "Yes. It includes every residential property type in the MLS: single-family homes, condominiums, townhomes and villas. Ask Bill to narrow it by type, price or neighborhood."
+        ],
+        [
+          "How is the city decided?",
+          "By the City field on each MLS listing. Some addresses with a Boca Raton mailing address are outside the city limits and may be listed under a different city or unincorporated area."
+        ],
+        [
+          "What should I budget for besides the price?",
+          "Closing costs, homeowners and flood insurance, property taxes and any association fees or assessments. Insurance can vary a lot by age, roof and flood zone, so get quotes early."
+        ]
+      ],
+      "related": [
+        "boca-raton-homes-for-rent",
+        "delray-beach-homes-for-sale",
+        "west-palm-beach-homes-for-sale",
+        "luxury-homes-for-sale"
+      ],
+      "agile_tag": "seg-res-town-boca-raton",
+      "form_placeholder": "e.g. 3-bed home under $700K in Boca Raton, pool, no HOA",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "Boca Raton, Palm Beach County",
+      "place_name": "Boca Raton, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 1725,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2twqvpif1,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=boca-raton-homes-for-sale",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 1,725 active listings in Boca Raton, with a median asking price of $595,000. The median listing has been on the market 74 days, and 786 listings (46%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "1,725",
+            "source": "FlexMLS saved search WSS-LP-RES-BocaRaton, run Dec 20, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$595,000",
+            "source": "FlexMLS saved search WSS-LP-RES-BocaRaton, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "74",
+            "source": "FlexMLS saved search WSS-LP-RES-BocaRaton, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "786",
+            "source": "FlexMLS saved search WSS-LP-RES-BocaRaton, run Dec 20, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "46%",
+            "source": "786 of 1,725, FlexMLS saved search WSS-LP-RES-BocaRaton, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "delray-beach-homes-for-sale",
+      "search_name": "WSS-LP-RES-DelrayBeach",
+      "category": "residential-sale",
+      "short": "Delray Beach Homes for Sale",
+      "h1": "Delray Beach Homes & Condos for Sale",
+      "title": "Delray Beach Homes for Sale: Houses, Condos & Townhomes",
+      "description": "Delray Beach, FL homes for sale: single-family houses, condos, townhomes and villas. Weekly count, median price and a link to every active MLS listing.",
+      "subhead": "Every active home, condo and townhome listed for sale in Delray Beach, updated weekly.",
+      "image": {
+        "file": "beach-cottage.svg",
+        "alt": "Illustration of a beach cottage with palm trees"
+      },
+      "intro": [
+        "This search tracks every active residential listing in the city of Delray Beach, Palm Beach County: single-family homes, condominiums, townhomes and villas at any price.",
+        "Delray Beach covers Atlantic Avenue, the beach and the neighborhoods west to the Turnpike, and prices, association rules and flood zones differ a lot from one neighborhood to the next. Bill helps buyers narrow the search, compare recent sales nearby, and review insurance, association and inspection details before making an offer.",
+        "Each week the search is re-run, and this page shows the current count, the median asking price and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Delray Beach (Palm Beach County)"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Price",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Does this include condos and townhomes in Delray Beach?",
+          "Yes. It includes every residential property type in the MLS: single-family homes, condominiums, townhomes and villas. Ask Bill to narrow it by type, price or neighborhood."
+        ],
+        [
+          "How is the city decided?",
+          "By the City field on each MLS listing. Some addresses with a Delray Beach mailing address are outside the city limits and may be listed under a different city or unincorporated area."
+        ],
+        [
+          "What should I budget for besides the price?",
+          "Closing costs, homeowners and flood insurance, property taxes and any association fees or assessments. Insurance can vary a lot by age, roof and flood zone, so get quotes early."
+        ]
+      ],
+      "related": [
+        "delray-beach-homes-for-rent",
+        "boca-raton-homes-for-sale",
+        "west-palm-beach-homes-for-sale",
+        "luxury-homes-for-sale"
+      ],
+      "agile_tag": "seg-res-town-delray-beach",
+      "form_placeholder": "e.g. 3-bed home under $700K in Delray Beach, pool, no HOA",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "Delray Beach, Palm Beach County",
+      "place_name": "Delray Beach, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 1543,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2twt2mw5b,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=delray-beach-homes-for-sale",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 1,543 active listings in Delray Beach, with a median asking price of $299,900. The median listing has been on the market 71 days, and 717 listings (46%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "1,543",
+            "source": "FlexMLS saved search WSS-LP-RES-DelrayBeach, run Dec 20, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$299,900",
+            "source": "FlexMLS saved search WSS-LP-RES-DelrayBeach, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "71",
+            "source": "FlexMLS saved search WSS-LP-RES-DelrayBeach, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "717",
+            "source": "FlexMLS saved search WSS-LP-RES-DelrayBeach, run Dec 20, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "46%",
+            "source": "717 of 1,543, FlexMLS saved search WSS-LP-RES-DelrayBeach, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "west-palm-beach-homes-for-sale",
+      "search_name": "WSS-LP-RES-WestPalmBeach",
+      "category": "residential-sale",
+      "short": "West Palm Beach Homes for Sale",
+      "h1": "West Palm Beach Homes & Condos for Sale",
+      "title": "West Palm Beach Homes for Sale: Houses, Condos & Townhomes",
+      "description": "West Palm Beach, FL homes for sale: single-family houses, condos, townhomes and villas. Weekly count, median price and a link to every active MLS listing.",
+      "subhead": "Every active home, condo and townhome listed for sale in West Palm Beach, updated weekly.",
+      "image": {
+        "file": "condo-tower.svg",
+        "alt": "Illustration of condominium towers by the water"
+      },
+      "intro": [
+        "This search tracks every active residential listing in the city of West Palm Beach, Palm Beach County: single-family homes, condominiums, townhomes and villas at any price.",
+        "West Palm Beach covers downtown, the waterfront and the neighborhoods north and south of it, and prices, association rules and flood zones differ a lot from one neighborhood to the next. Bill helps buyers narrow the search, compare recent sales nearby, and review insurance, association and inspection details before making an offer.",
+        "Each week the search is re-run, and this page shows the current count, the median asking price and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "West Palm Beach (Palm Beach County)"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Price",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Does this include condos and townhomes in West Palm Beach?",
+          "Yes. It includes every residential property type in the MLS: single-family homes, condominiums, townhomes and villas. Ask Bill to narrow it by type, price or neighborhood."
+        ],
+        [
+          "How is the city decided?",
+          "By the City field on each MLS listing. Some addresses with a West Palm Beach mailing address are outside the city limits and may be listed under a different city or unincorporated area."
+        ],
+        [
+          "What should I budget for besides the price?",
+          "Closing costs, homeowners and flood insurance, property taxes and any association fees or assessments. Insurance can vary a lot by age, roof and flood zone, so get quotes early."
+        ]
+      ],
+      "related": [
+        "west-palm-beach-homes-for-rent",
+        "boca-raton-homes-for-sale",
+        "delray-beach-homes-for-sale",
+        "luxury-homes-for-sale"
+      ],
+      "agile_tag": "seg-res-town-west-palm-beach",
+      "form_placeholder": "e.g. 3-bed home under $700K in West Palm Beach, pool, no HOA",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "West Palm Beach, Palm Beach County",
+      "place_name": "West Palm Beach, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 1709,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2twvy7w19,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=west-palm-beach-homes-for-sale",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 1,709 active listings in West Palm Beach, with a median asking price of $319,950. The median listing has been on the market 79 days, and 728 listings (43%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "1,709",
+            "source": "FlexMLS saved search WSS-LP-RES-WestPalmBeach, run Dec 20, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$319,950",
+            "source": "FlexMLS saved search WSS-LP-RES-WestPalmBeach, run Dec 20, 2026 (median $319,949.50, rounded to the dollar)"
+          },
+          {
+            "label": "Median days on market",
+            "value": "79",
+            "source": "FlexMLS saved search WSS-LP-RES-WestPalmBeach, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "728",
+            "source": "FlexMLS saved search WSS-LP-RES-WestPalmBeach, run Dec 20, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "43%",
+            "source": "728 of 1,709, FlexMLS saved search WSS-LP-RES-WestPalmBeach, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "jupiter-homes-for-sale",
+      "search_name": "WSS-LP-RES-Jupiter",
+      "category": "residential-sale",
+      "short": "Jupiter Homes for Sale",
+      "h1": "Jupiter Homes & Condos for Sale",
+      "title": "Jupiter Homes for Sale: Houses, Condos & Townhomes",
+      "description": "Jupiter, FL homes for sale: single-family houses, condos, townhomes and villas. Weekly count, median price and a link to every active MLS listing.",
+      "subhead": "Every active home, condo and townhome listed for sale in Jupiter, updated weekly.",
+      "image": {
+        "file": "intracoastal.svg",
+        "alt": "Illustration of a waterfront home on the Intracoastal"
+      },
+      "intro": [
+        "This search tracks every active residential listing in the city of Jupiter, Palm Beach County: single-family homes, condominiums, townhomes and villas at any price.",
+        "Jupiter covers the beaches, the Intracoastal and the neighborhoods west of US-1, and prices, association rules and flood zones differ a lot from one neighborhood to the next. Bill helps buyers narrow the search, compare recent sales nearby, and review insurance, association and inspection details before making an offer.",
+        "Each week the search is re-run, and this page shows the current count, the median asking price and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Jupiter (Palm Beach County)"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Price",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Does this include condos and townhomes in Jupiter?",
+          "Yes. It includes every residential property type in the MLS: single-family homes, condominiums, townhomes and villas. Ask Bill to narrow it by type, price or neighborhood."
+        ],
+        [
+          "How is the city decided?",
+          "By the City field on each MLS listing. Some addresses with a Jupiter mailing address are outside the city limits and may be listed under a different city or unincorporated area."
+        ],
+        [
+          "What should I budget for besides the price?",
+          "Closing costs, homeowners and flood insurance, property taxes and any association fees or assessments. Insurance can vary a lot by age, roof and flood zone, so get quotes early."
+        ]
+      ],
+      "related": [
+        "jupiter-homes-for-rent",
+        "boca-raton-homes-for-sale",
+        "delray-beach-homes-for-sale",
+        "luxury-homes-for-sale"
+      ],
+      "agile_tag": "seg-res-town-jupiter",
+      "form_placeholder": "e.g. 3-bed home under $700K in Jupiter, pool, no HOA",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "Jupiter, Palm Beach County",
+      "place_name": "Jupiter, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 511,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2twy5g5c8,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=jupiter-homes-for-sale",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 511 active listings in Jupiter, with a median asking price of $799,000. The median listing has been on the market 68 days, and 206 listings (40%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "511",
+            "source": "FlexMLS saved search WSS-LP-RES-Jupiter, run Dec 20, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$799,000",
+            "source": "FlexMLS saved search WSS-LP-RES-Jupiter, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "68",
+            "source": "FlexMLS saved search WSS-LP-RES-Jupiter, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "206",
+            "source": "FlexMLS saved search WSS-LP-RES-Jupiter, run Dec 20, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "40%",
+            "source": "206 of 511, FlexMLS saved search WSS-LP-RES-Jupiter, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "palm-beach-gardens-homes-for-sale",
+      "search_name": "WSS-LP-RES-PalmBeachGardens",
+      "category": "residential-sale",
+      "short": "Palm Beach Gardens Homes for Sale",
+      "h1": "Palm Beach Gardens Homes & Condos for Sale",
+      "title": "Palm Beach Gardens Homes for Sale: Houses, Condos & Townhomes",
+      "description": "Palm Beach Gardens, FL homes for sale: single-family houses, condos, townhomes and villas. Weekly count, median price and a link to every active MLS listing.",
+      "subhead": "Every active home, condo and townhome listed for sale in Palm Beach Gardens, updated weekly.",
+      "image": {
+        "file": "country-club.svg",
+        "alt": "Illustration of a home by a golf course"
+      },
+      "intro": [
+        "This search tracks every active residential listing in the city of Palm Beach Gardens, Palm Beach County: single-family homes, condominiums, townhomes and villas at any price.",
+        "Palm Beach Gardens covers its golf and country club communities and the neighborhoods along PGA Boulevard, and prices, association rules and flood zones differ a lot from one neighborhood to the next. Bill helps buyers narrow the search, compare recent sales nearby, and review insurance, association and inspection details before making an offer.",
+        "Each week the search is re-run, and this page shows the current count, the median asking price and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Palm Beach Gardens (Palm Beach County)"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Price",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Does this include condos and townhomes in Palm Beach Gardens?",
+          "Yes. It includes every residential property type in the MLS: single-family homes, condominiums, townhomes and villas. Ask Bill to narrow it by type, price or neighborhood."
+        ],
+        [
+          "How is the city decided?",
+          "By the City field on each MLS listing. Some addresses with a Palm Beach Gardens mailing address are outside the city limits and may be listed under a different city or unincorporated area."
+        ],
+        [
+          "What should I budget for besides the price?",
+          "Closing costs, homeowners and flood insurance, property taxes and any association fees or assessments. Insurance can vary a lot by age, roof and flood zone, so get quotes early."
+        ]
+      ],
+      "related": [
+        "palm-beach-gardens-homes-for-rent",
+        "boca-raton-homes-for-sale",
+        "delray-beach-homes-for-sale",
+        "luxury-homes-for-sale"
+      ],
+      "agile_tag": "seg-res-town-palm-beach-gardens",
+      "form_placeholder": "e.g. 3-bed home under $700K in Palm Beach Gardens, pool, no HOA",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "Palm Beach Gardens, Palm Beach County",
+      "place_name": "Palm Beach Gardens, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 645,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2tx0zoaln,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=palm-beach-gardens-homes-for-sale",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 645 active listings in Palm Beach Gardens, with a median asking price of $939,700. The median listing has been on the market 68 days, and 291 listings (45%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "645",
+            "source": "FlexMLS saved search WSS-LP-RES-PalmBeachGardens, run Dec 20, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$939,700",
+            "source": "FlexMLS saved search WSS-LP-RES-PalmBeachGardens, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "68",
+            "source": "FlexMLS saved search WSS-LP-RES-PalmBeachGardens, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "291",
+            "source": "FlexMLS saved search WSS-LP-RES-PalmBeachGardens, run Dec 20, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "45%",
+            "source": "291 of 645, FlexMLS saved search WSS-LP-RES-PalmBeachGardens, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "fort-lauderdale-homes-for-sale",
+      "search_name": "WSS-LP-RES-FortLauderdale",
+      "category": "residential-sale",
+      "short": "Fort Lauderdale Homes for Sale",
+      "h1": "Fort Lauderdale Homes & Condos for Sale",
+      "title": "Fort Lauderdale Homes for Sale: Houses, Condos & Townhomes",
+      "description": "Fort Lauderdale, FL homes for sale: single-family houses, condos, townhomes and villas. Weekly count, median price and a link to every active MLS listing.",
+      "subhead": "Every active home, condo and townhome listed for sale in Fort Lauderdale, updated weekly.",
+      "image": {
+        "file": "oceanfront.svg",
+        "alt": "Illustration of an oceanfront home and beach"
+      },
+      "intro": [
+        "This search tracks every active residential listing in the city of Fort Lauderdale, Broward County: single-family homes, condominiums, townhomes and villas at any price.",
+        "Fort Lauderdale covers Las Olas, the beach and the waterfront neighborhoods along its canals, and prices, association rules and flood zones differ a lot from one neighborhood to the next. Bill helps buyers narrow the search, compare recent sales nearby, and review insurance, association and inspection details before making an offer.",
+        "Each week the search is re-run, and this page shows the current count, the median asking price and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Fort Lauderdale (Broward County)"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Price",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Does this include condos and townhomes in Fort Lauderdale?",
+          "Yes. It includes every residential property type in the MLS: single-family homes, condominiums, townhomes and villas. Ask Bill to narrow it by type, price or neighborhood."
+        ],
+        [
+          "How is the city decided?",
+          "By the City field on each MLS listing. Some addresses with a Fort Lauderdale mailing address are outside the city limits and may be listed under a different city or unincorporated area."
+        ],
+        [
+          "What should I budget for besides the price?",
+          "Closing costs, homeowners and flood insurance, property taxes and any association fees or assessments. Insurance can vary a lot by age, roof and flood zone, so get quotes early."
+        ]
+      ],
+      "related": [
+        "fort-lauderdale-homes-for-rent",
+        "boca-raton-homes-for-sale",
+        "delray-beach-homes-for-sale",
+        "luxury-homes-for-sale"
+      ],
+      "agile_tag": "seg-res-town-fort-lauderdale",
+      "form_placeholder": "e.g. 3-bed home under $700K in Fort Lauderdale, pool, no HOA",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "Fort Lauderdale, Broward County",
+      "place_name": "Fort Lauderdale, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 2546,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2tx36lx0e,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=fort-lauderdale-homes-for-sale",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 2,546 active listings in Fort Lauderdale, with a median asking price of $659,750. The median listing has been on the market 89 days, and 1,129 listings (44%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "2,546",
+            "source": "FlexMLS saved search WSS-LP-RES-FortLauderdale, run Dec 20, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$659,750",
+            "source": "FlexMLS saved search WSS-LP-RES-FortLauderdale, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "89",
+            "source": "FlexMLS saved search WSS-LP-RES-FortLauderdale, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "1,129",
+            "source": "FlexMLS saved search WSS-LP-RES-FortLauderdale, run Dec 20, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "44%",
+            "source": "1,129 of 2,546, FlexMLS saved search WSS-LP-RES-FortLauderdale, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "boca-raton-homes-for-rent",
+      "search_name": "WSS-LP-RENT-BocaRaton",
+      "category": "residential-lease",
+      "short": "Boca Raton Homes for Rent",
+      "h1": "Boca Raton Homes & Apartments for Rent",
+      "title": "Boca Raton Homes for Rent: Houses, Condos & Apartments (Annual)",
+      "description": "Boca Raton, FL homes, condos and apartments for rent on an annual lease. Weekly count, median rent and a link to every active MLS rental.",
+      "subhead": "Every annual-lease home, condo and townhome for rent in Boca Raton, updated weekly.",
+      "image": {
+        "file": "sfr-rent.svg",
+        "alt": "Illustration of a single-family home with a lawn and palm trees"
+      },
+      "intro": [
+        "This search tracks every active annual-lease rental (one year or more) in the city of Boca Raton, Palm Beach County: single-family homes, condominiums, townhomes and apartments, at any rent.",
+        "Good rentals in Boca Raton can lease quickly, and many condos and communities require an association application before move-in. Bill helps renters shortlist homes, arrange showings and get applications in order. In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign.",
+        "Each week the search is re-run, and this page shows the current count, the median asking rent and a link to every active rental."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Boca Raton (Palm Beach County)"
+        ],
+        [
+          "Lease",
+          "Annual (1 year or more)"
+        ],
+        [
+          "Rent",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Who pays the agent fee on a rental?",
+          "In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign."
+        ],
+        [
+          "What do I need to apply?",
+          "Typically a photo ID, proof of income, and consent to credit and background checks. Many condos and communities also require an association application and approval, which can take extra time."
+        ],
+        [
+          "Are seasonal or short-term rentals included?",
+          "No, this search is annual leases only. See the seasonal furnished rentals search for monthly and seasonal stays."
+        ]
+      ],
+      "related": [
+        "boca-raton-homes-for-sale",
+        "delray-beach-homes-for-rent",
+        "west-palm-beach-homes-for-rent",
+        "homes-for-rent"
+      ],
+      "agile_tag": "seg-rent-town-boca-raton",
+      "form_placeholder": "e.g. 2-bed condo under $2,800 in Boca Raton, pets OK, May move-in",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "Boca Raton, Palm Beach County",
+      "place_name": "Boca Raton, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 581,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2tw2sgt7b,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=boca-raton-homes-for-rent",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 581 active rentals in Boca Raton, with a median asking rent of $2,750 a month. The median listing has been available 47 days, and 224 have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "581",
+            "source": "FlexMLS saved search WSS-LP-RENT-BocaRaton, run Dec 20, 2026"
+          },
+          {
+            "label": "Median asking rent (monthly)",
+            "value": "$2,750",
+            "source": "FlexMLS saved search WSS-LP-RENT-BocaRaton, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "47",
+            "source": "FlexMLS saved search WSS-LP-RENT-BocaRaton, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "224",
+            "source": "FlexMLS saved search WSS-LP-RENT-BocaRaton, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "delray-beach-homes-for-rent",
+      "search_name": "WSS-LP-RENT-DelrayBeach",
+      "category": "residential-lease",
+      "short": "Delray Beach Homes for Rent",
+      "h1": "Delray Beach Homes & Apartments for Rent",
+      "title": "Delray Beach Homes for Rent: Houses, Condos & Apartments (Annual)",
+      "description": "Delray Beach, FL homes, condos and apartments for rent on an annual lease. Weekly count, median rent and a link to every active MLS rental.",
+      "subhead": "Every annual-lease home, condo and townhome for rent in Delray Beach, updated weekly.",
+      "image": {
+        "file": "sfr-rent.svg",
+        "alt": "Illustration of a single-family home with a lawn and palm trees"
+      },
+      "intro": [
+        "This search tracks every active annual-lease rental (one year or more) in the city of Delray Beach, Palm Beach County: single-family homes, condominiums, townhomes and apartments, at any rent.",
+        "Good rentals in Delray Beach can lease quickly, and many condos and communities require an association application before move-in. Bill helps renters shortlist homes, arrange showings and get applications in order. In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign.",
+        "Each week the search is re-run, and this page shows the current count, the median asking rent and a link to every active rental."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Delray Beach (Palm Beach County)"
+        ],
+        [
+          "Lease",
+          "Annual (1 year or more)"
+        ],
+        [
+          "Rent",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Who pays the agent fee on a rental?",
+          "In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign."
+        ],
+        [
+          "What do I need to apply?",
+          "Typically a photo ID, proof of income, and consent to credit and background checks. Many condos and communities also require an association application and approval, which can take extra time."
+        ],
+        [
+          "Are seasonal or short-term rentals included?",
+          "No, this search is annual leases only. See the seasonal furnished rentals search for monthly and seasonal stays."
+        ]
+      ],
+      "related": [
+        "delray-beach-homes-for-sale",
+        "boca-raton-homes-for-rent",
+        "west-palm-beach-homes-for-rent",
+        "homes-for-rent"
+      ],
+      "agile_tag": "seg-rent-town-delray-beach",
+      "form_placeholder": "e.g. 2-bed condo under $2,800 in Delray Beach, pets OK, May move-in",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "Delray Beach, Palm Beach County",
+      "place_name": "Delray Beach, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 378,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2tw7mewhv,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=delray-beach-homes-for-rent",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 378 active rentals in Delray Beach, with a median asking rent of $2,250 a month. The median listing has been available 48 days, and 145 have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "378",
+            "source": "FlexMLS saved search WSS-LP-RENT-DelrayBeach, run Dec 20, 2026"
+          },
+          {
+            "label": "Median asking rent (monthly)",
+            "value": "$2,250",
+            "source": "FlexMLS saved search WSS-LP-RENT-DelrayBeach, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "48",
+            "source": "FlexMLS saved search WSS-LP-RENT-DelrayBeach, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "145",
+            "source": "FlexMLS saved search WSS-LP-RENT-DelrayBeach, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "west-palm-beach-homes-for-rent",
+      "search_name": "WSS-LP-RENT-WestPalmBeach",
+      "category": "residential-lease",
+      "short": "West Palm Beach Homes for Rent",
+      "h1": "West Palm Beach Homes & Apartments for Rent",
+      "title": "West Palm Beach Homes for Rent: Houses, Condos & Apartments",
+      "description": "West Palm Beach, FL homes, condos and apartments for rent on an annual lease. Weekly count, median rent and a link to every active MLS rental.",
+      "subhead": "Every annual-lease home, condo and townhome for rent in West Palm Beach, updated weekly.",
+      "image": {
+        "file": "sfr-rent.svg",
+        "alt": "Illustration of a single-family home with a lawn and palm trees"
+      },
+      "intro": [
+        "This search tracks every active annual-lease rental (one year or more) in the city of West Palm Beach, Palm Beach County: single-family homes, condominiums, townhomes and apartments, at any rent.",
+        "Good rentals in West Palm Beach can lease quickly, and many condos and communities require an association application before move-in. Bill helps renters shortlist homes, arrange showings and get applications in order. In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign.",
+        "Each week the search is re-run, and this page shows the current count, the median asking rent and a link to every active rental."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "West Palm Beach (Palm Beach County)"
+        ],
+        [
+          "Lease",
+          "Annual (1 year or more)"
+        ],
+        [
+          "Rent",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Who pays the agent fee on a rental?",
+          "In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign."
+        ],
+        [
+          "What do I need to apply?",
+          "Typically a photo ID, proof of income, and consent to credit and background checks. Many condos and communities also require an association application and approval, which can take extra time."
+        ],
+        [
+          "Are seasonal or short-term rentals included?",
+          "No, this search is annual leases only. See the seasonal furnished rentals search for monthly and seasonal stays."
+        ]
+      ],
+      "related": [
+        "west-palm-beach-homes-for-sale",
+        "boca-raton-homes-for-rent",
+        "delray-beach-homes-for-rent",
+        "homes-for-rent"
+      ],
+      "agile_tag": "seg-rent-town-west-palm-beach",
+      "form_placeholder": "e.g. 2-bed condo under $2,800 in West Palm Beach, pets OK, May move-in",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "West Palm Beach, Palm Beach County",
+      "place_name": "West Palm Beach, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 688,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2twc1i2k5,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=west-palm-beach-homes-for-rent",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 688 active rentals in West Palm Beach, with a median asking rent of $2,050 a month. The median listing has been available 51 days, and 266 have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "688",
+            "source": "FlexMLS saved search WSS-LP-RENT-WestPalmBeach, run Dec 20, 2026"
+          },
+          {
+            "label": "Median asking rent (monthly)",
+            "value": "$2,050",
+            "source": "FlexMLS saved search WSS-LP-RENT-WestPalmBeach, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "51",
+            "source": "FlexMLS saved search WSS-LP-RENT-WestPalmBeach, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "266",
+            "source": "FlexMLS saved search WSS-LP-RENT-WestPalmBeach, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "jupiter-homes-for-rent",
+      "search_name": "WSS-LP-RENT-Jupiter",
+      "category": "residential-lease",
+      "short": "Jupiter Homes for Rent",
+      "h1": "Jupiter Homes & Apartments for Rent",
+      "title": "Jupiter Homes for Rent: Houses, Condos & Apartments (Annual)",
+      "description": "Jupiter, FL homes, condos and apartments for rent on an annual lease. Weekly count, median rent and a link to every active MLS rental.",
+      "subhead": "Every annual-lease home, condo and townhome for rent in Jupiter, updated weekly.",
+      "image": {
+        "file": "sfr-rent.svg",
+        "alt": "Illustration of a single-family home with a lawn and palm trees"
+      },
+      "intro": [
+        "This search tracks every active annual-lease rental (one year or more) in the city of Jupiter, Palm Beach County: single-family homes, condominiums, townhomes and apartments, at any rent.",
+        "Good rentals in Jupiter can lease quickly, and many condos and communities require an association application before move-in. Bill helps renters shortlist homes, arrange showings and get applications in order. In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign.",
+        "Each week the search is re-run, and this page shows the current count, the median asking rent and a link to every active rental."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Jupiter (Palm Beach County)"
+        ],
+        [
+          "Lease",
+          "Annual (1 year or more)"
+        ],
+        [
+          "Rent",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Who pays the agent fee on a rental?",
+          "In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign."
+        ],
+        [
+          "What do I need to apply?",
+          "Typically a photo ID, proof of income, and consent to credit and background checks. Many condos and communities also require an association application and approval, which can take extra time."
+        ],
+        [
+          "Are seasonal or short-term rentals included?",
+          "No, this search is annual leases only. See the seasonal furnished rentals search for monthly and seasonal stays."
+        ]
+      ],
+      "related": [
+        "jupiter-homes-for-sale",
+        "boca-raton-homes-for-rent",
+        "delray-beach-homes-for-rent",
+        "homes-for-rent"
+      ],
+      "agile_tag": "seg-rent-town-jupiter",
+      "form_placeholder": "e.g. 2-bed condo under $2,800 in Jupiter, pets OK, May move-in",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "Jupiter, Palm Beach County",
+      "place_name": "Jupiter, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 77,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2tweb98e1,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=jupiter-homes-for-rent",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 77 active rentals in Jupiter, with a median asking rent of $3,700 a month. The median listing has been available 37 days, and 20 have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "77",
+            "source": "FlexMLS saved search WSS-LP-RENT-Jupiter, run Dec 20, 2026"
+          },
+          {
+            "label": "Median asking rent (monthly)",
+            "value": "$3,700",
+            "source": "FlexMLS saved search WSS-LP-RENT-Jupiter, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "37",
+            "source": "FlexMLS saved search WSS-LP-RENT-Jupiter, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "20",
+            "source": "FlexMLS saved search WSS-LP-RENT-Jupiter, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "palm-beach-gardens-homes-for-rent",
+      "search_name": "WSS-LP-RENT-PalmBeachGardens",
+      "category": "residential-lease",
+      "short": "Palm Beach Gardens Homes for Rent",
+      "h1": "Palm Beach Gardens Homes & Apartments for Rent",
+      "title": "Palm Beach Gardens Homes for Rent: Houses & Condos (Annual)",
+      "description": "Palm Beach Gardens, FL homes, condos and apartments for rent on an annual lease. Weekly count, median rent and a link to every active MLS rental.",
+      "subhead": "Every annual-lease home, condo and townhome for rent in Palm Beach Gardens, updated weekly.",
+      "image": {
+        "file": "sfr-rent.svg",
+        "alt": "Illustration of a single-family home with a lawn and palm trees"
+      },
+      "intro": [
+        "This search tracks every active annual-lease rental (one year or more) in the city of Palm Beach Gardens, Palm Beach County: single-family homes, condominiums, townhomes and apartments, at any rent.",
+        "Good rentals in Palm Beach Gardens can lease quickly, and many condos and communities require an association application before move-in. Bill helps renters shortlist homes, arrange showings and get applications in order. In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign.",
+        "Each week the search is re-run, and this page shows the current count, the median asking rent and a link to every active rental."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Palm Beach Gardens (Palm Beach County)"
+        ],
+        [
+          "Lease",
+          "Annual (1 year or more)"
+        ],
+        [
+          "Rent",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Who pays the agent fee on a rental?",
+          "In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign."
+        ],
+        [
+          "What do I need to apply?",
+          "Typically a photo ID, proof of income, and consent to credit and background checks. Many condos and communities also require an association application and approval, which can take extra time."
+        ],
+        [
+          "Are seasonal or short-term rentals included?",
+          "No, this search is annual leases only. See the seasonal furnished rentals search for monthly and seasonal stays."
+        ]
+      ],
+      "related": [
+        "palm-beach-gardens-homes-for-sale",
+        "boca-raton-homes-for-rent",
+        "delray-beach-homes-for-rent",
+        "homes-for-rent"
+      ],
+      "agile_tag": "seg-rent-town-palm-beach-gardens",
+      "form_placeholder": "e.g. 2-bed condo under $2,800 in Palm Beach Gardens, pets OK, May move-in",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "Palm Beach Gardens, Palm Beach County",
+      "place_name": "Palm Beach Gardens, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 111,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2twj8w3y2,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=palm-beach-gardens-homes-for-rent",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 111 active rentals in Palm Beach Gardens, with a median asking rent of $3,900 a month. The median listing has been available 42 days, and 39 have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "111",
+            "source": "FlexMLS saved search WSS-LP-RENT-PalmBeachGardens, run Dec 20, 2026"
+          },
+          {
+            "label": "Median asking rent (monthly)",
+            "value": "$3,900",
+            "source": "FlexMLS saved search WSS-LP-RENT-PalmBeachGardens, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "42",
+            "source": "FlexMLS saved search WSS-LP-RENT-PalmBeachGardens, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "39",
+            "source": "FlexMLS saved search WSS-LP-RENT-PalmBeachGardens, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "fort-lauderdale-homes-for-rent",
+      "search_name": "WSS-LP-RENT-FortLauderdale",
+      "category": "residential-lease",
+      "short": "Fort Lauderdale Homes for Rent",
+      "h1": "Fort Lauderdale Homes & Apartments for Rent",
+      "title": "Fort Lauderdale Homes for Rent: Houses, Condos & Apartments",
+      "description": "Fort Lauderdale, FL homes, condos and apartments for rent on an annual lease. Weekly count, median rent and a link to every active MLS rental.",
+      "subhead": "Every annual-lease home, condo and townhome for rent in Fort Lauderdale, updated weekly.",
+      "image": {
+        "file": "sfr-rent.svg",
+        "alt": "Illustration of a single-family home with a lawn and palm trees"
+      },
+      "intro": [
+        "This search tracks every active annual-lease rental (one year or more) in the city of Fort Lauderdale, Broward County: single-family homes, condominiums, townhomes and apartments, at any rent.",
+        "Good rentals in Fort Lauderdale can lease quickly, and many condos and communities require an association application before move-in. Bill helps renters shortlist homes, arrange showings and get applications in order. In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign.",
+        "Each week the search is re-run, and this page shows the current count, the median asking rent and a link to every active rental."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Fort Lauderdale (Broward County)"
+        ],
+        [
+          "Lease",
+          "Annual (1 year or more)"
+        ],
+        [
+          "Rent",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Who pays the agent fee on a rental?",
+          "In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign."
+        ],
+        [
+          "What do I need to apply?",
+          "Typically a photo ID, proof of income, and consent to credit and background checks. Many condos and communities also require an association application and approval, which can take extra time."
+        ],
+        [
+          "Are seasonal or short-term rentals included?",
+          "No, this search is annual leases only. See the seasonal furnished rentals search for monthly and seasonal stays."
+        ]
+      ],
+      "related": [
+        "fort-lauderdale-homes-for-sale",
+        "boca-raton-homes-for-rent",
+        "delray-beach-homes-for-rent",
+        "homes-for-rent"
+      ],
+      "agile_tag": "seg-rent-town-fort-lauderdale",
+      "form_placeholder": "e.g. 2-bed condo under $2,800 in Fort Lauderdale, pets OK, May move-in",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "Fort Lauderdale, Broward County",
+      "place_name": "Fort Lauderdale, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 718,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2twmit1ji,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=fort-lauderdale-homes-for-rent",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 718 active rentals in Fort Lauderdale, with a median asking rent of $2,500 a month. The median listing has been available 51 days, and 274 have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "718",
+            "source": "FlexMLS saved search WSS-LP-RENT-FortLauderdale, run Dec 20, 2026"
+          },
+          {
+            "label": "Median asking rent (monthly)",
+            "value": "$2,500",
+            "source": "FlexMLS saved search WSS-LP-RENT-FortLauderdale, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "51",
+            "source": "FlexMLS saved search WSS-LP-RENT-FortLauderdale, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "274",
+            "source": "FlexMLS saved search WSS-LP-RENT-FortLauderdale, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "homes-for-sale-west-boca-raton-high-school-zone",
+      "search_name": "WSS-LP-SCH-WestBocaRatonHS",
+      "category": "residential-sale",
+      "short": "Homes Zoned for West Boca Raton High",
+      "h1": "Homes for Sale Zoned for West Boca Raton High School",
+      "title": "Homes for Sale Zoned for West Boca Raton High School",
+      "description": "Homes, condos and townhomes for sale whose MLS listing names West Boca Raton Community High School. Weekly count, median price and listing link.",
+      "subhead": "Every active residential listing whose MLS record names West Boca Raton Community High School, updated weekly.",
+      "image": {
+        "file": "luxury-home.svg",
+        "alt": "Illustration of a single-family home with palm trees"
+      },
+      "intro": [
+        "This search tracks active residential listings whose MLS record names West Boca Raton Community High School as the assigned high school. The zone generally covers west of Boca Raton, in unincorporated Palm Beach County.",
+        "School assignments are entered by each listing agent and can be out of date, and attendance zones, choice programs and magnet schools change over time. Always confirm the school for a specific address with the School District of Palm Beach County before you rely on it. Bill can check a listing's assignment with the district and compare homes across zones.",
+        "Each week the search is re-run, and this page shows the current count, the median asking price and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "School (per MLS)",
+          "West Boca Raton Community High School"
+        ],
+        [
+          "District",
+          "School District of Palm Beach County"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "How accurate is the school on a listing?",
+          "It is entered by the listing agent and is a starting point only. Confirm the assignment for the exact address with the School District of Palm Beach County's school boundary lookup."
+        ],
+        [
+          "Do school assignments change?",
+          "Yes. The district can redraw attendance zones, and magnet, choice and charter programs follow their own admission rules."
+        ],
+        [
+          "Where can I see school grades?",
+          "The Florida Department of Education publishes school grades each year, and the district publishes school profiles."
+        ]
+      ],
+      "related": [
+        "homes-for-sale-spanish-river-high-school-zone",
+        "homes-for-sale-boca-raton-high-school-zone",
+        "boca-raton-homes-for-sale",
+        "55-plus-community-homes-for-sale"
+      ],
+      "agile_tag": "seg-res-school-west-boca-raton",
+      "form_placeholder": "e.g. 4-bed home under $1M zoned for West Boca Raton High",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "Palm Beach County",
+      "place_name": "Palm Beach County, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 56,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2txc5q3dv,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=homes-for-sale-west-boca-raton-high-school-zone",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 56 active listings whose MLS record names West Boca Raton Community High School, with a median asking price of $837,498. The median listing has been on the market 59.5 days, and 26 listings (46%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "56",
+            "source": "FlexMLS saved search WSS-LP-SCH-WestBocaRatonHS, run Dec 20, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$837,498",
+            "source": "FlexMLS saved search WSS-LP-SCH-WestBocaRatonHS, run Dec 20, 2026 (median $837,497.50, rounded to the dollar)"
+          },
+          {
+            "label": "Median days on market",
+            "value": "59.5",
+            "source": "FlexMLS saved search WSS-LP-SCH-WestBocaRatonHS, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "26",
+            "source": "FlexMLS saved search WSS-LP-SCH-WestBocaRatonHS, run Dec 20, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "46%",
+            "source": "26 of 56, FlexMLS saved search WSS-LP-SCH-WestBocaRatonHS, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "homes-for-sale-spanish-river-high-school-zone",
+      "search_name": "WSS-LP-SCH-SpanishRiverHS",
+      "category": "residential-sale",
+      "short": "Homes Zoned for Spanish River High",
+      "h1": "Homes for Sale Zoned for Spanish River High School",
+      "title": "Homes for Sale Zoned for Spanish River High School (Boca Raton)",
+      "description": "Homes, condos and townhomes for sale whose MLS listing names Spanish River Community High School. Weekly count, median price and a link to every active listing.",
+      "subhead": "Every active residential listing whose MLS record names Spanish River Community High School, updated weekly.",
+      "image": {
+        "file": "luxury-home.svg",
+        "alt": "Illustration of a single-family home with palm trees"
+      },
+      "intro": [
+        "This search tracks active residential listings whose MLS record names Spanish River Community High School as the assigned high school. The zone generally covers north and central Boca Raton.",
+        "School assignments are entered by each listing agent and can be out of date, and attendance zones, choice programs and magnet schools change over time. Always confirm the school for a specific address with the School District of Palm Beach County before you rely on it. Bill can check a listing's assignment with the district and compare homes across zones.",
+        "Each week the search is re-run, and this page shows the current count, the median asking price and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "School (per MLS)",
+          "Spanish River Community High School"
+        ],
+        [
+          "District",
+          "School District of Palm Beach County"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "How accurate is the school on a listing?",
+          "It is entered by the listing agent and is a starting point only. Confirm the assignment for the exact address with the School District of Palm Beach County's school boundary lookup."
+        ],
+        [
+          "Do school assignments change?",
+          "Yes. The district can redraw attendance zones, and magnet, choice and charter programs follow their own admission rules."
+        ],
+        [
+          "Where can I see school grades?",
+          "The Florida Department of Education publishes school grades each year, and the district publishes school profiles."
+        ]
+      ],
+      "related": [
+        "homes-for-sale-west-boca-raton-high-school-zone",
+        "homes-for-sale-boca-raton-high-school-zone",
+        "boca-raton-homes-for-sale",
+        "55-plus-community-homes-for-sale"
+      ],
+      "agile_tag": "seg-res-school-spanish-river",
+      "form_placeholder": "e.g. 4-bed home under $1M zoned for Spanish River High",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "Palm Beach County",
+      "place_name": "Palm Beach County, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 954,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2tz8hs4s0,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=homes-for-sale-spanish-river-high-school-zone",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 954 active listings whose MLS record names Spanish River Community High School, with a median asking price of $339,950. The median listing has been on the market 76 days, and 486 listings (51%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "954",
+            "source": "FlexMLS saved search WSS-LP-SCH-SpanishRiverHS, run Dec 20, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$339,950",
+            "source": "FlexMLS saved search WSS-LP-SCH-SpanishRiverHS, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "76",
+            "source": "FlexMLS saved search WSS-LP-SCH-SpanishRiverHS, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "486",
+            "source": "FlexMLS saved search WSS-LP-SCH-SpanishRiverHS, run Dec 20, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "51%",
+            "source": "486 of 954, FlexMLS saved search WSS-LP-SCH-SpanishRiverHS, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "homes-for-sale-boca-raton-high-school-zone",
+      "search_name": "WSS-LP-SCH-BocaRatonHS",
+      "category": "residential-sale",
+      "short": "Homes Zoned for Boca Raton High",
+      "h1": "Homes for Sale Zoned for Boca Raton High School",
+      "title": "Homes for Sale Zoned for Boca Raton High School (Boca Raton, FL)",
+      "description": "Homes, condos and townhomes for sale whose MLS listing names Boca Raton Community High School. Weekly count, median price and a link to every active listing.",
+      "subhead": "Every active residential listing whose MLS record names Boca Raton Community High School, updated weekly.",
+      "image": {
+        "file": "luxury-home.svg",
+        "alt": "Illustration of a single-family home with palm trees"
+      },
+      "intro": [
+        "This search tracks active residential listings whose MLS record names Boca Raton Community High School as the assigned high school. The zone generally covers central and east Boca Raton and nearby coastal towns.",
+        "School assignments are entered by each listing agent and can be out of date, and attendance zones, choice programs and magnet schools change over time. Always confirm the school for a specific address with the School District of Palm Beach County before you rely on it. Bill can check a listing's assignment with the district and compare homes across zones.",
+        "Each week the search is re-run, and this page shows the current count, the median asking price and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "School (per MLS)",
+          "Boca Raton Community High School"
+        ],
+        [
+          "District",
+          "School District of Palm Beach County"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "How accurate is the school on a listing?",
+          "It is entered by the listing agent and is a starting point only. Confirm the assignment for the exact address with the School District of Palm Beach County's school boundary lookup."
+        ],
+        [
+          "Do school assignments change?",
+          "Yes. The district can redraw attendance zones, and magnet, choice and charter programs follow their own admission rules."
+        ],
+        [
+          "Where can I see school grades?",
+          "The Florida Department of Education publishes school grades each year, and the district publishes school profiles."
+        ]
+      ],
+      "related": [
+        "homes-for-sale-west-boca-raton-high-school-zone",
+        "homes-for-sale-spanish-river-high-school-zone",
+        "boca-raton-homes-for-sale",
+        "55-plus-community-homes-for-sale"
+      ],
+      "agile_tag": "seg-res-school-boca-raton",
+      "form_placeholder": "e.g. 4-bed home under $1M zoned for Boca Raton High",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "Palm Beach County",
+      "place_name": "Palm Beach County, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 921,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2tzai1r7r,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=homes-for-sale-boca-raton-high-school-zone",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 921 active listings whose MLS record names Boca Raton Community High School, with a median asking price of $848,500. The median listing has been on the market 81 days, and 423 listings (46%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "921",
+            "source": "FlexMLS saved search WSS-LP-SCH-BocaRatonHS, run Dec 20, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$848,500",
+            "source": "FlexMLS saved search WSS-LP-SCH-BocaRatonHS, run Dec 20, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "81",
+            "source": "FlexMLS saved search WSS-LP-SCH-BocaRatonHS, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "423",
+            "source": "FlexMLS saved search WSS-LP-SCH-BocaRatonHS, run Dec 20, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "46%",
+            "source": "423 of 921, FlexMLS saved search WSS-LP-SCH-BocaRatonHS, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "homes-for-sale-jupiter-high-school-zone",
+      "search_name": "WSS-LP-SCH-JupiterHS",
+      "category": "residential-sale",
+      "short": "Homes Zoned for Jupiter High",
+      "h1": "Homes for Sale Zoned for Jupiter High School",
+      "title": "Homes for Sale Zoned for Jupiter High School (Jupiter, FL)",
+      "description": "Homes, condos and townhomes for sale whose MLS listing names Jupiter Community High School. Weekly count, median price and a link to every active listing.",
+      "subhead": "Every active residential listing whose MLS record names Jupiter Community High School, updated weekly.",
+      "image": {
+        "file": "luxury-home.svg",
+        "alt": "Illustration of a single-family home with palm trees"
+      },
+      "intro": [
+        "This search tracks active residential listings whose MLS record names Jupiter Community High School as the assigned high school. The zone generally covers Jupiter and the neighboring communities in north Palm Beach County.",
+        "School assignments are entered by each listing agent and can be out of date, and attendance zones, choice programs and magnet schools change over time. Always confirm the school for a specific address with the School District of Palm Beach County before you rely on it. Bill can check a listing's assignment with the district and compare homes across zones.",
+        "Each week the search is re-run, and this page shows the current count, the median asking price and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "School (per MLS)",
+          "Jupiter Community High School"
+        ],
+        [
+          "District",
+          "School District of Palm Beach County"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "How accurate is the school on a listing?",
+          "It is entered by the listing agent and is a starting point only. Confirm the assignment for the exact address with the School District of Palm Beach County's school boundary lookup."
+        ],
+        [
+          "Do school assignments change?",
+          "Yes. The district can redraw attendance zones, and magnet, choice and charter programs follow their own admission rules."
+        ],
+        [
+          "Where can I see school grades?",
+          "The Florida Department of Education publishes school grades each year, and the district publishes school profiles."
+        ]
+      ],
+      "related": [
+        "homes-for-sale-west-boca-raton-high-school-zone",
+        "homes-for-sale-spanish-river-high-school-zone",
+        "jupiter-homes-for-sale",
+        "55-plus-community-homes-for-sale"
+      ],
+      "agile_tag": "seg-res-school-jupiter",
+      "form_placeholder": "e.g. 4-bed home under $1M zoned for Jupiter High",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-20)",
+      "area_label": "Palm Beach County",
+      "place_name": "Palm Beach County, Florida",
+      "weekly": {
+        "date": "2026-12-20",
+        "result_count": 452,
+        "mls_url": "https://www.flexmls.com/link.html?1zg2tzd3ycos,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=homes-for-sale-jupiter-high-school-zone",
+        "link_generated": "2026-12-20",
+        "link_expires": "2027-01-19",
+        "commentary": [
+          "This week the search shows 452 active listings whose MLS record names Jupiter Community High School, with a median asking price of $819,983. The median listing has been on the market 76 days, and 199 listings (44%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "452",
+            "source": "FlexMLS saved search WSS-LP-SCH-JupiterHS, run Dec 20, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$819,983",
+            "source": "FlexMLS saved search WSS-LP-SCH-JupiterHS, run Dec 20, 2026 (median $819,982.50, rounded to the dollar)"
+          },
+          {
+            "label": "Median days on market",
+            "value": "76",
+            "source": "FlexMLS saved search WSS-LP-SCH-JupiterHS, run Dec 20, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "199",
+            "source": "FlexMLS saved search WSS-LP-SCH-JupiterHS, run Dec 20, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "44%",
+            "source": "199 of 452, FlexMLS saved search WSS-LP-SCH-JupiterHS, run Dec 20, 2026"
+          }
+        ]
+      },
+      "history": []
+    },
+    {
+      "slug": "boca-raton-delray-beach-home-values",
+      "search_name": "WSS-LP-SOLD-BocaDelray-12mo (closed sales; figures only, no public link)",
+      "category": "residential-sale",
+      "short": "Boca Raton & Delray Home Values",
+      "h1": "What's My Home Worth in Boca Raton or Delray Beach?",
+      "title": "Boca Raton & Delray Beach Home Values: What's My Home Worth?",
+      "description": "What is your Boca Raton or Delray Beach home worth? 12-month sold prices from the MLS, plus a comparative market analysis of your home from Bill Seery.",
+      "subhead": "Twelve months of closed sales from the MLS, and a comparative market analysis of your home on request.",
+      "area_label": "Boca Raton \u00b7 Delray Beach",
+      "place_name": "Boca Raton and Delray Beach, Florida",
+      "about_heading": "How a Home Value Is Worked Out",
+      "image": {
+        "file": "luxury-home.svg",
+        "alt": "Illustration of a Mediterranean-style home with palm trees"
+      },
+      "intro": [
+        "Online estimates are a starting point, but they can't see a new roof, an updated kitchen, a water view or a building's assessments. A comparative market analysis (CMA) compares your home with similar homes that have recently sold, are under contract and are for sale nearby, and adjusts for the differences.",
+        "Bill prepares a CMA from MLS data for homes in Boca Raton, Delray Beach and nearby. Tell him the address and anything that has changed since you bought, and he'll send a value range with the comparable sales behind it.",
+        "The figures above cover every residential sale (houses, condos, townhomes and villas) closed in the two cities over the last twelve months, so they describe the market as a whole, not any one home."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Boca Raton \u00b7 Delray Beach"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Sales",
+          "Closed, last 12 months"
+        ],
+        [
+          "Source",
+          "FlexMLS"
+        ]
+      ],
+      "faqs": [
+        [
+          "How accurate are online home value estimates?",
+          "They are automated and can miss condition, updates, views and building-specific issues. A CMA based on recent nearby sales is usually closer."
+        ],
+        [
+          "What affects a home's value most here?",
+          "Location and neighborhood, size and condition, the roof and impact windows, water frontage or views, and for condos the building's finances and any assessments."
+        ],
+        [
+          "How often do values change?",
+          "Every sale adds a data point, so a value range can move within months. Ask for an update before you list or refinance."
+        ],
+        [
+          "Does asking for a CMA commit me to listing?",
+          "No. It's information to help you decide."
+        ]
+      ],
+      "related": [
+        "boca-raton-homes-for-sale",
+        "delray-beach-homes-for-sale",
+        "homes-for-sale-spanish-river-high-school-zone",
+        "55-plus-community-homes-for-sale"
+      ],
+      "agile_tag": "seg-seller-home-value-boca-delray",
+      "form_heading": "Ask Bill for a home value (CMA)",
+      "form_placeholder": "Your home's address, and anything updated since you bought (roof, kitchen, windows)",
+      "updated": "2026-12-20",
+      "info_card": {
+        "heading": "Boca Raton & Delray Beach Sales: Last 12 Months",
+        "paras": [
+          "In the twelve months to Dec 20, 2026, the MLS recorded 7,648 closed residential sales in Boca Raton and Delray Beach. The median sale price was $550,000, or $325 per square foot, and the median home sold for 95.6% of its final asking price after 40 days on the market.",
+          "Ask Bill for a comparative market analysis of your own home below."
+        ],
+        "figures": [
+          {
+            "label": "Closed residential sales, last 12 months",
+            "value": "7,648",
+            "source": "FlexMLS saved search WSS-LP-SOLD-BocaDelray-12mo (Residential, Closed, close date within the 366 days before Dec 20, 2026; City Boca Raton or Delray Beach), run Dec 20, 2026"
+          },
+          {
+            "label": "Median sale price",
+            "value": "$550,000",
+            "source": "FlexMLS saved search WSS-LP-SOLD-BocaDelray-12mo (Residential, Closed, close date within the 366 days before Dec 20, 2026; City Boca Raton or Delray Beach), run Dec 20, 2026"
+          },
+          {
+            "label": "Median sale price per square foot",
+            "value": "$325",
+            "source": "FlexMLS saved search WSS-LP-SOLD-BocaDelray-12mo (Residential, Closed, close date within the 366 days before Dec 20, 2026; City Boca Raton or Delray Beach), run Dec 20, 2026"
+          },
+          {
+            "label": "Median sale-to-list-price ratio",
+            "value": "95.6%",
+            "source": "FlexMLS saved search WSS-LP-SOLD-BocaDelray-12mo (Residential, Closed, close date within the 366 days before Dec 20, 2026; City Boca Raton or Delray Beach), run Dec 20, 2026 (FlexMLS shows 95.61%)"
+          },
+          {
+            "label": "Median days on market",
+            "value": "40",
+            "source": "FlexMLS saved search WSS-LP-SOLD-BocaDelray-12mo (Residential, Closed, close date within the 366 days before Dec 20, 2026; City Boca Raton or Delray Beach), run Dec 20, 2026"
+          }
+        ],
+        "cta": "Get a value for your home"
+      },
+      "hub_meta": "12-month sold prices \u00b7 ask for a home value"
+    },
+    {
+      "slug": "list-your-rental-property",
+      "search_name": "none (landlord page; figures from the six town rental searches)",
+      "category": "residential-lease",
+      "short": "List Your Rental Property",
+      "h1": "List Your Home for Rent in Palm Beach County & Fort Lauderdale",
+      "title": "List Your Rental Property in Palm Beach County & Fort Lauderdale",
+      "description": "Landlords: list your home, condo or townhome for rent in the MLS with Bill Seery. Current asking rents and days on market for six South Florida cities.",
+      "subhead": "For owners renting out a home, condo or townhome on an annual lease.",
+      "area_label": "Boca \u00b7 Delray \u00b7 West Palm \u00b7 Jupiter \u00b7 Gardens \u00b7 Fort Lauderdale",
+      "place_name": "Palm Beach and Broward Counties, Florida",
+      "about_heading": "How Bill Helps Landlords",
+      "image": {
+        "file": "sfr-rent.svg",
+        "alt": "Illustration of a single-family home with a lawn and palm trees"
+      },
+      "intro": [
+        "Bill lists annual rentals in the MLS, where tenant agents across South Florida search every day. He helps owners price the rental against current listings nearby, prepare the home and the listing, show it, and collect applications.",
+        "He also works through the steps that slow rentals down here: condo and HOA lease approvals, the association's application timeline, and the terms of the lease. Screening decisions follow fair housing law and the owner's written criteria, applied the same way to every applicant.",
+        "Tell Bill about the property below and he'll reply with a suggested asking rent based on comparable rentals."
+      ],
+      "criteria": [
+        [
+          "Areas",
+          "Boca Raton \u00b7 Delray Beach \u00b7 West Palm Beach \u00b7 Jupiter \u00b7 Palm Beach Gardens \u00b7 Fort Lauderdale"
+        ],
+        [
+          "Property type",
+          "Homes, condos, townhomes"
+        ],
+        [
+          "Lease",
+          "Annual"
+        ],
+        [
+          "Source",
+          "FlexMLS"
+        ]
+      ],
+      "faqs": [
+        [
+          "How is the asking rent set?",
+          "By comparing similar rentals that are listed and recently leased nearby: size, condition, location, parking, pets and what's included."
+        ],
+        [
+          "How long does it take to rent a home?",
+          "It varies with price, condition and the season. The median days on market in the table above is one guide; condo association approvals can add time."
+        ],
+        [
+          "Who pays the agent fee on a rental?",
+          "In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign."
+        ],
+        [
+          "Do I need association approval to rent out my condo?",
+          "Most condominium and many HOA documents require a lease application and approval, and some limit how often or how soon you can lease. Check your documents before listing."
+        ]
+      ],
+      "related": [
+        "boca-raton-homes-for-rent",
+        "delray-beach-homes-for-rent",
+        "west-palm-beach-homes-for-rent",
+        "fort-lauderdale-homes-for-rent"
+      ],
+      "agile_tag": "seg-landlord-list-rental",
+      "form_heading": "Tell Bill about your rental",
+      "form_placeholder": "Address or area, beds/baths, available date, pets allowed?",
+      "updated": "2026-12-20",
+      "info_card": {
+        "heading": "Current Asking Rents in Six Cities",
+        "paras": [
+          "As of Dec 20, 2026, the MLS showed these annual rentals (any size, any rent): Boca Raton 581 at a median $2,750 a month; Delray Beach 378 at $2,250; West Palm Beach 688 at $2,050; Jupiter 77 at $3,700; Palm Beach Gardens 111 at $3,900; and Fort Lauderdale 718 at $2,500.",
+          "Medians cover every rental from studios to large homes, so your home's rent depends on its size, condition and location. Ask Bill for a rent estimate below."
+        ],
+        "figures": [
+          {
+            "label": "Boca Raton: active annual rentals",
+            "value": "581",
+            "source": "FlexMLS saved search WSS-LP-RENT-BocaRaton, run Dec 20, 2026"
+          },
+          {
+            "label": "Boca Raton: median asking rent (monthly)",
+            "value": "$2,750",
+            "source": "FlexMLS saved search WSS-LP-RENT-BocaRaton, run Dec 20, 2026"
+          },
+          {
+            "label": "Boca Raton: median days on market",
+            "value": "47",
+            "source": "FlexMLS saved search WSS-LP-RENT-BocaRaton, run Dec 20, 2026"
+          },
+          {
+            "label": "Delray Beach: active annual rentals",
+            "value": "378",
+            "source": "FlexMLS saved search WSS-LP-RENT-DelrayBeach, run Dec 20, 2026"
+          },
+          {
+            "label": "Delray Beach: median asking rent (monthly)",
+            "value": "$2,250",
+            "source": "FlexMLS saved search WSS-LP-RENT-DelrayBeach, run Dec 20, 2026"
+          },
+          {
+            "label": "Delray Beach: median days on market",
+            "value": "48",
+            "source": "FlexMLS saved search WSS-LP-RENT-DelrayBeach, run Dec 20, 2026"
+          },
+          {
+            "label": "West Palm Beach: active annual rentals",
+            "value": "688",
+            "source": "FlexMLS saved search WSS-LP-RENT-WestPalmBeach, run Dec 20, 2026"
+          },
+          {
+            "label": "West Palm Beach: median asking rent (monthly)",
+            "value": "$2,050",
+            "source": "FlexMLS saved search WSS-LP-RENT-WestPalmBeach, run Dec 20, 2026"
+          },
+          {
+            "label": "West Palm Beach: median days on market",
+            "value": "51",
+            "source": "FlexMLS saved search WSS-LP-RENT-WestPalmBeach, run Dec 20, 2026"
+          },
+          {
+            "label": "Jupiter: active annual rentals",
+            "value": "77",
+            "source": "FlexMLS saved search WSS-LP-RENT-Jupiter, run Dec 20, 2026"
+          },
+          {
+            "label": "Jupiter: median asking rent (monthly)",
+            "value": "$3,700",
+            "source": "FlexMLS saved search WSS-LP-RENT-Jupiter, run Dec 20, 2026"
+          },
+          {
+            "label": "Jupiter: median days on market",
+            "value": "37",
+            "source": "FlexMLS saved search WSS-LP-RENT-Jupiter, run Dec 20, 2026"
+          },
+          {
+            "label": "Palm Beach Gardens: active annual rentals",
+            "value": "111",
+            "source": "FlexMLS saved search WSS-LP-RENT-PalmBeachGardens, run Dec 20, 2026"
+          },
+          {
+            "label": "Palm Beach Gardens: median asking rent (monthly)",
+            "value": "$3,900",
+            "source": "FlexMLS saved search WSS-LP-RENT-PalmBeachGardens, run Dec 20, 2026"
+          },
+          {
+            "label": "Palm Beach Gardens: median days on market",
+            "value": "42",
+            "source": "FlexMLS saved search WSS-LP-RENT-PalmBeachGardens, run Dec 20, 2026"
+          },
+          {
+            "label": "Fort Lauderdale: active annual rentals",
+            "value": "718",
+            "source": "FlexMLS saved search WSS-LP-RENT-FortLauderdale, run Dec 20, 2026"
+          },
+          {
+            "label": "Fort Lauderdale: median asking rent (monthly)",
+            "value": "$2,500",
+            "source": "FlexMLS saved search WSS-LP-RENT-FortLauderdale, run Dec 20, 2026"
+          },
+          {
+            "label": "Fort Lauderdale: median days on market",
+            "value": "51",
+            "source": "FlexMLS saved search WSS-LP-RENT-FortLauderdale, run Dec 20, 2026"
+          }
+        ],
+        "figures_summary": "Sources for these figures",
+        "cta": "Get a rent estimate"
+      },
+      "no_alerts": true,
+      "hub_meta": "For landlords \u00b7 current asking rents"
     }
   ]
 }
