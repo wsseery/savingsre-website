@@ -1,5 +1,25 @@
 [
   {
+    "id": 310,
+    "date": "2026-12-21",
+    "title": "Blackstone affiliate sells 340-unit Tuscany Place apartments for $82.6M, about $242,900/unit",
+    "summary": "An affiliate of Blackstone and April Housing sold Tuscany Place Apartments at 25370 SW 137th Avenue for $82.6M, roughly $242,900 per unit for 340 units on 22.7 acres. The buyer shares a California address with April Housing. The property last traded for $30.9M in 2021.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/data/miami/2026/blackstone-sells-tuscany-place-apartments-for-83-million/",
+    "category": "Multifamily",
+    "importance": "medium"
+  },
+  {
+    "id": 309,
+    "date": "2026-12-21",
+    "title": "Aby Rosen's RFR lands $77.5M Northwind loan for 350-condo, 200-key Biscayne Blvd tower",
+    "summary": "RFR Holding secured a $77.5M loan from Northwind Group to refinance and fund pre-development at 146 Biscayne Boulevard in downtown Miami. The planned 75-story Foster + Partners tower would hold 350 branded condos and a 200-key hotel across 1.6M SF. TRD counts nearly 15,000 branded units planned, under construction or recently completed across 66 South Florida projects.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/miami/2026/12/21/aby-rosens-rfr-nabs-78-million-loan-for-miami-tower/",
+    "category": "Development",
+    "importance": "medium"
+  },
+  {
     "id": 308,
     "date": "2026-12-18",
     "title": "Ryder takes 409K-SF Kurv Gratigny warehouse, South Florida's largest 2026 industrial lease",
@@ -137,26 +157,6 @@
     "source": "The Real Deal",
     "sourceUrl": "https://therealdeal.com/miami/2026/12/11/integra-buys-waterfront-land-near-standard-miami-beach-project/",
     "category": "Development",
-    "importance": "medium"
-  },
-  {
-    "id": 294,
-    "date": "2026-12-11",
-    "title": "Sagard sells 241,620-SF Pembroke Pines warehouse for $74M to Bridge Logistics buyer",
-    "summary": "An affiliate of Sagard Real Estate sold the warehouse at 20351 Sheridan Street in Pembroke Pines, once home to Bang Energy, for $74 million, about $300 per square foot for 241,620 SF. The buyer's address is that of Bridge Logistics Properties, acquired last year by Apollo Global Management. Sagard last traded the property for $58.3M in 2021.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/data/miami/2026/top-deals-sagard-real-estate-sells-pembroke-pines-warehouse/",
-    "category": "Commercial/CRE",
-    "importance": "medium"
-  },
-  {
-    "id": 293,
-    "date": "2026-12-11",
-    "title": "Moishe Mana to buy two downtown Miami office towers for $45M in 1031 exchange",
-    "summary": "Moishe Mana, downtown Miami's biggest landlord with 80-plus buildings, has agreed to buy 44 West Flagler Street (23 stories, 1974) and 200 Southeast First Street (10 stories) for $45 million, a source told TRD. The deal is expected to be a 1031 exchange using proceeds from his Wynwood sale to Ken Griffin. The towers went through foreclosure on a $49.4M debt; the foreclosure judgment is under appeal.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/miami/2026/12/11/moishe-mana-to-pay-45-million-for-downtown-miami-offices/",
-    "category": "Commercial/CRE",
     "importance": "medium"
   }
 ]

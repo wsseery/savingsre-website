@@ -1,11 +1,33 @@
 {
   "meta": {
     "created": "2026-07-06",
-    "updated": "2026-12-19",
+    "updated": "2026-12-21",
     "note": "Archive of items rotated off the live market/news_data.json 16-item list. Weekly refresh APPENDS dropped items here (newest first) - never delete. Same item schema as news_data.json. Not rendered on the site; kept for content reuse, history, and a future archive/search section.",
-    "count": 286
+    "count": 288
   },
   "items": [
+    {
+      "id": 294,
+      "date": "2026-12-11",
+      "title": "Sagard sells 241,620-SF Pembroke Pines warehouse for $74M to Bridge Logistics buyer",
+      "summary": "An affiliate of Sagard Real Estate sold the warehouse at 20351 Sheridan Street in Pembroke Pines, once home to Bang Energy, for $74 million, about $300 per square foot for 241,620 SF. The buyer's address is that of Bridge Logistics Properties, acquired last year by Apollo Global Management. Sagard last traded the property for $58.3M in 2021.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/data/miami/2026/top-deals-sagard-real-estate-sells-pembroke-pines-warehouse/",
+      "category": "Commercial/CRE",
+      "importance": "medium",
+      "archivedOn": "2026-12-21"
+    },
+    {
+      "id": 293,
+      "date": "2026-12-11",
+      "title": "Moishe Mana to buy two downtown Miami office towers for $45M in 1031 exchange",
+      "summary": "Moishe Mana, downtown Miami's biggest landlord with 80-plus buildings, has agreed to buy 44 West Flagler Street (23 stories, 1974) and 200 Southeast First Street (10 stories) for $45 million, a source told TRD. The deal is expected to be a 1031 exchange using proceeds from his Wynwood sale to Ken Griffin. The towers went through foreclosure on a $49.4M debt; the foreclosure judgment is under appeal.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/11/moishe-mana-to-pay-45-million-for-downtown-miami-offices/",
+      "category": "Commercial/CRE",
+      "importance": "medium",
+      "archivedOn": "2026-12-21"
+    },
     {
       "id": 292,
       "date": "2026-12-11",
