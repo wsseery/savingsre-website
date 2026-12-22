@@ -58,36 +58,36 @@
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 515,
-        "prior_count": 512,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2ts45rr62,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=retail-space-for-lease",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 514,
+        "prior_count": 515,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35v8s4os5,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=retail-space-for-lease",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 515 active listings across Palm Beach, Broward and Miami-Dade, up 3 from Dec 7. The median space has been on the market 129 days, and 107 listings have changed their asking rent since they were listed, which can point to landlords with room to negotiate.",
+          "This week the search shows 514 active listings across Palm Beach, Broward and Miami-Dade, down 1 from Dec 20. The median space has been on the market 130 days, and 107 listings have changed their asking rent since they were listed, which can point to landlords with room to negotiate.",
           "Region-wide, South Florida retail vacancy was 3.5% in the third quarter of 2026, up from 3.4% a year earlier, according to Lee & Associates."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "515",
-            "source": "FlexMLS saved search WSS-LP-LSE-Retail, run Dec 20, 2026"
+            "value": "514",
+            "source": "FlexMLS saved search WSS-LP-LSE-Retail, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "+3",
-            "source": "512 on Dec 7 vs 515 on Dec 20, 2026, FlexMLS saved search WSS-LP-LSE-Retail, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "-1",
+            "source": "515 on Dec 20 vs 514 on Dec 21, 2026, FlexMLS saved search WSS-LP-LSE-Retail, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "129",
-            "source": "FlexMLS saved search WSS-LP-LSE-Retail, run Dec 20, 2026"
+            "value": "130",
+            "source": "FlexMLS saved search WSS-LP-LSE-Retail, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "107",
-            "source": "FlexMLS saved search WSS-LP-LSE-Retail, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-LSE-Retail, run Dec 21, 2026"
           },
           {
             "label": "South Florida retail vacancy, Q3 2026",
@@ -129,6 +129,10 @@
         {
           "date": "2026-12-07",
           "result_count": 512
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 515
         }
       ],
       "source_search": "new"
@@ -190,36 +194,36 @@
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 948,
-        "prior_count": 924,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2ts7of86l,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=office-space-for-lease",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 944,
+        "prior_count": 948,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vcmul95,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=office-space-for-lease",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 948 active listings across Palm Beach, Broward and Miami-Dade, up 24 from Dec 7. The median space has been on the market 111 days, and 235 listings have changed their asking rent since they were listed, which can point to landlords with room to negotiate.",
+          "This week the search shows 944 active listings across Palm Beach, Broward and Miami-Dade, down 4 from Dec 20. The median space has been on the market 112 days, and 234 listings have changed their asking rent since they were listed, which can point to landlords with room to negotiate.",
           "Region-wide, South Florida office vacancy fell to 8.2% in the third quarter of 2026 from 8.5% a year earlier, according to Lee & Associates."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "948",
-            "source": "FlexMLS saved search WSS-LP-LSE-Office, run Dec 20, 2026"
+            "value": "944",
+            "source": "FlexMLS saved search WSS-LP-LSE-Office, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "+24",
-            "source": "924 on Dec 7 vs 948 on Dec 20, 2026, FlexMLS saved search WSS-LP-LSE-Office, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "-4",
+            "source": "948 on Dec 20 vs 944 on Dec 21, 2026, FlexMLS saved search WSS-LP-LSE-Office, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "111",
-            "source": "FlexMLS saved search WSS-LP-LSE-Office, run Dec 20, 2026"
+            "value": "112",
+            "source": "FlexMLS saved search WSS-LP-LSE-Office, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "235",
-            "source": "FlexMLS saved search WSS-LP-LSE-Office, run Dec 20, 2026"
+            "value": "234",
+            "source": "FlexMLS saved search WSS-LP-LSE-Office, run Dec 21, 2026"
           },
           {
             "label": "South Florida office vacancy, Q3 2026",
@@ -261,6 +265,10 @@
         {
           "date": "2026-12-07",
           "result_count": 924
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 948
         }
       ],
       "source_search": "new"
@@ -322,36 +330,36 @@
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 411,
-        "prior_count": 413,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tv5q4bgx,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=industrial-warehouse-for-lease",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 411,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vf7ms85,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=industrial-warehouse-for-lease",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 411 active listings across Palm Beach, Broward and Miami-Dade, down 2 from Dec 7. The median space has been on the market 116 days, and 103 listings have changed their asking rent since they were listed, which can point to landlords with room to negotiate.",
+          "This week the search shows 411 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 20. The median space has been on the market 117 days, and 103 listings have changed their asking rent since they were listed, which can point to landlords with room to negotiate.",
           "Region-wide, South Florida industrial vacancy eased to 6.5% in the third quarter of 2026 from 6.7% in the second quarter, according to Lee & Associates."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "411",
-            "source": "FlexMLS saved search WSS-LP-LSE-Industrial, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-LSE-Industrial, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "-2",
-            "source": "413 on Dec 7 vs 411 on Dec 20, 2026, FlexMLS saved search WSS-LP-LSE-Industrial, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "411 on Dec 20 vs 411 on Dec 21, 2026, FlexMLS saved search WSS-LP-LSE-Industrial, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "116",
-            "source": "FlexMLS saved search WSS-LP-LSE-Industrial, run Dec 20, 2026"
+            "value": "117",
+            "source": "FlexMLS saved search WSS-LP-LSE-Industrial, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "103",
-            "source": "FlexMLS saved search WSS-LP-LSE-Industrial, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-LSE-Industrial, run Dec 21, 2026"
           },
           {
             "label": "South Florida industrial vacancy, Q3 2026",
@@ -393,6 +401,10 @@
         {
           "date": "2026-12-07",
           "result_count": 413
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 411
         }
       ],
       "source_search": "new"
@@ -458,36 +470,36 @@
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 272,
-        "prior_count": 267,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tsc2rbum,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=medical-office-for-lease",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 272,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vha0afa,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=medical-office-for-lease",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 272 active listings across Palm Beach, Broward and Miami-Dade, up 5 from Dec 7. The median space has been on the market 135.5 days, and 61 listings have changed their asking rent since they were listed, which can point to landlords with room to negotiate.",
+          "This week the search shows 272 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 20. The median space has been on the market 136.5 days, and 61 listings have changed their asking rent since they were listed, which can point to landlords with room to negotiate.",
           "Region-wide, South Florida office vacancy fell to 8.2% in the third quarter of 2026 from 8.5% a year earlier, according to Lee & Associates."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "272",
-            "source": "FlexMLS saved search WSS-LP-LSE-Medical, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-LSE-Medical, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "+5",
-            "source": "267 on Dec 7 vs 272 on Dec 20, 2026, FlexMLS saved search WSS-LP-LSE-Medical, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "272 on Dec 20 vs 272 on Dec 21, 2026, FlexMLS saved search WSS-LP-LSE-Medical, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "135.5",
-            "source": "FlexMLS saved search WSS-LP-LSE-Medical, run Dec 20, 2026"
+            "value": "136.5",
+            "source": "FlexMLS saved search WSS-LP-LSE-Medical, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "61",
-            "source": "FlexMLS saved search WSS-LP-LSE-Medical, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-LSE-Medical, run Dec 21, 2026"
           },
           {
             "label": "South Florida office vacancy, Q3 2026",
@@ -529,6 +541,10 @@
         {
           "date": "2026-12-07",
           "result_count": 267
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 272
         }
       ],
       "source_search": "new"
@@ -594,46 +610,46 @@
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 147,
-        "prior_count": 152,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tsdrfxrd,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=retail-strip-centers-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 146,
+        "prior_count": 147,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vhrtdxd,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=retail-strip-centers-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 147 active listings across Palm Beach, Broward and Miami-Dade, down 5 from Dec 7, with a median asking price of $2,750,000. The median listing has been on the market 193 days, and 54 listings (37%) have changed price since they were listed.",
+          "This week the search shows 146 active listings across Palm Beach, Broward and Miami-Dade, down 1 from Dec 20, with a median asking price of $2,750,000. The median listing has been on the market 191 days, and 54 listings (37%) have changed price since they were listed.",
           "Region-wide, South Florida retail vacancy was 3.5% in the third quarter of 2026, up from 3.4% a year earlier, according to Lee & Associates."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "147",
-            "source": "FlexMLS saved search WSS-LP-COM-Retail, run Dec 20, 2026"
+            "value": "146",
+            "source": "FlexMLS saved search WSS-LP-COM-Retail, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "-5",
-            "source": "152 on Dec 7 vs 147 on Dec 20, 2026, FlexMLS saved search WSS-LP-COM-Retail, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "-1",
+            "source": "147 on Dec 20 vs 146 on Dec 21, 2026, FlexMLS saved search WSS-LP-COM-Retail, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$2,750,000",
-            "source": "FlexMLS saved search WSS-LP-COM-Retail, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-Retail, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "193",
-            "source": "FlexMLS saved search WSS-LP-COM-Retail, run Dec 20, 2026"
+            "value": "191",
+            "source": "FlexMLS saved search WSS-LP-COM-Retail, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "54",
-            "source": "FlexMLS saved search WSS-LP-COM-Retail, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-Retail, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "37%",
-            "source": "54 of 147, FlexMLS saved search WSS-LP-COM-Retail, run Dec 20, 2026"
+            "source": "54 of 146, FlexMLS saved search WSS-LP-COM-Retail, run Dec 21, 2026"
           },
           {
             "label": "South Florida retail vacancy, Q3 2026",
@@ -675,6 +691,10 @@
         {
           "date": "2026-12-07",
           "result_count": 152
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 147
         }
       ],
       "source_search": "WSS-COM-Retail"
@@ -740,46 +760,46 @@
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 176,
         "prior_count": 176,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tsef7roi,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=industrial-warehouse-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vkd5xyr,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=industrial-warehouse-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 176 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 7, with a median asking price of $2,225,000. The median listing has been on the market 120 days, and 63 listings (36%) have changed price since they were listed.",
+          "This week the search shows 176 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 20, with a median asking price of $2,225,000. The median listing has been on the market 121 days, and 63 listings (36%) have changed price since they were listed.",
           "Region-wide, South Florida industrial vacancy eased to 6.5% in the third quarter of 2026 from 6.7% in the second quarter, according to Lee & Associates."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "176",
-            "source": "FlexMLS saved search WSS-LP-COM-Industrial, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-Industrial, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
+            "label": "Change in active listings since Dec 20, 2026",
             "value": "0",
-            "source": "176 on Dec 7 vs 176 on Dec 20, 2026, FlexMLS saved search WSS-LP-COM-Industrial, run Dec 20, 2026"
+            "source": "176 on Dec 20 vs 176 on Dec 21, 2026, FlexMLS saved search WSS-LP-COM-Industrial, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$2,225,000",
-            "source": "FlexMLS saved search WSS-LP-COM-Industrial, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-Industrial, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "120",
-            "source": "FlexMLS saved search WSS-LP-COM-Industrial, run Dec 20, 2026"
+            "value": "121",
+            "source": "FlexMLS saved search WSS-LP-COM-Industrial, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "63",
-            "source": "FlexMLS saved search WSS-LP-COM-Industrial, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-Industrial, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "36%",
-            "source": "63 of 176, FlexMLS saved search WSS-LP-COM-Industrial, run Dec 20, 2026"
+            "source": "63 of 176, FlexMLS saved search WSS-LP-COM-Industrial, run Dec 21, 2026"
           },
           {
             "label": "South Florida industrial vacancy, Q3 2026",
@@ -820,6 +840,10 @@
         },
         {
           "date": "2026-12-07",
+          "result_count": 176
+        },
+        {
+          "date": "2026-12-20",
           "result_count": 176
         }
       ],
@@ -886,46 +910,46 @@
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 195,
-        "prior_count": 194,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tsfr2901,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=office-buildings-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 195,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vkv0xbt,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=office-buildings-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 195 active listings across Palm Beach, Broward and Miami-Dade, up 1 from Dec 7, with a median asking price of $1,745,000. The median listing has been on the market 145 days, and 54 listings (28%) have changed price since they were listed.",
+          "This week the search shows 195 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 20, with a median asking price of $1,745,000. The median listing has been on the market 146 days, and 54 listings (28%) have changed price since they were listed.",
           "Region-wide, South Florida office vacancy fell to 8.2% in the third quarter of 2026 from 8.5% a year earlier, according to Lee & Associates."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "195",
-            "source": "FlexMLS saved search WSS-LP-COM-Office, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-Office, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "+1",
-            "source": "194 on Dec 7 vs 195 on Dec 20, 2026, FlexMLS saved search WSS-LP-COM-Office, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "195 on Dec 20 vs 195 on Dec 21, 2026, FlexMLS saved search WSS-LP-COM-Office, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$1,745,000",
-            "source": "FlexMLS saved search WSS-LP-COM-Office, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-Office, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "145",
-            "source": "FlexMLS saved search WSS-LP-COM-Office, run Dec 20, 2026"
+            "value": "146",
+            "source": "FlexMLS saved search WSS-LP-COM-Office, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "54",
-            "source": "FlexMLS saved search WSS-LP-COM-Office, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-Office, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "28%",
-            "source": "54 of 195, FlexMLS saved search WSS-LP-COM-Office, run Dec 20, 2026"
+            "source": "54 of 195, FlexMLS saved search WSS-LP-COM-Office, run Dec 21, 2026"
           },
           {
             "label": "South Florida office vacancy, Q3 2026",
@@ -967,6 +991,10 @@
         {
           "date": "2026-12-07",
           "result_count": 194
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 195
         }
       ],
       "source_search": "WSS-COM-Office"
@@ -1032,46 +1060,46 @@
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 82,
-        "prior_count": 79,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tshfeflr,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=medical-office-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 82,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vm0y0r9,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=medical-office-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 82 active listings across Palm Beach, Broward and Miami-Dade, up 3 from Dec 7, with a median asking price of $1,662,500. The median listing has been on the market 135 days, and 18 listings (22%) have changed price since they were listed.",
+          "This week the search shows 82 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 20, with a median asking price of $1,662,500. The median listing has been on the market 136 days, and 18 listings (22%) have changed price since they were listed.",
           "Region-wide, South Florida office vacancy fell to 8.2% in the third quarter of 2026 from 8.5% a year earlier, according to Lee & Associates."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "82",
-            "source": "FlexMLS saved search WSS-LP-COM-Medical, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-Medical, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "+3",
-            "source": "79 on Dec 7 vs 82 on Dec 20, 2026, FlexMLS saved search WSS-LP-COM-Medical, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "82 on Dec 20 vs 82 on Dec 21, 2026, FlexMLS saved search WSS-LP-COM-Medical, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$1,662,500",
-            "source": "FlexMLS saved search WSS-LP-COM-Medical, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-Medical, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "135",
-            "source": "FlexMLS saved search WSS-LP-COM-Medical, run Dec 20, 2026"
+            "value": "136",
+            "source": "FlexMLS saved search WSS-LP-COM-Medical, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "18",
-            "source": "FlexMLS saved search WSS-LP-COM-Medical, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-Medical, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "22%",
-            "source": "18 of 82, FlexMLS saved search WSS-LP-COM-Medical, run Dec 20, 2026"
+            "source": "18 of 82, FlexMLS saved search WSS-LP-COM-Medical, run Dec 21, 2026"
           },
           {
             "label": "South Florida office vacancy, Q3 2026",
@@ -1113,6 +1141,10 @@
         {
           "date": "2026-12-07",
           "result_count": 79
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 82
         }
       ],
       "source_search": "new"
@@ -1178,46 +1210,46 @@
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 373,
-        "prior_count": 376,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tsirbne4,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=owner-user-office-flex-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 373,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vmjfdab,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=owner-user-office-flex-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 373 active listings across Palm Beach, Broward and Miami-Dade, down 3 from Dec 7, with a median asking price of $750,000. The median listing has been on the market 131 days, and 123 listings (33%) have changed price since they were listed.",
+          "This week the search shows 373 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 20, with a median asking price of $750,000. The median listing has been on the market 132 days, and 123 listings (33%) have changed price since they were listed.",
           "Region-wide, South Florida office vacancy fell to 8.2% in the third quarter of 2026 from 8.5% a year earlier, according to Lee & Associates."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "373",
-            "source": "FlexMLS saved search WSS-LP-COM-OwnerUser, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-OwnerUser, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "-3",
-            "source": "376 on Dec 7 vs 373 on Dec 20, 2026, FlexMLS saved search WSS-LP-COM-OwnerUser, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "373 on Dec 20 vs 373 on Dec 21, 2026, FlexMLS saved search WSS-LP-COM-OwnerUser, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$750,000",
-            "source": "FlexMLS saved search WSS-LP-COM-OwnerUser, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-OwnerUser, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "131",
-            "source": "FlexMLS saved search WSS-LP-COM-OwnerUser, run Dec 20, 2026"
+            "value": "132",
+            "source": "FlexMLS saved search WSS-LP-COM-OwnerUser, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "123",
-            "source": "FlexMLS saved search WSS-LP-COM-OwnerUser, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-OwnerUser, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "33%",
-            "source": "123 of 373, FlexMLS saved search WSS-LP-COM-OwnerUser, run Dec 20, 2026"
+            "source": "123 of 373, FlexMLS saved search WSS-LP-COM-OwnerUser, run Dec 21, 2026"
           },
           {
             "label": "South Florida office vacancy, Q3 2026",
@@ -1259,6 +1291,10 @@
         {
           "date": "2026-12-07",
           "result_count": 376
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 373
         }
       ],
       "source_search": "new"
@@ -1324,45 +1360,45 @@
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 215,
-        "prior_count": 208,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tsjfeasj,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=mixed-use-properties-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 215,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vnpdpe0,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=mixed-use-properties-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 215 active listings across Palm Beach, Broward and Miami-Dade, up 7 from Dec 7, with a median asking price of $2,350,000. The median listing has been on the market 151 days, and 87 listings (40%) have changed price since they were listed."
+          "This week the search shows 215 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 20, with a median asking price of $2,350,000. The median listing has been on the market 152 days, and 87 listings (40%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "215",
-            "source": "FlexMLS saved search WSS-LP-COM-MixedUse, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-MixedUse, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "+7",
-            "source": "208 on Dec 7 vs 215 on Dec 20, 2026, FlexMLS saved search WSS-LP-COM-MixedUse, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "215 on Dec 20 vs 215 on Dec 21, 2026, FlexMLS saved search WSS-LP-COM-MixedUse, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$2,350,000",
-            "source": "FlexMLS saved search WSS-LP-COM-MixedUse, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-MixedUse, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "151",
-            "source": "FlexMLS saved search WSS-LP-COM-MixedUse, run Dec 20, 2026"
+            "value": "152",
+            "source": "FlexMLS saved search WSS-LP-COM-MixedUse, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "87",
-            "source": "FlexMLS saved search WSS-LP-COM-MixedUse, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-MixedUse, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "40%",
-            "source": "87 of 215, FlexMLS saved search WSS-LP-COM-MixedUse, run Dec 20, 2026"
+            "source": "87 of 215, FlexMLS saved search WSS-LP-COM-MixedUse, run Dec 21, 2026"
           }
         ]
       },
@@ -1394,6 +1430,10 @@
         {
           "date": "2026-12-07",
           "result_count": 208
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 215
         }
       ],
       "source_search": "WSS-COM-MixedUse"
@@ -1459,45 +1499,45 @@
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 1472,
-        "prior_count": 1475,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tskzal0w,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=land-development-sites-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 1472,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vo736hn,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=land-development-sites-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 1,472 active listings across Palm Beach, Broward and Miami-Dade, down 3 from Dec 7, with a median asking price of $1,625,000. The median listing has been on the market 141 days, and 518 listings (35%) have changed price since they were listed."
+          "This week the search shows 1,472 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 20, with a median asking price of $1,624,750. The median listing has been on the market 142 days, and 518 listings (35%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "1,472",
-            "source": "FlexMLS saved search WSS-LP-Land, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-Land, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "-3",
-            "source": "1,475 on Dec 7 vs 1,472 on Dec 20, 2026, FlexMLS saved search WSS-LP-Land, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "1,472 on Dec 20 vs 1,472 on Dec 21, 2026, FlexMLS saved search WSS-LP-Land, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
-            "value": "$1,625,000",
-            "source": "FlexMLS saved search WSS-LP-Land, run Dec 20, 2026"
+            "value": "$1,624,750",
+            "source": "FlexMLS saved search WSS-LP-Land, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "141",
-            "source": "FlexMLS saved search WSS-LP-Land, run Dec 20, 2026"
+            "value": "142",
+            "source": "FlexMLS saved search WSS-LP-Land, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "518",
-            "source": "FlexMLS saved search WSS-LP-Land, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-Land, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "35%",
-            "source": "518 of 1,472, FlexMLS saved search WSS-LP-Land, run Dec 20, 2026"
+            "source": "518 of 1,472, FlexMLS saved search WSS-LP-Land, run Dec 21, 2026"
           }
         ]
       },
@@ -1529,6 +1569,10 @@
         {
           "date": "2026-12-07",
           "result_count": 1475
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 1472
         }
       ],
       "source_search": "WSS-COM-Land"
@@ -1594,46 +1638,46 @@
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 19,
-        "prior_count": 21,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tsmob6s1,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=nnn-net-lease-properties-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 19,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vpu9jg4,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=nnn-net-lease-properties-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 19 active listings across Palm Beach, Broward and Miami-Dade, down 2 from Dec 7, with a median asking price of $3,000,000. The median listing has been on the market 139 days, and 4 listings (21%) have changed price since they were listed.",
+          "This week the search shows 19 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 20, with a median asking price of $3,000,000. The median listing has been on the market 140 days, and 4 listings (21%) have changed price since they were listed.",
           "Region-wide, South Florida retail vacancy was 3.5% in the third quarter of 2026, up from 3.4% a year earlier, according to Lee & Associates."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "19",
-            "source": "FlexMLS saved search WSS-LP-COM-NNN, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-NNN, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "-2",
-            "source": "21 on Dec 7 vs 19 on Dec 20, 2026, FlexMLS saved search WSS-LP-COM-NNN, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "19 on Dec 20 vs 19 on Dec 21, 2026, FlexMLS saved search WSS-LP-COM-NNN, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$3,000,000",
-            "source": "FlexMLS saved search WSS-LP-COM-NNN, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-NNN, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "139",
-            "source": "FlexMLS saved search WSS-LP-COM-NNN, run Dec 20, 2026"
+            "value": "140",
+            "source": "FlexMLS saved search WSS-LP-COM-NNN, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "4",
-            "source": "FlexMLS saved search WSS-LP-COM-NNN, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-NNN, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "21%",
-            "source": "4 of 19, FlexMLS saved search WSS-LP-COM-NNN, run Dec 20, 2026"
+            "source": "4 of 19, FlexMLS saved search WSS-LP-COM-NNN, run Dec 21, 2026"
           },
           {
             "label": "South Florida retail vacancy, Q3 2026",
@@ -1675,6 +1719,10 @@
         {
           "date": "2026-12-07",
           "result_count": 21
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 19
         }
       ],
       "source_search": "WSS-COM-NNN"
@@ -1740,46 +1788,46 @@
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 226,
-        "prior_count": 228,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tspb6h3j,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=multifamily-under-1m",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 226,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vqzz89q,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=multifamily-under-1m",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 226 active listings across Palm Beach, Broward and Miami-Dade, down 2 from Dec 7, with a median asking price of $795,000. The median listing has been on the market 82.5 days, and 94 listings (42%) have changed price since they were listed.",
+          "This week the search shows 226 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 20, with a median asking price of $795,000. The median listing has been on the market 83.5 days, and 94 listings (42%) have changed price since they were listed.",
           "Region-wide, South Florida multifamily vacancy fell to 6.0% in the third quarter of 2026 from 6.7% a year earlier, and the average asking rent rose to $2,331 per unit from $2,291, according to Lee & Associates."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "226",
-            "source": "FlexMLS saved search WSS-LP-MF-3plus-Under1M, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-MF-3plus-Under1M, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "-2",
-            "source": "228 on Dec 7 vs 226 on Dec 20, 2026, FlexMLS saved search WSS-LP-MF-3plus-Under1M, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "226 on Dec 20 vs 226 on Dec 21, 2026, FlexMLS saved search WSS-LP-MF-3plus-Under1M, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$795,000",
-            "source": "FlexMLS saved search WSS-LP-MF-3plus-Under1M, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-MF-3plus-Under1M, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "82.5",
-            "source": "FlexMLS saved search WSS-LP-MF-3plus-Under1M, run Dec 20, 2026"
+            "value": "83.5",
+            "source": "FlexMLS saved search WSS-LP-MF-3plus-Under1M, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "94",
-            "source": "FlexMLS saved search WSS-LP-MF-3plus-Under1M, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-MF-3plus-Under1M, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "42%",
-            "source": "94 of 226, FlexMLS saved search WSS-LP-MF-3plus-Under1M, run Dec 20, 2026"
+            "source": "94 of 226, FlexMLS saved search WSS-LP-MF-3plus-Under1M, run Dec 21, 2026"
           },
           {
             "label": "South Florida multifamily vacancy, Q3 2026",
@@ -1831,6 +1879,10 @@
         {
           "date": "2026-12-07",
           "result_count": 228
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 226
         }
       ],
       "source_search": "WSS-MF-2plus-Under1M"
@@ -1896,46 +1948,46 @@
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 239,
-        "prior_count": 242,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tsqrzgsw,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=small-multifamily-1m-to-3m",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 238,
+        "prior_count": 239,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vswydcq,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=small-multifamily-1m-to-3m",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 239 active listings across Palm Beach, Broward and Miami-Dade, down 3 from Dec 7, with a median asking price of $1,375,000. The median listing has been on the market 117 days, and 113 listings (47%) have changed price since they were listed.",
+          "This week the search shows 238 active listings across Palm Beach, Broward and Miami-Dade, down 1 from Dec 20, with a median asking price of $1,375,000. The median listing has been on the market 118 days, and 111 listings (47%) have changed price since they were listed.",
           "Region-wide, South Florida multifamily vacancy fell to 6.0% in the third quarter of 2026 from 6.7% a year earlier, and the average asking rent rose to $2,331 per unit from $2,291, according to Lee & Associates."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "239",
-            "source": "FlexMLS saved search WSS-LP-MF-1Mto3M, run Dec 20, 2026"
+            "value": "238",
+            "source": "FlexMLS saved search WSS-LP-MF-1Mto3M, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "-3",
-            "source": "242 on Dec 7 vs 239 on Dec 20, 2026, FlexMLS saved search WSS-LP-MF-1Mto3M, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "-1",
+            "source": "239 on Dec 20 vs 238 on Dec 21, 2026, FlexMLS saved search WSS-LP-MF-1Mto3M, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$1,375,000",
-            "source": "FlexMLS saved search WSS-LP-MF-1Mto3M, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-MF-1Mto3M, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "117",
-            "source": "FlexMLS saved search WSS-LP-MF-1Mto3M, run Dec 20, 2026"
+            "value": "118",
+            "source": "FlexMLS saved search WSS-LP-MF-1Mto3M, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "113",
-            "source": "FlexMLS saved search WSS-LP-MF-1Mto3M, run Dec 20, 2026"
+            "value": "111",
+            "source": "FlexMLS saved search WSS-LP-MF-1Mto3M, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "47%",
-            "source": "113 of 239, FlexMLS saved search WSS-LP-MF-1Mto3M, run Dec 20, 2026"
+            "source": "111 of 238, FlexMLS saved search WSS-LP-MF-1Mto3M, run Dec 21, 2026"
           },
           {
             "label": "South Florida multifamily vacancy, Q3 2026",
@@ -1987,6 +2039,10 @@
         {
           "date": "2026-12-07",
           "result_count": 242
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 239
         }
       ],
       "source_search": "WSS-MF-2plus-1Mto3M"
@@ -2052,46 +2108,46 @@
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 77,
-        "prior_count": 73,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tsrp92yy,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=apartment-buildings-5-plus-units",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 77,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vuicycx,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=apartment-buildings-5-plus-units",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 77 active listings across Palm Beach, Broward and Miami-Dade, up 4 from Dec 7, with a median asking price of $1,850,000. The median listing has been on the market 96 days, and 27 listings (35%) have changed price since they were listed.",
+          "This week the search shows 77 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 20, with a median asking price of $1,850,000. The median listing has been on the market 97 days, and 27 listings (35%) have changed price since they were listed.",
           "Region-wide, South Florida multifamily vacancy fell to 6.0% in the third quarter of 2026 from 6.7% a year earlier, and the average asking rent rose to $2,331 per unit from $2,291, according to Lee & Associates."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "77",
-            "source": "FlexMLS saved search WSS-LP-MF-5plus, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-MF-5plus, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "+4",
-            "source": "73 on Dec 7 vs 77 on Dec 20, 2026, FlexMLS saved search WSS-LP-MF-5plus, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "77 on Dec 20 vs 77 on Dec 21, 2026, FlexMLS saved search WSS-LP-MF-5plus, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$1,850,000",
-            "source": "FlexMLS saved search WSS-LP-MF-5plus, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-MF-5plus, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "96",
-            "source": "FlexMLS saved search WSS-LP-MF-5plus, run Dec 20, 2026"
+            "value": "97",
+            "source": "FlexMLS saved search WSS-LP-MF-5plus, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "27",
-            "source": "FlexMLS saved search WSS-LP-MF-5plus, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-MF-5plus, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "35%",
-            "source": "27 of 77, FlexMLS saved search WSS-LP-MF-5plus, run Dec 20, 2026"
+            "source": "27 of 77, FlexMLS saved search WSS-LP-MF-5plus, run Dec 21, 2026"
           },
           {
             "label": "South Florida multifamily vacancy, Q3 2026",
@@ -2143,6 +2199,10 @@
         {
           "date": "2026-12-07",
           "result_count": 73
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 77
         }
       ],
       "source_search": "new (WSS-MF-5plus-All returned 1 in-county listing; residential-income type)"
@@ -2208,46 +2268,46 @@
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 7,
         "prior_count": 7,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tun56966,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=apartment-complexes-20-plus-units",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vuz1hr9,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=apartment-complexes-20-plus-units",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 7 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 7, with a median asking price of $6,110,000. The median listing has been on the market 73 days, and 3 listings (43%) have changed price since they were listed.",
+          "This week the search shows 7 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 20, with a median asking price of $6,110,000. The median listing has been on the market 74 days, and 3 listings (43%) have changed price since they were listed.",
           "Region-wide, South Florida multifamily vacancy fell to 6.0% in the third quarter of 2026 from 6.7% a year earlier, and the average asking rent rose to $2,331 per unit from $2,291, according to Lee & Associates."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "7",
-            "source": "FlexMLS saved search WSS-LP-MF-20plus, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-MF-20plus, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
+            "label": "Change in active listings since Dec 20, 2026",
             "value": "0",
-            "source": "7 on Dec 7 vs 7 on Dec 20, 2026, FlexMLS saved search WSS-LP-MF-20plus, run Dec 20, 2026"
+            "source": "7 on Dec 20 vs 7 on Dec 21, 2026, FlexMLS saved search WSS-LP-MF-20plus, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$6,110,000",
-            "source": "FlexMLS saved search WSS-LP-MF-20plus, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-MF-20plus, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "73",
-            "source": "FlexMLS saved search WSS-LP-MF-20plus, run Dec 20, 2026"
+            "value": "74",
+            "source": "FlexMLS saved search WSS-LP-MF-20plus, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "3",
-            "source": "FlexMLS saved search WSS-LP-MF-20plus, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-MF-20plus, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "43%",
-            "source": "3 of 7, FlexMLS saved search WSS-LP-MF-20plus, run Dec 20, 2026"
+            "source": "3 of 7, FlexMLS saved search WSS-LP-MF-20plus, run Dec 21, 2026"
           },
           {
             "label": "South Florida multifamily vacancy, Q3 2026",
@@ -2298,6 +2358,10 @@
         },
         {
           "date": "2026-12-07",
+          "result_count": 7
+        },
+        {
+          "date": "2026-12-20",
           "result_count": 7
         }
       ],
@@ -2364,45 +2428,45 @@
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 23,
         "prior_count": 23,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tuoucjf1,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=short-term-rental-investment-properties",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vw4kxh6,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=short-term-rental-investment-properties",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 23 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 7, with a median asking price of $1,199,000. The median listing has been on the market 117 days, and 13 listings (57%) have changed price since they were listed."
+          "This week the search shows 23 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 20, with a median asking price of $1,199,000. The median listing has been on the market 118 days, and 13 listings (57%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "23",
-            "source": "FlexMLS saved search WSS-LP-STR, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-STR, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
+            "label": "Change in active listings since Dec 20, 2026",
             "value": "0",
-            "source": "23 on Dec 7 vs 23 on Dec 20, 2026, FlexMLS saved search WSS-LP-STR, run Dec 20, 2026"
+            "source": "23 on Dec 20 vs 23 on Dec 21, 2026, FlexMLS saved search WSS-LP-STR, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$1,199,000",
-            "source": "FlexMLS saved search WSS-LP-STR, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-STR, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "117",
-            "source": "FlexMLS saved search WSS-LP-STR, run Dec 20, 2026"
+            "value": "118",
+            "source": "FlexMLS saved search WSS-LP-STR, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "13",
-            "source": "FlexMLS saved search WSS-LP-STR, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-STR, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "57%",
-            "source": "13 of 23, FlexMLS saved search WSS-LP-STR, run Dec 20, 2026"
+            "source": "13 of 23, FlexMLS saved search WSS-LP-STR, run Dec 21, 2026"
           }
         ]
       },
@@ -2433,6 +2497,10 @@
         },
         {
           "date": "2026-12-07",
+          "result_count": 23
+        },
+        {
+          "date": "2026-12-20",
           "result_count": 23
         }
       ],
@@ -2499,45 +2567,45 @@
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 3025,
-        "prior_count": 2974,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tuq91ob5,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=luxury-homes-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 3024,
+        "prior_count": 3025,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vzhwj1o,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=luxury-homes-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 3,025 active listings across Palm Beach, Broward and Miami-Dade, up 51 from Dec 7, with a median asking price of $4,398,000. The median listing has been on the market 86 days, and 1,064 listings (35%) have changed price since they were listed."
+          "This week the search shows 3,024 active listings across Palm Beach, Broward and Miami-Dade, down 1 from Dec 20, with a median asking price of $4,398,000. The median listing has been on the market 86 days, and 1,059 listings (35%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "3,025",
-            "source": "FlexMLS saved search WSS-LP-RES-LuxSFR2M, run Dec 20, 2026"
+            "value": "3,024",
+            "source": "FlexMLS saved search WSS-LP-RES-LuxSFR2M, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "+51",
-            "source": "2,974 on Dec 7 vs 3,025 on Dec 20, 2026, FlexMLS saved search WSS-LP-RES-LuxSFR2M, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "-1",
+            "source": "3,025 on Dec 20 vs 3,024 on Dec 21, 2026, FlexMLS saved search WSS-LP-RES-LuxSFR2M, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$4,398,000",
-            "source": "FlexMLS saved search WSS-LP-RES-LuxSFR2M, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RES-LuxSFR2M, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
             "value": "86",
-            "source": "FlexMLS saved search WSS-LP-RES-LuxSFR2M, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RES-LuxSFR2M, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "1,064",
-            "source": "FlexMLS saved search WSS-LP-RES-LuxSFR2M, run Dec 20, 2026"
+            "value": "1,059",
+            "source": "FlexMLS saved search WSS-LP-RES-LuxSFR2M, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "35%",
-            "source": "1,064 of 3,025, FlexMLS saved search WSS-LP-RES-LuxSFR2M, run Dec 20, 2026"
+            "source": "1,059 of 3,024, FlexMLS saved search WSS-LP-RES-LuxSFR2M, run Dec 21, 2026"
           }
         ]
       },
@@ -2569,6 +2637,10 @@
         {
           "date": "2026-12-07",
           "result_count": 2974
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 3025
         }
       ],
       "source_search": "new"
@@ -2634,45 +2706,45 @@
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 35,
-        "prior_count": 39,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2turlka6g,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=oceanfront-homes-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 35,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35w1fxigp,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=oceanfront-homes-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 35 active listings across Palm Beach, Broward and Miami-Dade, down 4 from Dec 7, with a median asking price of $25,000,000. The median listing has been on the market 110 days, and 9 listings (26%) have changed price since they were listed."
+          "This week the search shows 35 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 20, with a median asking price of $25,000,000. The median listing has been on the market 111 days, and 9 listings (26%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "35",
-            "source": "FlexMLS saved search WSS-LP-LUX-Oceanfront, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-LUX-Oceanfront, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "-4",
-            "source": "39 on Dec 7 vs 35 on Dec 20, 2026, FlexMLS saved search WSS-LP-LUX-Oceanfront, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "35 on Dec 20 vs 35 on Dec 21, 2026, FlexMLS saved search WSS-LP-LUX-Oceanfront, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$25,000,000",
-            "source": "FlexMLS saved search WSS-LP-LUX-Oceanfront, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-LUX-Oceanfront, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "110",
-            "source": "FlexMLS saved search WSS-LP-LUX-Oceanfront, run Dec 20, 2026"
+            "value": "111",
+            "source": "FlexMLS saved search WSS-LP-LUX-Oceanfront, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "9",
-            "source": "FlexMLS saved search WSS-LP-LUX-Oceanfront, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-LUX-Oceanfront, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "26%",
-            "source": "9 of 35, FlexMLS saved search WSS-LP-LUX-Oceanfront, run Dec 20, 2026"
+            "source": "9 of 35, FlexMLS saved search WSS-LP-LUX-Oceanfront, run Dec 21, 2026"
           }
         ]
       },
@@ -2704,6 +2776,10 @@
         {
           "date": "2026-12-07",
           "result_count": 39
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 35
         }
       ],
       "source_search": "WSS-LUX-Oceanfront"
@@ -2769,45 +2845,45 @@
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 215,
-        "prior_count": 211,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tutql7at,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=intracoastal-homes-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 214,
+        "prior_count": 215,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35w2l8trt,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=intracoastal-homes-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 215 active listings across Palm Beach, Broward and Miami-Dade, up 4 from Dec 7, with a median asking price of $12,495,000. The median listing has been on the market 81 days, and 70 listings (33%) have changed price since they were listed."
+          "This week the search shows 214 active listings across Palm Beach, Broward and Miami-Dade, down 1 from Dec 20, with a median asking price of $12,495,000. The median listing has been on the market 82.5 days, and 70 listings (33%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "215",
-            "source": "FlexMLS saved search WSS-LP-LUX-Intracoastal, run Dec 20, 2026"
+            "value": "214",
+            "source": "FlexMLS saved search WSS-LP-LUX-Intracoastal, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "+4",
-            "source": "211 on Dec 7 vs 215 on Dec 20, 2026, FlexMLS saved search WSS-LP-LUX-Intracoastal, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "-1",
+            "source": "215 on Dec 20 vs 214 on Dec 21, 2026, FlexMLS saved search WSS-LP-LUX-Intracoastal, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$12,495,000",
-            "source": "FlexMLS saved search WSS-LP-LUX-Intracoastal, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-LUX-Intracoastal, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "81",
-            "source": "FlexMLS saved search WSS-LP-LUX-Intracoastal, run Dec 20, 2026"
+            "value": "82.5",
+            "source": "FlexMLS saved search WSS-LP-LUX-Intracoastal, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "70",
-            "source": "FlexMLS saved search WSS-LP-LUX-Intracoastal, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-LUX-Intracoastal, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "33%",
-            "source": "70 of 215, FlexMLS saved search WSS-LP-LUX-Intracoastal, run Dec 20, 2026"
+            "source": "70 of 214, FlexMLS saved search WSS-LP-LUX-Intracoastal, run Dec 21, 2026"
           }
         ]
       },
@@ -2839,6 +2915,10 @@
         {
           "date": "2026-12-07",
           "result_count": 211
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 215
         }
       ],
       "source_search": "WSS-LUX-Intracoastal"
@@ -2900,45 +2980,45 @@
       "new_search": false,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 115,
-        "prior_count": 121,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tuvaln5j,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=country-club-homes-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 114,
+        "prior_count": 115,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35w33zuxm,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=country-club-homes-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 115 active listings across Palm Beach, Broward and Miami-Dade, down 6 from Dec 7, with a median asking price of $2,395,000. The median listing has been on the market 67 days, and 45 listings (39%) have changed price since they were listed."
+          "This week the search shows 114 active listings across Palm Beach, Broward and Miami-Dade, down 1 from Dec 20, with a median asking price of $2,372,500. The median listing has been on the market 67 days, and 44 listings (39%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "115",
-            "source": "FlexMLS saved search WSS-LP-LUX-CountryClub, run Dec 20, 2026"
+            "value": "114",
+            "source": "FlexMLS saved search WSS-LP-LUX-CountryClub, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "-6",
-            "source": "121 on Dec 7 vs 115 on Dec 20, 2026, FlexMLS saved search WSS-LP-LUX-CountryClub, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "-1",
+            "source": "115 on Dec 20 vs 114 on Dec 21, 2026, FlexMLS saved search WSS-LP-LUX-CountryClub, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
-            "value": "$2,395,000",
-            "source": "FlexMLS saved search WSS-LP-LUX-CountryClub, run Dec 20, 2026"
+            "value": "$2,372,500",
+            "source": "FlexMLS saved search WSS-LP-LUX-CountryClub, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
             "value": "67",
-            "source": "FlexMLS saved search WSS-LP-LUX-CountryClub, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-LUX-CountryClub, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "45",
-            "source": "FlexMLS saved search WSS-LP-LUX-CountryClub, run Dec 20, 2026"
+            "value": "44",
+            "source": "FlexMLS saved search WSS-LP-LUX-CountryClub, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "39%",
-            "source": "45 of 115, FlexMLS saved search WSS-LP-LUX-CountryClub, run Dec 20, 2026"
+            "source": "44 of 114, FlexMLS saved search WSS-LP-LUX-CountryClub, run Dec 21, 2026"
           }
         ]
       },
@@ -2970,6 +3050,10 @@
         {
           "date": "2026-12-07",
           "result_count": 121
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 115
         }
       ],
       "source_search": "WSS-LUX-CountryClub"
@@ -3047,45 +3131,46 @@
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 335,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tuy9dh0a,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=condos-for-sale-under-500k",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 335,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35w4944ky,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=condos-for-sale-under-500k",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 335 active water-view condos priced up to $500K and listed as updated or remodeled across Palm Beach, Broward and Miami-Dade, up 1 from Dec 15, with a median asking price of $275,000. The median listing has been on the market 98 days, and 158 listings (47%) have changed price since they were listed.",
+          "This week the search shows 335 active water-view condos priced up to $500K and listed as updated or remodeled across Palm Beach, Broward and Miami-Dade, unchanged from Dec 20, with a median asking price of $275,000. The median listing has been on the market 99 days, and 159 listings (47%) have changed price since they were listed.",
           "In October 2026, MIAMI REALTORS reported median condo sale prices of $397,500 in Miami-Dade (down from $400,000 a year earlier), $300,000 in Palm Beach (down from $315,000) and $240,300 in Broward (down from $259,000). Condo inventory stood at 12.7 months of supply in Miami-Dade, 10.6 months in Broward and 7.1 months in Palm Beach."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "335",
-            "source": "FlexMLS saved search WSS-LP-RES-Condo500K, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RES-Condo500K, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 15, 2026",
-            "value": "+1",
-            "source": "334 on Dec 15 vs 335 on Dec 20, 2026, FlexMLS saved search WSS-LP-RES-Condo500K, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "335 on Dec 20 vs 335 on Dec 21, 2026, FlexMLS saved search WSS-LP-RES-Condo500K, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$275,000",
-            "source": "FlexMLS saved search WSS-LP-RES-Condo500K, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RES-Condo500K, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "98",
-            "source": "FlexMLS saved search WSS-LP-RES-Condo500K, run Dec 20, 2026"
+            "value": "99",
+            "source": "FlexMLS saved search WSS-LP-RES-Condo500K, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "158",
-            "source": "FlexMLS saved search WSS-LP-RES-Condo500K, run Dec 20, 2026"
+            "value": "159",
+            "source": "FlexMLS saved search WSS-LP-RES-Condo500K, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "47%",
-            "source": "158 of 335, FlexMLS saved search WSS-LP-RES-Condo500K, run Dec 20, 2026"
+            "source": "159 of 335, FlexMLS saved search WSS-LP-RES-Condo500K, run Dec 21, 2026"
           },
           {
             "label": "Miami-Dade median condo sale price, Oct 2026",
@@ -3132,13 +3217,16 @@
             "value": "7.1",
             "source": "MIAMI REALTORS, Palm Beach County October 2026 report, Nov 16, 2026 (miamirealtors.com/2026/11/16/palm-beach-county-condo-sales-post-year-over-year-increase/)"
           }
-        ],
-        "prior_count": 334
+        ]
       },
       "history": [
         {
           "date": "2026-12-15",
           "result_count": 334
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 335
         }
       ],
       "source_search": "new (criteria narrowed 2026-12-15: View = Water, Property Condition = Updated/Remodeled; earlier counts were for the broader search and are not comparable)"
@@ -3204,41 +3292,41 @@
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 3221,
-        "prior_count": 3257,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tuzxn7wj,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=homes-for-rent",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 3221,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35w4s7oye,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=homes-for-rent",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 3,221 active rentals across Palm Beach, Broward and Miami-Dade, down 36 from Dec 7, with a median asking rent of $3,195 a month. The median listing has been available 46 days, and 1,229 have changed their asking rent since they were listed.",
+          "This week the search shows 3,221 active rentals across Palm Beach, Broward and Miami-Dade, unchanged from Dec 20, with a median asking rent of $3,195 a month. The median listing has been available 47 days, and 1,218 have changed their asking rent since they were listed.",
           "Region-wide, South Florida multifamily vacancy fell to 6.0% in the third quarter of 2026 from 6.7% a year earlier, and the average asking rent rose to $2,331 per unit from $2,291, according to Lee & Associates."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "3,221",
-            "source": "FlexMLS saved search WSS-RES-RENTALS, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-RES-RENTALS, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "-36",
-            "source": "3,257 on Dec 7 vs 3,221 on Dec 20, 2026, FlexMLS saved search WSS-RES-RENTALS, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "3,221 on Dec 20 vs 3,221 on Dec 21, 2026, FlexMLS saved search WSS-RES-RENTALS, run Dec 21, 2026"
           },
           {
             "label": "Median asking rent (monthly)",
             "value": "$3,195",
-            "source": "FlexMLS saved search WSS-RES-RENTALS, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-RES-RENTALS, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "46",
-            "source": "FlexMLS saved search WSS-RES-RENTALS, run Dec 20, 2026"
+            "value": "47",
+            "source": "FlexMLS saved search WSS-RES-RENTALS, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "1,229",
-            "source": "FlexMLS saved search WSS-RES-RENTALS, run Dec 20, 2026"
+            "value": "1,218",
+            "source": "FlexMLS saved search WSS-RES-RENTALS, run Dec 21, 2026"
           },
           {
             "label": "South Florida multifamily vacancy, Q3 2026",
@@ -3290,6 +3378,10 @@
         {
           "date": "2026-12-07",
           "result_count": 3257
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 3221
         }
       ],
       "source_search": "new"
@@ -3355,40 +3447,40 @@
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 2062,
-        "prior_count": 2162,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tv0nqsom,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=seasonal-furnished-rentals",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 2060,
+        "prior_count": 2062,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35w5xoder,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=seasonal-furnished-rentals",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 2,062 active rentals across Palm Beach, Broward and Miami-Dade, down 100 from Dec 7, with a median asking rent of $6,000 a month. The median listing has been available 107 days, and 781 have changed their asking rent since they were listed."
+          "This week the search shows 2,060 active rentals across Palm Beach, Broward and Miami-Dade, down 2 from Dec 20, with a median asking rent of $6,000 a month. The median listing has been available 108 days, and 782 have changed their asking rent since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "2,062",
-            "source": "FlexMLS saved search WSS-LP-RES-Seasonal, run Dec 20, 2026"
+            "value": "2,060",
+            "source": "FlexMLS saved search WSS-LP-RES-Seasonal, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "-100",
-            "source": "2,162 on Dec 7 vs 2,062 on Dec 20, 2026, FlexMLS saved search WSS-LP-RES-Seasonal, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "-2",
+            "source": "2,062 on Dec 20 vs 2,060 on Dec 21, 2026, FlexMLS saved search WSS-LP-RES-Seasonal, run Dec 21, 2026"
           },
           {
             "label": "Median asking rent (monthly)",
             "value": "$6,000",
-            "source": "FlexMLS saved search WSS-LP-RES-Seasonal, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RES-Seasonal, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "107",
-            "source": "FlexMLS saved search WSS-LP-RES-Seasonal, run Dec 20, 2026"
+            "value": "108",
+            "source": "FlexMLS saved search WSS-LP-RES-Seasonal, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "781",
-            "source": "FlexMLS saved search WSS-LP-RES-Seasonal, run Dec 20, 2026"
+            "value": "782",
+            "source": "FlexMLS saved search WSS-LP-RES-Seasonal, run Dec 21, 2026"
           }
         ]
       },
@@ -3420,6 +3512,10 @@
         {
           "date": "2026-12-07",
           "result_count": 2162
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 2062
         }
       ],
       "source_search": "new"
@@ -3485,40 +3581,40 @@
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 458,
-        "prior_count": 455,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tv28qan1,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=ocean-view-rentals",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 457,
+        "prior_count": 458,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35w6fzq5x,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=ocean-view-rentals",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 458 active ocean-view rentals across Palm Beach, Broward and Miami-Dade, up 3 from Dec 7, with a median asking rent of $4,400 a month. The median listing has been available 64 days, and 167 have changed their asking rent since they were listed."
+          "This week the search shows 457 active ocean-view rentals across Palm Beach, Broward and Miami-Dade, down 1 from Dec 20, with a median asking rent of $4,300 a month. The median listing has been available 65 days, and 168 have changed their asking rent since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "458",
-            "source": "FlexMLS saved search WSS-LP-RES-OceanViewRentals, run Dec 20, 2026"
+            "value": "457",
+            "source": "FlexMLS saved search WSS-LP-RES-OceanViewRentals, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "+3",
-            "source": "455 on Dec 7 vs 458 on Dec 20, 2026, FlexMLS saved search WSS-LP-RES-OceanViewRentals, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "-1",
+            "source": "458 on Dec 20 vs 457 on Dec 21, 2026, FlexMLS saved search WSS-LP-RES-OceanViewRentals, run Dec 21, 2026"
           },
           {
             "label": "Median asking rent (monthly)",
-            "value": "$4,400",
-            "source": "FlexMLS saved search WSS-LP-RES-OceanViewRentals, run Dec 20, 2026"
+            "value": "$4,300",
+            "source": "FlexMLS saved search WSS-LP-RES-OceanViewRentals, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "64",
-            "source": "FlexMLS saved search WSS-LP-RES-OceanViewRentals, run Dec 20, 2026"
+            "value": "65",
+            "source": "FlexMLS saved search WSS-LP-RES-OceanViewRentals, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "167",
-            "source": "FlexMLS saved search WSS-LP-RES-OceanViewRentals, run Dec 20, 2026"
+            "value": "168",
+            "source": "FlexMLS saved search WSS-LP-RES-OceanViewRentals, run Dec 21, 2026"
           }
         ]
       },
@@ -3546,6 +3642,10 @@
         {
           "date": "2026-12-07",
           "result_count": 455
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 458
         }
       ],
       "source_search": "new"
@@ -3611,46 +3711,46 @@
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 17,
-        "prior_count": 16,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tv3oag8q,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=west-palm-beach-multifamily-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 18,
+        "prior_count": 17,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vwkw09r,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=west-palm-beach-multifamily-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 17 active listings in West Palm Beach, up 1 from Dec 7, with a median asking price of $1,250,000. The median listing has been on the market 58 days, and 6 listings (35%) have changed price since they were listed.",
+          "This week the search shows 18 active listings in West Palm Beach, up 1 from Dec 20, with a median asking price of $1,250,000. The median listing has been on the market 57.5 days, and 6 listings (33%) have changed price since they were listed.",
           "In the Nov 1 run, twelve of the 13 listings were triplexes or fourplexes, most built between the 1920s and the 1970s. Six reported both income and expenses; on those six, net operating income divided by list price worked out to about 2.9% to 5.8%. Figures are broker-reported and unverified."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "17",
-            "source": "FlexMLS saved search WSS-LP-MF-WPB-750Kto5M, run Dec 20, 2026"
+            "value": "18",
+            "source": "FlexMLS saved search WSS-LP-MF-WPB-750Kto5M, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
+            "label": "Change in active listings since Dec 20, 2026",
             "value": "+1",
-            "source": "16 on Dec 7 vs 17 on Dec 20, 2026, FlexMLS saved search WSS-LP-MF-WPB-750Kto5M, run Dec 20, 2026"
+            "source": "17 on Dec 20 vs 18 on Dec 21, 2026, FlexMLS saved search WSS-LP-MF-WPB-750Kto5M, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$1,250,000",
-            "source": "FlexMLS saved search WSS-LP-MF-WPB-750Kto5M, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-MF-WPB-750Kto5M, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "58",
-            "source": "FlexMLS saved search WSS-LP-MF-WPB-750Kto5M, run Dec 20, 2026"
+            "value": "57.5",
+            "source": "FlexMLS saved search WSS-LP-MF-WPB-750Kto5M, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "6",
-            "source": "FlexMLS saved search WSS-LP-MF-WPB-750Kto5M, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-MF-WPB-750Kto5M, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
-            "value": "35%",
-            "source": "6 of 17, FlexMLS saved search WSS-LP-MF-WPB-750Kto5M, run Dec 20, 2026"
+            "value": "33%",
+            "source": "6 of 18, FlexMLS saved search WSS-LP-MF-WPB-750Kto5M, run Dec 21, 2026"
           }
         ]
       },
@@ -3682,6 +3782,10 @@
         {
           "date": "2026-12-07",
           "result_count": 16
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 17
         }
       ]
     },
@@ -3746,52 +3850,56 @@
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 163,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tv85xzcs,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=multifamily-2-to-8-units-near-beach",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 163,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vxrqa4t,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=multifamily-2-to-8-units-near-beach",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 163 active listings from Jupiter to Hollywood, 2 to 8 units, $500K to $5M, down 2 from Dec 15, with a median asking price of $1,039,500. The median listing has been on the market 69 days, and 59 listings (36%) have changed price since they were listed."
+          "This week the search shows 163 active listings from Jupiter to Hollywood, 2 to 8 units, $500K to $5M, unchanged from Dec 20, with a median asking price of $1,029,000. The median listing has been on the market 70 days, and 58 listings (36%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "163",
-            "source": "FlexMLS saved search WSS-LP-MF-2to8-NearBeach, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-MF-2to8-NearBeach, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 15, 2026",
-            "value": "-2",
-            "source": "165 on Dec 15 vs 163 on Dec 20, 2026, FlexMLS saved search WSS-LP-MF-2to8-NearBeach, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "163 on Dec 20 vs 163 on Dec 21, 2026, FlexMLS saved search WSS-LP-MF-2to8-NearBeach, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
-            "value": "$1,039,500",
-            "source": "FlexMLS saved search WSS-LP-MF-2to8-NearBeach, run Dec 20, 2026"
+            "value": "$1,029,000",
+            "source": "FlexMLS saved search WSS-LP-MF-2to8-NearBeach, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "69",
-            "source": "FlexMLS saved search WSS-LP-MF-2to8-NearBeach, run Dec 20, 2026"
+            "value": "70",
+            "source": "FlexMLS saved search WSS-LP-MF-2to8-NearBeach, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "59",
-            "source": "FlexMLS saved search WSS-LP-MF-2to8-NearBeach, run Dec 20, 2026"
+            "value": "58",
+            "source": "FlexMLS saved search WSS-LP-MF-2to8-NearBeach, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "36%",
-            "source": "59 of 163, FlexMLS saved search WSS-LP-MF-2to8-NearBeach, run Dec 20, 2026"
+            "source": "58 of 163, FlexMLS saved search WSS-LP-MF-2to8-NearBeach, run Dec 21, 2026"
           }
-        ],
-        "prior_count": 165
+        ]
       },
       "history": [
         {
           "date": "2026-12-15",
           "result_count": 165
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 163
         }
       ]
     },
@@ -3856,46 +3964,46 @@
       "new_search": true,
       "criteria_verified": true,
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 15,
-        "prior_count": 17,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tsnz4fbm,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=nnn-properties-1m-to-10m",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 15,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vpbef5r,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=nnn-properties-1m-to-10m",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 15 active listings across Palm Beach, Broward and Miami-Dade, down 2 from Dec 7, with a median asking price of $2,775,000. The median listing has been on the market 114 days, and 3 listings (20%) have changed price since they were listed.",
+          "This week the search shows 15 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 20, with a median asking price of $2,775,000. The median listing has been on the market 115 days, and 3 listings (20%) have changed price since they were listed.",
           "In the Nov 1 run, ten of the 16 listings were retail, three office, two industrial and one mixed use. Five reported net operating income; on those five, NOI divided by list price worked out to about 4.5% to 7.2%. Figures are broker-reported and unverified."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "15",
-            "source": "FlexMLS saved search WSS-LP-COM-NNN-1Mto10M, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-NNN-1Mto10M, run Dec 21, 2026"
           },
           {
-            "label": "Change in active listings since Dec 7, 2026",
-            "value": "-2",
-            "source": "17 on Dec 7 vs 15 on Dec 20, 2026, FlexMLS saved search WSS-LP-COM-NNN-1Mto10M, run Dec 20, 2026"
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "15 on Dec 20 vs 15 on Dec 21, 2026, FlexMLS saved search WSS-LP-COM-NNN-1Mto10M, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$2,775,000",
-            "source": "FlexMLS saved search WSS-LP-COM-NNN-1Mto10M, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-NNN-1Mto10M, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "114",
-            "source": "FlexMLS saved search WSS-LP-COM-NNN-1Mto10M, run Dec 20, 2026"
+            "value": "115",
+            "source": "FlexMLS saved search WSS-LP-COM-NNN-1Mto10M, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "3",
-            "source": "FlexMLS saved search WSS-LP-COM-NNN-1Mto10M, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-COM-NNN-1Mto10M, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "20%",
-            "source": "3 of 15, FlexMLS saved search WSS-LP-COM-NNN-1Mto10M, run Dec 20, 2026"
+            "source": "3 of 15, FlexMLS saved search WSS-LP-COM-NNN-1Mto10M, run Dec 21, 2026"
           }
         ]
       },
@@ -3927,6 +4035,10 @@
         {
           "date": "2026-12-07",
           "result_count": 17
+        },
+        {
+          "date": "2026-12-20",
+          "result_count": 15
         }
       ]
     },
@@ -4066,43 +4178,54 @@
       "area_label": "Florida (statewide MLS search)",
       "place_name": "Florida",
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 89,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tzgb2698,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=florida-apartment-buildings-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 89,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vtdms43,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=florida-apartment-buildings-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 89 active listings with no county limit, with a median asking price of $1,950,000. The median listing has been on the market 110 days, and 34 listings (38%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 89 active listings with no county limit, unchanged from Dec 20, with a median asking price of $1,950,000. The median listing has been on the market 111 days, and 34 listings (38%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "89",
-            "source": "FlexMLS saved search WSS-LP-MF-5plus-FL, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-MF-5plus-FL, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "89 on Dec 20 vs 89 on Dec 21, 2026, FlexMLS saved search WSS-LP-MF-5plus-FL, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$1,950,000",
-            "source": "FlexMLS saved search WSS-LP-MF-5plus-FL, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-MF-5plus-FL, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "110",
-            "source": "FlexMLS saved search WSS-LP-MF-5plus-FL, run Dec 20, 2026"
+            "value": "111",
+            "source": "FlexMLS saved search WSS-LP-MF-5plus-FL, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "34",
-            "source": "FlexMLS saved search WSS-LP-MF-5plus-FL, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-MF-5plus-FL, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "38%",
-            "source": "34 of 89, FlexMLS saved search WSS-LP-MF-5plus-FL, run Dec 20, 2026"
+            "source": "34 of 89, FlexMLS saved search WSS-LP-MF-5plus-FL, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 89
+        }
+      ]
     },
     {
       "slug": "small-warehouse-flex-space-for-lease",
@@ -4166,33 +4289,44 @@
       "criteria_verified": true,
       "source_search": "new (created 2026-12-20)",
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 157,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tvyvjfpf,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=small-warehouse-flex-space-for-lease",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 157,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vg4ak8t,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=small-warehouse-flex-space-for-lease",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 157 active listings across Palm Beach, Broward and Miami-Dade. The median space has been on the market 76 days, and 40 listings have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 157 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 20. The median space has been on the market 77 days, and 40 listings have changed their asking rent since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "157",
-            "source": "FlexMLS saved search WSS-LP-LSE-SmallWarehouse, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-LSE-SmallWarehouse, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "157 on Dec 20 vs 157 on Dec 21, 2026, FlexMLS saved search WSS-LP-LSE-SmallWarehouse, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "76",
-            "source": "FlexMLS saved search WSS-LP-LSE-SmallWarehouse, run Dec 20, 2026"
+            "value": "77",
+            "source": "FlexMLS saved search WSS-LP-LSE-SmallWarehouse, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "40",
-            "source": "FlexMLS saved search WSS-LP-LSE-SmallWarehouse, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-LSE-SmallWarehouse, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 157
+        }
+      ]
     },
     {
       "slug": "palm-beach-county-office-space-for-lease",
@@ -4254,33 +4388,44 @@
       "area_label": "Palm Beach County",
       "place_name": "Palm Beach County, Florida",
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 78,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tvi5ijao,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=palm-beach-county-office-space-for-lease",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 77,
+        "prior_count": 78,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vbzl12m,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=palm-beach-county-office-space-for-lease",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 78 active listings in Palm Beach County. The median space has been on the market 101.5 days, and 11 listings have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 77 active listings in Palm Beach County, down 1 from Dec 20. The median space has been on the market 113 days, and 11 listings have changed their asking rent since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "78",
-            "source": "FlexMLS saved search WSS-LP-LSE-Office-PBC, run Dec 20, 2026"
+            "value": "77",
+            "source": "FlexMLS saved search WSS-LP-LSE-Office-PBC, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "-1",
+            "source": "78 on Dec 20 vs 77 on Dec 21, 2026, FlexMLS saved search WSS-LP-LSE-Office-PBC, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "101.5",
-            "source": "FlexMLS saved search WSS-LP-LSE-Office-PBC, run Dec 20, 2026"
+            "value": "113",
+            "source": "FlexMLS saved search WSS-LP-LSE-Office-PBC, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "11",
-            "source": "FlexMLS saved search WSS-LP-LSE-Office-PBC, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-LSE-Office-PBC, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 78
+        }
+      ]
     },
     {
       "slug": "palm-beach-county-retail-space-for-lease",
@@ -4342,33 +4487,44 @@
       "area_label": "Palm Beach County",
       "place_name": "Palm Beach County, Florida",
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 35,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tvkmad31,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=palm-beach-county-retail-space-for-lease",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 35,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35v9jucuj,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=palm-beach-county-retail-space-for-lease",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 35 active listings in Palm Beach County. The median space has been on the market 135 days, and 6 listings have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 35 active listings in Palm Beach County, unchanged from Dec 20. The median space has been on the market 136 days, and 6 listings have changed their asking rent since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "35",
-            "source": "FlexMLS saved search WSS-LP-LSE-Retail-PBC, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-LSE-Retail-PBC, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "35 on Dec 20 vs 35 on Dec 21, 2026, FlexMLS saved search WSS-LP-LSE-Retail-PBC, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "135",
-            "source": "FlexMLS saved search WSS-LP-LSE-Retail-PBC, run Dec 20, 2026"
+            "value": "136",
+            "source": "FlexMLS saved search WSS-LP-LSE-Retail-PBC, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "6",
-            "source": "FlexMLS saved search WSS-LP-LSE-Retail-PBC, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-LSE-Retail-PBC, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 35
+        }
+      ]
     },
     {
       "slug": "palm-beach-county-industrial-space-for-lease",
@@ -4430,33 +4586,44 @@
       "area_label": "Palm Beach County",
       "place_name": "Palm Beach County, Florida",
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 26,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tvqa73v8,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=palm-beach-county-industrial-space-for-lease",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 26,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vdwixmw,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=palm-beach-county-industrial-space-for-lease",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 26 active listings in Palm Beach County. The median space has been on the market 146.5 days, and 11 listings have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 26 active listings in Palm Beach County, unchanged from Dec 20. The median space has been on the market 147.5 days, and 11 listings have changed their asking rent since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "26",
-            "source": "FlexMLS saved search WSS-LP-LSE-Industrial-PBC, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-LSE-Industrial-PBC, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "26 on Dec 20 vs 26 on Dec 21, 2026, FlexMLS saved search WSS-LP-LSE-Industrial-PBC, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "146.5",
-            "source": "FlexMLS saved search WSS-LP-LSE-Industrial-PBC, run Dec 20, 2026"
+            "value": "147.5",
+            "source": "FlexMLS saved search WSS-LP-LSE-Industrial-PBC, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "11",
-            "source": "FlexMLS saved search WSS-LP-LSE-Industrial-PBC, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-LSE-Industrial-PBC, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 26
+        }
+      ]
     },
     {
       "slug": "duplexes-and-rental-homes-for-sale",
@@ -4520,43 +4687,54 @@
       "criteria_verified": true,
       "source_search": "new (created 2026-12-20)",
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 1099,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tzjx3hxs,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=duplexes-and-rental-homes-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 1100,
+        "prior_count": 1099,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35vyaysvu,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=duplexes-and-rental-homes-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 1,099 active listings across Palm Beach, Broward and Miami-Dade, with a median asking price of $845,000. The median listing has been on the market 95 days, and 481 listings (44%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 1,100 active listings across Palm Beach, Broward and Miami-Dade, up 1 from Dec 20, with a median asking price of $845,000. The median listing has been on the market 95.5 days, and 481 listings (44%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "1,099",
-            "source": "FlexMLS saved search WSS-LP-MF-2to4-Duplex, run Dec 20, 2026"
+            "value": "1,100",
+            "source": "FlexMLS saved search WSS-LP-MF-2to4-Duplex, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "+1",
+            "source": "1,099 on Dec 20 vs 1,100 on Dec 21, 2026, FlexMLS saved search WSS-LP-MF-2to4-Duplex, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$845,000",
-            "source": "FlexMLS saved search WSS-LP-MF-2to4-Duplex, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-MF-2to4-Duplex, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "95",
-            "source": "FlexMLS saved search WSS-LP-MF-2to4-Duplex, run Dec 20, 2026"
+            "value": "95.5",
+            "source": "FlexMLS saved search WSS-LP-MF-2to4-Duplex, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "481",
-            "source": "FlexMLS saved search WSS-LP-MF-2to4-Duplex, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-MF-2to4-Duplex, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "44%",
-            "source": "481 of 1,099, FlexMLS saved search WSS-LP-MF-2to4-Duplex, run Dec 20, 2026"
+            "source": "481 of 1,100, FlexMLS saved search WSS-LP-MF-2to4-Duplex, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 1099
+        }
+      ]
     },
     {
       "slug": "55-plus-community-homes-for-sale",
@@ -4626,43 +4804,54 @@
       "area_label": "Palm Beach \u00b7 Broward",
       "place_name": "Palm Beach and Broward Counties, Florida",
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 6792,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tx7ltd4d,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=55-plus-community-homes-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 6790,
+        "prior_count": 6792,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35w7nw98d,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=55-plus-community-homes-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 6,792 active listings across Palm Beach and Broward, with a median asking price of $169,000. The median listing has been on the market 90 days, and 3,369 listings (50%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 6,790 active listings across Palm Beach and Broward, down 2 from Dec 20, with a median asking price of $169,000. The median listing has been on the market 91 days, and 3,359 listings (49%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "6,792",
-            "source": "FlexMLS saved search WSS-LP-RES-55Plus, run Dec 20, 2026"
+            "value": "6,790",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "-2",
+            "source": "6,792 on Dec 20 vs 6,790 on Dec 21, 2026, FlexMLS saved search WSS-LP-RES-55Plus, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$169,000",
-            "source": "FlexMLS saved search WSS-LP-RES-55Plus, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "90",
-            "source": "FlexMLS saved search WSS-LP-RES-55Plus, run Dec 20, 2026"
+            "value": "91",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "3,369",
-            "source": "FlexMLS saved search WSS-LP-RES-55Plus, run Dec 20, 2026"
+            "value": "3,359",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
-            "value": "50%",
-            "source": "3,369 of 6,792, FlexMLS saved search WSS-LP-RES-55Plus, run Dec 20, 2026"
+            "value": "49%",
+            "source": "3,359 of 6,790, FlexMLS saved search WSS-LP-RES-55Plus, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 6792
+        }
+      ]
     },
     {
       "slug": "branded-residences-for-sale",
@@ -4726,43 +4915,54 @@
       "criteria_verified": true,
       "source_search": "new (created 2026-12-20)",
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 31,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tzp8wf8o,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=branded-residences-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 31,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35w86a6pz,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=branded-residences-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 31 active listings across Palm Beach, Broward and Miami-Dade, with a median asking price of $900,000. The median listing has been on the market 195 days, and 15 listings (48%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 31 active listings across Palm Beach, Broward and Miami-Dade, unchanged from Dec 20, with a median asking price of $900,000. The median listing has been on the market 196 days, and 15 listings (48%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "31",
-            "source": "FlexMLS saved search WSS-LP-RES-Branded, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RES-Branded, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "31 on Dec 20 vs 31 on Dec 21, 2026, FlexMLS saved search WSS-LP-RES-Branded, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$900,000",
-            "source": "FlexMLS saved search WSS-LP-RES-Branded, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RES-Branded, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "195",
-            "source": "FlexMLS saved search WSS-LP-RES-Branded, run Dec 20, 2026"
+            "value": "196",
+            "source": "FlexMLS saved search WSS-LP-RES-Branded, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "15",
-            "source": "FlexMLS saved search WSS-LP-RES-Branded, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RES-Branded, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "48%",
-            "source": "15 of 31, FlexMLS saved search WSS-LP-RES-Branded, run Dec 20, 2026"
+            "source": "15 of 31, FlexMLS saved search WSS-LP-RES-Branded, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 31
+        }
+      ]
     },
     {
       "slug": "boca-raton-homes-for-sale",
@@ -4828,43 +5028,54 @@
       "area_label": "Boca Raton, Palm Beach County",
       "place_name": "Boca Raton, Florida",
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 1725,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2twqvpif1,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=boca-raton-homes-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 1724,
+        "prior_count": 1725,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35wbb9bld,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=boca-raton-homes-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 1,725 active listings in Boca Raton, with a median asking price of $595,000. The median listing has been on the market 74 days, and 786 listings (46%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 1,724 active listings in Boca Raton, down 1 from Dec 20, with a median asking price of $595,000. The median listing has been on the market 74.5 days, and 785 listings (46%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "1,725",
-            "source": "FlexMLS saved search WSS-LP-RES-BocaRaton, run Dec 20, 2026"
+            "value": "1,724",
+            "source": "FlexMLS saved search WSS-LP-RES-BocaRaton, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "-1",
+            "source": "1,725 on Dec 20 vs 1,724 on Dec 21, 2026, FlexMLS saved search WSS-LP-RES-BocaRaton, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$595,000",
-            "source": "FlexMLS saved search WSS-LP-RES-BocaRaton, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RES-BocaRaton, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "74",
-            "source": "FlexMLS saved search WSS-LP-RES-BocaRaton, run Dec 20, 2026"
+            "value": "74.5",
+            "source": "FlexMLS saved search WSS-LP-RES-BocaRaton, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "786",
-            "source": "FlexMLS saved search WSS-LP-RES-BocaRaton, run Dec 20, 2026"
+            "value": "785",
+            "source": "FlexMLS saved search WSS-LP-RES-BocaRaton, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "46%",
-            "source": "786 of 1,725, FlexMLS saved search WSS-LP-RES-BocaRaton, run Dec 20, 2026"
+            "source": "785 of 1,724, FlexMLS saved search WSS-LP-RES-BocaRaton, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 1725
+        }
+      ]
     },
     {
       "slug": "delray-beach-homes-for-sale",
@@ -4930,43 +5141,54 @@
       "area_label": "Delray Beach, Palm Beach County",
       "place_name": "Delray Beach, Florida",
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 1543,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2twt2mw5b,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=delray-beach-homes-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 1546,
+        "prior_count": 1543,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35wch4ita,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=delray-beach-homes-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 1,543 active listings in Delray Beach, with a median asking price of $299,900. The median listing has been on the market 71 days, and 717 listings (46%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 1,546 active listings in Delray Beach, up 3 from Dec 20, with a median asking price of $299,900. The median listing has been on the market 71 days, and 718 listings (46%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "1,543",
-            "source": "FlexMLS saved search WSS-LP-RES-DelrayBeach, run Dec 20, 2026"
+            "value": "1,546",
+            "source": "FlexMLS saved search WSS-LP-RES-DelrayBeach, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "+3",
+            "source": "1,543 on Dec 20 vs 1,546 on Dec 21, 2026, FlexMLS saved search WSS-LP-RES-DelrayBeach, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$299,900",
-            "source": "FlexMLS saved search WSS-LP-RES-DelrayBeach, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RES-DelrayBeach, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
             "value": "71",
-            "source": "FlexMLS saved search WSS-LP-RES-DelrayBeach, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RES-DelrayBeach, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "717",
-            "source": "FlexMLS saved search WSS-LP-RES-DelrayBeach, run Dec 20, 2026"
+            "value": "718",
+            "source": "FlexMLS saved search WSS-LP-RES-DelrayBeach, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "46%",
-            "source": "717 of 1,543, FlexMLS saved search WSS-LP-RES-DelrayBeach, run Dec 20, 2026"
+            "source": "718 of 1,546, FlexMLS saved search WSS-LP-RES-DelrayBeach, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 1543
+        }
+      ]
     },
     {
       "slug": "west-palm-beach-homes-for-sale",
@@ -5032,43 +5254,54 @@
       "area_label": "West Palm Beach, Palm Beach County",
       "place_name": "West Palm Beach, Florida",
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 1709,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2twvy7w19,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=west-palm-beach-homes-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 1708,
+        "prior_count": 1709,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35wczfpa9,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=west-palm-beach-homes-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 1,709 active listings in West Palm Beach, with a median asking price of $319,950. The median listing has been on the market 79 days, and 728 listings (43%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 1,708 active listings in West Palm Beach, down 1 from Dec 20, with a median asking price of $320,000. The median listing has been on the market 80 days, and 726 listings (43%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "1,709",
-            "source": "FlexMLS saved search WSS-LP-RES-WestPalmBeach, run Dec 20, 2026"
+            "value": "1,708",
+            "source": "FlexMLS saved search WSS-LP-RES-WestPalmBeach, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "-1",
+            "source": "1,709 on Dec 20 vs 1,708 on Dec 21, 2026, FlexMLS saved search WSS-LP-RES-WestPalmBeach, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
-            "value": "$319,950",
-            "source": "FlexMLS saved search WSS-LP-RES-WestPalmBeach, run Dec 20, 2026 (median $319,949.50, rounded to the dollar)"
+            "value": "$320,000",
+            "source": "FlexMLS saved search WSS-LP-RES-WestPalmBeach, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "79",
-            "source": "FlexMLS saved search WSS-LP-RES-WestPalmBeach, run Dec 20, 2026"
+            "value": "80",
+            "source": "FlexMLS saved search WSS-LP-RES-WestPalmBeach, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "728",
-            "source": "FlexMLS saved search WSS-LP-RES-WestPalmBeach, run Dec 20, 2026"
+            "value": "726",
+            "source": "FlexMLS saved search WSS-LP-RES-WestPalmBeach, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "43%",
-            "source": "728 of 1,709, FlexMLS saved search WSS-LP-RES-WestPalmBeach, run Dec 20, 2026"
+            "source": "726 of 1,708, FlexMLS saved search WSS-LP-RES-WestPalmBeach, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 1709
+        }
+      ]
     },
     {
       "slug": "jupiter-homes-for-sale",
@@ -5134,43 +5367,54 @@
       "area_label": "Jupiter, Palm Beach County",
       "place_name": "Jupiter, Florida",
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 511,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2twy5g5c8,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=jupiter-homes-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 513,
+        "prior_count": 511,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35we6k9qi,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=jupiter-homes-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 511 active listings in Jupiter, with a median asking price of $799,000. The median listing has been on the market 68 days, and 206 listings (40%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 513 active listings in Jupiter, up 2 from Dec 20, with a median asking price of $799,000. The median listing has been on the market 69 days, and 208 listings (41%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "511",
-            "source": "FlexMLS saved search WSS-LP-RES-Jupiter, run Dec 20, 2026"
+            "value": "513",
+            "source": "FlexMLS saved search WSS-LP-RES-Jupiter, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "+2",
+            "source": "511 on Dec 20 vs 513 on Dec 21, 2026, FlexMLS saved search WSS-LP-RES-Jupiter, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$799,000",
-            "source": "FlexMLS saved search WSS-LP-RES-Jupiter, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RES-Jupiter, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "68",
-            "source": "FlexMLS saved search WSS-LP-RES-Jupiter, run Dec 20, 2026"
+            "value": "69",
+            "source": "FlexMLS saved search WSS-LP-RES-Jupiter, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "206",
-            "source": "FlexMLS saved search WSS-LP-RES-Jupiter, run Dec 20, 2026"
+            "value": "208",
+            "source": "FlexMLS saved search WSS-LP-RES-Jupiter, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
-            "value": "40%",
-            "source": "206 of 511, FlexMLS saved search WSS-LP-RES-Jupiter, run Dec 20, 2026"
+            "value": "41%",
+            "source": "208 of 513, FlexMLS saved search WSS-LP-RES-Jupiter, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 511
+        }
+      ]
     },
     {
       "slug": "palm-beach-gardens-homes-for-sale",
@@ -5236,43 +5480,54 @@
       "area_label": "Palm Beach Gardens, Palm Beach County",
       "place_name": "Palm Beach Gardens, Florida",
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 645,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tx0zoaln,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=palm-beach-gardens-homes-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 646,
+        "prior_count": 645,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35weoyte2,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=palm-beach-gardens-homes-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 645 active listings in Palm Beach Gardens, with a median asking price of $939,700. The median listing has been on the market 68 days, and 291 listings (45%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 646 active listings in Palm Beach Gardens, up 1 from Dec 20, with a median asking price of $939,700. The median listing has been on the market 67 days, and 289 listings (45%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "645",
-            "source": "FlexMLS saved search WSS-LP-RES-PalmBeachGardens, run Dec 20, 2026"
+            "value": "646",
+            "source": "FlexMLS saved search WSS-LP-RES-PalmBeachGardens, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "+1",
+            "source": "645 on Dec 20 vs 646 on Dec 21, 2026, FlexMLS saved search WSS-LP-RES-PalmBeachGardens, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
             "value": "$939,700",
-            "source": "FlexMLS saved search WSS-LP-RES-PalmBeachGardens, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RES-PalmBeachGardens, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "68",
-            "source": "FlexMLS saved search WSS-LP-RES-PalmBeachGardens, run Dec 20, 2026"
+            "value": "67",
+            "source": "FlexMLS saved search WSS-LP-RES-PalmBeachGardens, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "291",
-            "source": "FlexMLS saved search WSS-LP-RES-PalmBeachGardens, run Dec 20, 2026"
+            "value": "289",
+            "source": "FlexMLS saved search WSS-LP-RES-PalmBeachGardens, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "45%",
-            "source": "291 of 645, FlexMLS saved search WSS-LP-RES-PalmBeachGardens, run Dec 20, 2026"
+            "source": "289 of 646, FlexMLS saved search WSS-LP-RES-PalmBeachGardens, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 645
+        }
+      ]
     },
     {
       "slug": "fort-lauderdale-homes-for-sale",
@@ -5338,43 +5593,54 @@
       "area_label": "Fort Lauderdale, Broward County",
       "place_name": "Fort Lauderdale, Florida",
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 2546,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tx36lx0e,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=fort-lauderdale-homes-for-sale",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 2549,
+        "prior_count": 2546,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35wfvkpuq,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=fort-lauderdale-homes-for-sale",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 2,546 active listings in Fort Lauderdale, with a median asking price of $659,750. The median listing has been on the market 89 days, and 1,129 listings (44%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 2,549 active listings in Fort Lauderdale, up 3 from Dec 20, with a median asking price of $659,500. The median listing has been on the market 89 days, and 1,127 listings (44%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "2,546",
-            "source": "FlexMLS saved search WSS-LP-RES-FortLauderdale, run Dec 20, 2026"
+            "value": "2,549",
+            "source": "FlexMLS saved search WSS-LP-RES-FortLauderdale, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "+3",
+            "source": "2,546 on Dec 20 vs 2,549 on Dec 21, 2026, FlexMLS saved search WSS-LP-RES-FortLauderdale, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
-            "value": "$659,750",
-            "source": "FlexMLS saved search WSS-LP-RES-FortLauderdale, run Dec 20, 2026"
+            "value": "$659,500",
+            "source": "FlexMLS saved search WSS-LP-RES-FortLauderdale, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
             "value": "89",
-            "source": "FlexMLS saved search WSS-LP-RES-FortLauderdale, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RES-FortLauderdale, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "1,129",
-            "source": "FlexMLS saved search WSS-LP-RES-FortLauderdale, run Dec 20, 2026"
+            "value": "1,127",
+            "source": "FlexMLS saved search WSS-LP-RES-FortLauderdale, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "44%",
-            "source": "1,129 of 2,546, FlexMLS saved search WSS-LP-RES-FortLauderdale, run Dec 20, 2026"
+            "source": "1,127 of 2,549, FlexMLS saved search WSS-LP-RES-FortLauderdale, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 2546
+        }
+      ]
     },
     {
       "slug": "boca-raton-homes-for-rent",
@@ -5440,38 +5706,49 @@
       "area_label": "Boca Raton, Palm Beach County",
       "place_name": "Boca Raton, Florida",
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 581,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tw2sgt7b,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=boca-raton-homes-for-rent",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 584,
+        "prior_count": 581,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35wgdqs6y,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=boca-raton-homes-for-rent",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 581 active rentals in Boca Raton, with a median asking rent of $2,750 a month. The median listing has been available 47 days, and 224 have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 584 active rentals in Boca Raton, up 3 from Dec 20, with a median asking rent of $2,750 a month. The median listing has been available 47 days, and 223 have changed their asking rent since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "581",
-            "source": "FlexMLS saved search WSS-LP-RENT-BocaRaton, run Dec 20, 2026"
+            "value": "584",
+            "source": "FlexMLS saved search WSS-LP-RENT-BocaRaton, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "+3",
+            "source": "581 on Dec 20 vs 584 on Dec 21, 2026, FlexMLS saved search WSS-LP-RENT-BocaRaton, run Dec 21, 2026"
           },
           {
             "label": "Median asking rent (monthly)",
             "value": "$2,750",
-            "source": "FlexMLS saved search WSS-LP-RENT-BocaRaton, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RENT-BocaRaton, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
             "value": "47",
-            "source": "FlexMLS saved search WSS-LP-RENT-BocaRaton, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RENT-BocaRaton, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "224",
-            "source": "FlexMLS saved search WSS-LP-RENT-BocaRaton, run Dec 20, 2026"
+            "value": "223",
+            "source": "FlexMLS saved search WSS-LP-RENT-BocaRaton, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 581
+        }
+      ]
     },
     {
       "slug": "delray-beach-homes-for-rent",
@@ -5537,38 +5814,49 @@
       "area_label": "Delray Beach, Palm Beach County",
       "place_name": "Delray Beach, Florida",
       "weekly": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "result_count": 378,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tw7mewhv,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=delray-beach-homes-for-rent",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "prior_count": 378,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35whjl1rk,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=delray-beach-homes-for-rent",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 378 active rentals in Delray Beach, with a median asking rent of $2,250 a month. The median listing has been available 48 days, and 145 have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 378 active rentals in Delray Beach, unchanged from Dec 20, with a median asking rent of $2,250 a month. The median listing has been available 49 days, and 145 have changed their asking rent since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
             "value": "378",
-            "source": "FlexMLS saved search WSS-LP-RENT-DelrayBeach, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RENT-DelrayBeach, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "0",
+            "source": "378 on Dec 20 vs 378 on Dec 21, 2026, FlexMLS saved search WSS-LP-RENT-DelrayBeach, run Dec 21, 2026"
           },
           {
             "label": "Median asking rent (monthly)",
             "value": "$2,250",
-            "source": "FlexMLS saved search WSS-LP-RENT-DelrayBeach, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RENT-DelrayBeach, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "48",
-            "source": "FlexMLS saved search WSS-LP-RENT-DelrayBeach, run Dec 20, 2026"
+            "value": "49",
+            "source": "FlexMLS saved search WSS-LP-RENT-DelrayBeach, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "145",
-            "source": "FlexMLS saved search WSS-LP-RENT-DelrayBeach, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RENT-DelrayBeach, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 378
+        }
+      ]
     },
     {
       "slug": "west-palm-beach-homes-for-rent",
@@ -5634,38 +5922,49 @@
       "area_label": "West Palm Beach, Palm Beach County",
       "place_name": "West Palm Beach, Florida",
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 688,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2twc1i2k5,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=west-palm-beach-homes-for-rent",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 691,
+        "prior_count": 688,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35wi21mul,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=west-palm-beach-homes-for-rent",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 688 active rentals in West Palm Beach, with a median asking rent of $2,050 a month. The median listing has been available 51 days, and 266 have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 691 active rentals in West Palm Beach, up 3 from Dec 20, with a median asking rent of $2,050 a month. The median listing has been available 51 days, and 268 have changed their asking rent since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "688",
-            "source": "FlexMLS saved search WSS-LP-RENT-WestPalmBeach, run Dec 20, 2026"
+            "value": "691",
+            "source": "FlexMLS saved search WSS-LP-RENT-WestPalmBeach, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "+3",
+            "source": "688 on Dec 20 vs 691 on Dec 21, 2026, FlexMLS saved search WSS-LP-RENT-WestPalmBeach, run Dec 21, 2026"
           },
           {
             "label": "Median asking rent (monthly)",
             "value": "$2,050",
-            "source": "FlexMLS saved search WSS-LP-RENT-WestPalmBeach, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RENT-WestPalmBeach, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
             "value": "51",
-            "source": "FlexMLS saved search WSS-LP-RENT-WestPalmBeach, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RENT-WestPalmBeach, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "266",
-            "source": "FlexMLS saved search WSS-LP-RENT-WestPalmBeach, run Dec 20, 2026"
+            "value": "268",
+            "source": "FlexMLS saved search WSS-LP-RENT-WestPalmBeach, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 688
+        }
+      ]
     },
     {
       "slug": "jupiter-homes-for-rent",
@@ -5731,38 +6030,49 @@
       "area_label": "Jupiter, Palm Beach County",
       "place_name": "Jupiter, Florida",
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 77,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tweb98e1,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=jupiter-homes-for-rent",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 79,
+        "prior_count": 77,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35wj72fzr,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=jupiter-homes-for-rent",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 77 active rentals in Jupiter, with a median asking rent of $3,700 a month. The median listing has been available 37 days, and 20 have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 79 active rentals in Jupiter, up 2 from Dec 20, with a median asking rent of $3,700 a month. The median listing has been available 34 days, and 20 have changed their asking rent since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "77",
-            "source": "FlexMLS saved search WSS-LP-RENT-Jupiter, run Dec 20, 2026"
+            "value": "79",
+            "source": "FlexMLS saved search WSS-LP-RENT-Jupiter, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "+2",
+            "source": "77 on Dec 20 vs 79 on Dec 21, 2026, FlexMLS saved search WSS-LP-RENT-Jupiter, run Dec 21, 2026"
           },
           {
             "label": "Median asking rent (monthly)",
             "value": "$3,700",
-            "source": "FlexMLS saved search WSS-LP-RENT-Jupiter, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RENT-Jupiter, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "37",
-            "source": "FlexMLS saved search WSS-LP-RENT-Jupiter, run Dec 20, 2026"
+            "value": "34",
+            "source": "FlexMLS saved search WSS-LP-RENT-Jupiter, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "20",
-            "source": "FlexMLS saved search WSS-LP-RENT-Jupiter, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RENT-Jupiter, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 77
+        }
+      ]
     },
     {
       "slug": "palm-beach-gardens-homes-for-rent",
@@ -5828,38 +6138,49 @@
       "area_label": "Palm Beach Gardens, Palm Beach County",
       "place_name": "Palm Beach Gardens, Florida",
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 111,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2twj8w3y2,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=palm-beach-gardens-homes-for-rent",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 108,
+        "prior_count": 111,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35wjnqc8e,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=palm-beach-gardens-homes-for-rent",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 111 active rentals in Palm Beach Gardens, with a median asking rent of $3,900 a month. The median listing has been available 42 days, and 39 have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 108 active rentals in Palm Beach Gardens, down 3 from Dec 20, with a median asking rent of $3,825 a month. The median listing has been available 43.5 days, and 38 have changed their asking rent since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "111",
-            "source": "FlexMLS saved search WSS-LP-RENT-PalmBeachGardens, run Dec 20, 2026"
+            "value": "108",
+            "source": "FlexMLS saved search WSS-LP-RENT-PalmBeachGardens, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "-3",
+            "source": "111 on Dec 20 vs 108 on Dec 21, 2026, FlexMLS saved search WSS-LP-RENT-PalmBeachGardens, run Dec 21, 2026"
           },
           {
             "label": "Median asking rent (monthly)",
-            "value": "$3,900",
-            "source": "FlexMLS saved search WSS-LP-RENT-PalmBeachGardens, run Dec 20, 2026"
+            "value": "$3,825",
+            "source": "FlexMLS saved search WSS-LP-RENT-PalmBeachGardens, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "42",
-            "source": "FlexMLS saved search WSS-LP-RENT-PalmBeachGardens, run Dec 20, 2026"
+            "value": "43.5",
+            "source": "FlexMLS saved search WSS-LP-RENT-PalmBeachGardens, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "39",
-            "source": "FlexMLS saved search WSS-LP-RENT-PalmBeachGardens, run Dec 20, 2026"
+            "value": "38",
+            "source": "FlexMLS saved search WSS-LP-RENT-PalmBeachGardens, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 111
+        }
+      ]
     },
     {
       "slug": "fort-lauderdale-homes-for-rent",
@@ -5925,38 +6246,49 @@
       "area_label": "Fort Lauderdale, Broward County",
       "place_name": "Fort Lauderdale, Florida",
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 718,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2twmit1ji,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=fort-lauderdale-homes-for-rent",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 715,
+        "prior_count": 718,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35wku6y24,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=fort-lauderdale-homes-for-rent",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 718 active rentals in Fort Lauderdale, with a median asking rent of $2,500 a month. The median listing has been available 51 days, and 274 have changed their asking rent since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 715 active rentals in Fort Lauderdale, down 3 from Dec 20, with a median asking rent of $2,500 a month. The median listing has been available 52 days, and 274 have changed their asking rent since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "718",
-            "source": "FlexMLS saved search WSS-LP-RENT-FortLauderdale, run Dec 20, 2026"
+            "value": "715",
+            "source": "FlexMLS saved search WSS-LP-RENT-FortLauderdale, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "-3",
+            "source": "718 on Dec 20 vs 715 on Dec 21, 2026, FlexMLS saved search WSS-LP-RENT-FortLauderdale, run Dec 21, 2026"
           },
           {
             "label": "Median asking rent (monthly)",
             "value": "$2,500",
-            "source": "FlexMLS saved search WSS-LP-RENT-FortLauderdale, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RENT-FortLauderdale, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "51",
-            "source": "FlexMLS saved search WSS-LP-RENT-FortLauderdale, run Dec 20, 2026"
+            "value": "52",
+            "source": "FlexMLS saved search WSS-LP-RENT-FortLauderdale, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "274",
-            "source": "FlexMLS saved search WSS-LP-RENT-FortLauderdale, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-RENT-FortLauderdale, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 718
+        }
+      ]
     },
     {
       "slug": "homes-for-sale-west-boca-raton-high-school-zone",
@@ -6022,43 +6354,54 @@
       "area_label": "Palm Beach County",
       "place_name": "Palm Beach County, Florida",
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 56,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2txc5q3dv,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=homes-for-sale-west-boca-raton-high-school-zone",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 55,
+        "prior_count": 56,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35wlbhkh2,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=homes-for-sale-west-boca-raton-high-school-zone",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 56 active listings whose MLS record names West Boca Raton Community High School, with a median asking price of $837,498. The median listing has been on the market 59.5 days, and 26 listings (46%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 55 active listings whose MLS record names West Boca Raton Community High School, down 1 from Dec 20, with a median asking price of $849,995. The median listing has been on the market 59 days, and 25 listings (45%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "56",
-            "source": "FlexMLS saved search WSS-LP-SCH-WestBocaRatonHS, run Dec 20, 2026"
+            "value": "55",
+            "source": "FlexMLS saved search WSS-LP-SCH-WestBocaRatonHS, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "-1",
+            "source": "56 on Dec 20 vs 55 on Dec 21, 2026, FlexMLS saved search WSS-LP-SCH-WestBocaRatonHS, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
-            "value": "$837,498",
-            "source": "FlexMLS saved search WSS-LP-SCH-WestBocaRatonHS, run Dec 20, 2026 (median $837,497.50, rounded to the dollar)"
+            "value": "$849,995",
+            "source": "FlexMLS saved search WSS-LP-SCH-WestBocaRatonHS, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "59.5",
-            "source": "FlexMLS saved search WSS-LP-SCH-WestBocaRatonHS, run Dec 20, 2026"
+            "value": "59",
+            "source": "FlexMLS saved search WSS-LP-SCH-WestBocaRatonHS, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "26",
-            "source": "FlexMLS saved search WSS-LP-SCH-WestBocaRatonHS, run Dec 20, 2026"
+            "value": "25",
+            "source": "FlexMLS saved search WSS-LP-SCH-WestBocaRatonHS, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
-            "value": "46%",
-            "source": "26 of 56, FlexMLS saved search WSS-LP-SCH-WestBocaRatonHS, run Dec 20, 2026"
+            "value": "45%",
+            "source": "25 of 55, FlexMLS saved search WSS-LP-SCH-WestBocaRatonHS, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 56
+        }
+      ]
     },
     {
       "slug": "homes-for-sale-spanish-river-high-school-zone",
@@ -6124,43 +6467,54 @@
       "area_label": "Palm Beach County",
       "place_name": "Palm Beach County, Florida",
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 954,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tz8hs4s0,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=homes-for-sale-spanish-river-high-school-zone",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 953,
+        "prior_count": 954,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35wmgfuj2,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=homes-for-sale-spanish-river-high-school-zone",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 954 active listings whose MLS record names Spanish River Community High School, with a median asking price of $339,950. The median listing has been on the market 76 days, and 486 listings (51%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 953 active listings whose MLS record names Spanish River Community High School, down 1 from Dec 20, with a median asking price of $339,900. The median listing has been on the market 77 days, and 483 listings (51%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "954",
-            "source": "FlexMLS saved search WSS-LP-SCH-SpanishRiverHS, run Dec 20, 2026"
+            "value": "953",
+            "source": "FlexMLS saved search WSS-LP-SCH-SpanishRiverHS, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "-1",
+            "source": "954 on Dec 20 vs 953 on Dec 21, 2026, FlexMLS saved search WSS-LP-SCH-SpanishRiverHS, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
-            "value": "$339,950",
-            "source": "FlexMLS saved search WSS-LP-SCH-SpanishRiverHS, run Dec 20, 2026"
+            "value": "$339,900",
+            "source": "FlexMLS saved search WSS-LP-SCH-SpanishRiverHS, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "76",
-            "source": "FlexMLS saved search WSS-LP-SCH-SpanishRiverHS, run Dec 20, 2026"
+            "value": "77",
+            "source": "FlexMLS saved search WSS-LP-SCH-SpanishRiverHS, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "486",
-            "source": "FlexMLS saved search WSS-LP-SCH-SpanishRiverHS, run Dec 20, 2026"
+            "value": "483",
+            "source": "FlexMLS saved search WSS-LP-SCH-SpanishRiverHS, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "51%",
-            "source": "486 of 954, FlexMLS saved search WSS-LP-SCH-SpanishRiverHS, run Dec 20, 2026"
+            "source": "483 of 953, FlexMLS saved search WSS-LP-SCH-SpanishRiverHS, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 954
+        }
+      ]
     },
     {
       "slug": "homes-for-sale-boca-raton-high-school-zone",
@@ -6226,43 +6580,54 @@
       "area_label": "Palm Beach County",
       "place_name": "Palm Beach County, Florida",
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 921,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tzai1r7r,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=homes-for-sale-boca-raton-high-school-zone",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 917,
+        "prior_count": 921,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35wmybida,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=homes-for-sale-boca-raton-high-school-zone",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 921 active listings whose MLS record names Boca Raton Community High School, with a median asking price of $848,500. The median listing has been on the market 81 days, and 423 listings (46%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 917 active listings whose MLS record names Boca Raton Community High School, down 4 from Dec 20, with a median asking price of $848,000. The median listing has been on the market 82 days, and 423 listings (46%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "921",
-            "source": "FlexMLS saved search WSS-LP-SCH-BocaRatonHS, run Dec 20, 2026"
+            "value": "917",
+            "source": "FlexMLS saved search WSS-LP-SCH-BocaRatonHS, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "-4",
+            "source": "921 on Dec 20 vs 917 on Dec 21, 2026, FlexMLS saved search WSS-LP-SCH-BocaRatonHS, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
-            "value": "$848,500",
-            "source": "FlexMLS saved search WSS-LP-SCH-BocaRatonHS, run Dec 20, 2026"
+            "value": "$848,000",
+            "source": "FlexMLS saved search WSS-LP-SCH-BocaRatonHS, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "81",
-            "source": "FlexMLS saved search WSS-LP-SCH-BocaRatonHS, run Dec 20, 2026"
+            "value": "82",
+            "source": "FlexMLS saved search WSS-LP-SCH-BocaRatonHS, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
             "value": "423",
-            "source": "FlexMLS saved search WSS-LP-SCH-BocaRatonHS, run Dec 20, 2026"
+            "source": "FlexMLS saved search WSS-LP-SCH-BocaRatonHS, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "46%",
-            "source": "423 of 921, FlexMLS saved search WSS-LP-SCH-BocaRatonHS, run Dec 20, 2026"
+            "source": "423 of 917, FlexMLS saved search WSS-LP-SCH-BocaRatonHS, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 921
+        }
+      ]
     },
     {
       "slug": "homes-for-sale-jupiter-high-school-zone",
@@ -6328,43 +6693,54 @@
       "area_label": "Palm Beach County",
       "place_name": "Palm Beach County, Florida",
       "weekly": {
-        "date": "2026-12-20",
-        "result_count": 452,
-        "mls_url": "https://www.flexmls.com/link.html?1zg2tzd3ycos,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=homes-for-sale-jupiter-high-school-zone",
-        "link_generated": "2026-12-20",
-        "link_expires": "2027-01-19",
+        "date": "2026-12-21",
+        "result_count": 455,
+        "prior_count": 452,
+        "mls_url": "https://www.flexmls.com/link.html?1zg35wo30f0d,15,1&utm_source=savingsre&utm_medium=website&utm_campaign=landing_page&utm_content=homes-for-sale-jupiter-high-school-zone",
+        "link_generated": "2026-12-21",
+        "link_expires": "2027-01-20",
         "commentary": [
-          "This week the search shows 452 active listings whose MLS record names Jupiter Community High School, with a median asking price of $819,983. The median listing has been on the market 76 days, and 199 listings (44%) have changed price since they were listed. This is the first week of this search, so there is no week-over-week change yet."
+          "This week the search shows 455 active listings whose MLS record names Jupiter Community High School, up 3 from Dec 20, with a median asking price of $819,965. The median listing has been on the market 77 days, and 200 listings (44%) have changed price since they were listed."
         ],
         "figures": [
           {
             "label": "Active listings",
-            "value": "452",
-            "source": "FlexMLS saved search WSS-LP-SCH-JupiterHS, run Dec 20, 2026"
+            "value": "455",
+            "source": "FlexMLS saved search WSS-LP-SCH-JupiterHS, run Dec 21, 2026"
+          },
+          {
+            "label": "Change in active listings since Dec 20, 2026",
+            "value": "+3",
+            "source": "452 on Dec 20 vs 455 on Dec 21, 2026, FlexMLS saved search WSS-LP-SCH-JupiterHS, run Dec 21, 2026"
           },
           {
             "label": "Median list price",
-            "value": "$819,983",
-            "source": "FlexMLS saved search WSS-LP-SCH-JupiterHS, run Dec 20, 2026 (median $819,982.50, rounded to the dollar)"
+            "value": "$819,965",
+            "source": "FlexMLS saved search WSS-LP-SCH-JupiterHS, run Dec 21, 2026"
           },
           {
             "label": "Median days on market",
-            "value": "76",
-            "source": "FlexMLS saved search WSS-LP-SCH-JupiterHS, run Dec 20, 2026"
+            "value": "77",
+            "source": "FlexMLS saved search WSS-LP-SCH-JupiterHS, run Dec 21, 2026"
           },
           {
             "label": "Listings with a price change since listing",
-            "value": "199",
-            "source": "FlexMLS saved search WSS-LP-SCH-JupiterHS, run Dec 20, 2026"
+            "value": "200",
+            "source": "FlexMLS saved search WSS-LP-SCH-JupiterHS, run Dec 21, 2026"
           },
           {
             "label": "Share of listings with a price change",
             "value": "44%",
-            "source": "199 of 452, FlexMLS saved search WSS-LP-SCH-JupiterHS, run Dec 20, 2026"
+            "source": "200 of 455, FlexMLS saved search WSS-LP-SCH-JupiterHS, run Dec 21, 2026"
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-20",
+          "result_count": 452
+        }
+      ]
     },
     {
       "slug": "boca-raton-delray-beach-home-values",
