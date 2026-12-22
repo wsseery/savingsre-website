@@ -997,6 +997,7 @@ input, select, textarea, button {
 }
 .form-group { margin-bottom: 1rem; }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+.form-row[hidden] { display: none; }
 @media (max-width: 720px) {
   .form-row { grid-template-columns: 1fr; }
 }
@@ -1524,6 +1525,7 @@ section.alerts, .alerts { border: 1px solid var(--color-border); border-left: 4p
 .alerts-inner { padding: 1.4rem 1.5rem; max-width: 680px; margin: 0 auto; }
 .alerts h2 { font-family: var(--font-display); font-size: 1.35rem; line-height: 1.2; color: var(--color-text); margin: 0 0 0.9rem; }
 .alerts-row { display: grid; grid-template-columns: 1fr auto; gap: 0.75rem; align-items: end; }
+.alerts-row[hidden] { display: none; }
 .alerts-row .form-group { margin-bottom: 0; }
 .alerts .alerts-submit { width: auto; white-space: nowrap; margin-top: 0; }
 .alerts .form-consent { font-size: 0.75rem; line-height: 1.55; color: var(--color-text-muted); margin: 0.75rem 0 0; }
