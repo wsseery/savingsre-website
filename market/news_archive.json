@@ -1,11 +1,66 @@
 {
   "meta": {
     "created": "2026-07-06",
-    "updated": "2026-12-21",
+    "updated": "2026-12-23",
     "note": "Archive of items rotated off the live market/news_data.json 16-item list. Weekly refresh APPENDS dropped items here (newest first) - never delete. Same item schema as news_data.json. Not rendered on the site; kept for content reuse, history, and a future archive/search section.",
-    "count": 288
+    "count": 293
   },
   "items": [
+    {
+      "id": 299,
+      "date": "2026-12-15",
+      "title": "Coral Gables nearly doubles allowed heights to 190.5 ft on block near Miracle Mile",
+      "summary": "The Coral Gables City Commission voted unanimously to raise allowed building heights from 97 feet to 190.5 feet, about 19 stories, on a 1-acre block of six parcels along Aragon Avenue, Salzedo Street and Le Jeune Road. The Mediterranean Bonus can add one or two more stories, or up to 25 percent more residential density. The change follows the city's 2002 plan to channel taller projects onto parallel corridors.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/15/coral-gables-ups-building-heights-near-miracle-mile/",
+      "category": "Development",
+      "importance": "medium",
+      "archivedOn": "2026-12-23"
+    },
+    {
+      "id": 298,
+      "date": "2026-12-15",
+      "title": "Florida Peninsula Insurance affiliate pays $18M for 60,600-SF Boca Raton office from AmTrust",
+      "summary": "An entity linked to Florida Peninsula Insurance Company bought the 60,600-square-foot Congress Corporate Center at 903 NW 65th Street in Boca Raton for $18 million, roughly $300 per square foot. The seller was an AmTrust Financial-linked entity, and the 3.2-acre property last traded for $5.5 million in 2010. Cushman & Wakefield represented the buyer and CBRE the seller.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/data/miami/2026/florida-peninsula-insurance-co-buys-boca-office-building/",
+      "category": "Commercial/CRE",
+      "importance": "medium",
+      "archivedOn": "2026-12-23"
+    },
+    {
+      "id": 297,
+      "date": "2026-12-15",
+      "title": "Miami's top 10 listings ask $85M+ for $1.3B combined as ultra-luxury inventory mismatch persists",
+      "summary": "The top 10 homes listed in Miami-Dade ask $85 million and up, a combined $1.3 billion, led by John Devaney's 485 West Matheson Drive estate in Key Biscayne at $237 million. Agents say buyers seeking $50 million to $100 million homes still struggle to find turnkey waterfront properties in prime locations, while some sellers are asking prices brokers call 'insane.' Brokers still describe strong demand for trophy properties.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/15/miamis-ultra-luxury-housing-market-faces-inventory-mismatch/",
+      "category": "Luxury",
+      "importance": "high",
+      "archivedOn": "2026-12-23"
+    },
+    {
+      "id": 296,
+      "date": "2026-12-11",
+      "title": "Cat Fund 'buffer layer' idea gets mixed reactions at Florida Chamber insurance summit",
+      "summary": "Patriot Select P&C CEO John Rollins proposed splitting the $17B Florida Hurricane Catastrophe Fund into a buffer layer below insurers' retention and a true backstop layer, estimating at least 5% savings to insureds with no added assessment risk. The Florida Board of Administration's Chris Spencer raised moral-hazard concerns about lowering retention. Fund officials have recently opposed similar changes, so an overhaul may be a hard sell.",
+      "source": "Insurance Journal",
+      "sourceUrl": "https://www.insurancejournal.com/news/southeast/2026/12/11/895437.htm",
+      "category": "Policy/Insurance",
+      "importance": "medium",
+      "archivedOn": "2026-12-23"
+    },
+    {
+      "id": 295,
+      "date": "2026-12-11",
+      "title": "Integra pays $30M for Venetian Islands parcels beside Standard Miami Beach site",
+      "summary": "Entities tied to Integra Investments, planned developer of the Standard Spa, Miami Beach expansion, bought 0.9 acres near 40 Island Avenue for a combined $30 million in early December, per records and Vizzda. Includes a 30-unit building at 36 Island Ave and a $22M house at 10 Farrey Lane. TRD says the purchases are likely tied to the larger redevelopment.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/11/integra-buys-waterfront-land-near-standard-miami-beach-project/",
+      "category": "Development",
+      "importance": "medium",
+      "archivedOn": "2026-12-23"
+    },
     {
       "id": 294,
       "date": "2026-12-11",
