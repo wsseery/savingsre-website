@@ -5075,7 +5075,9 @@
           "date": "2026-12-20",
           "result_count": 1725
         }
-      ]
+      ],
+      "city": "boca-raton",
+      "intent": "buy"
     },
     {
       "slug": "delray-beach-homes-for-sale",
@@ -5188,7 +5190,9 @@
           "date": "2026-12-20",
           "result_count": 1543
         }
-      ]
+      ],
+      "city": "delray-beach",
+      "intent": "buy"
     },
     {
       "slug": "west-palm-beach-homes-for-sale",
@@ -5301,7 +5305,9 @@
           "date": "2026-12-20",
           "result_count": 1709
         }
-      ]
+      ],
+      "city": "west-palm-beach",
+      "intent": "buy"
     },
     {
       "slug": "jupiter-homes-for-sale",
@@ -5414,7 +5420,9 @@
           "date": "2026-12-20",
           "result_count": 511
         }
-      ]
+      ],
+      "city": "jupiter",
+      "intent": "buy"
     },
     {
       "slug": "palm-beach-gardens-homes-for-sale",
@@ -5527,7 +5535,9 @@
           "date": "2026-12-20",
           "result_count": 645
         }
-      ]
+      ],
+      "city": "palm-beach-gardens",
+      "intent": "buy"
     },
     {
       "slug": "fort-lauderdale-homes-for-sale",
@@ -5640,7 +5650,9 @@
           "date": "2026-12-20",
           "result_count": 2546
         }
-      ]
+      ],
+      "city": "fort-lauderdale",
+      "intent": "buy"
     },
     {
       "slug": "boca-raton-homes-for-rent",
@@ -5748,7 +5760,9 @@
           "date": "2026-12-20",
           "result_count": 581
         }
-      ]
+      ],
+      "city": "boca-raton",
+      "intent": "rent"
     },
     {
       "slug": "delray-beach-homes-for-rent",
@@ -5856,7 +5870,9 @@
           "date": "2026-12-20",
           "result_count": 378
         }
-      ]
+      ],
+      "city": "delray-beach",
+      "intent": "rent"
     },
     {
       "slug": "west-palm-beach-homes-for-rent",
@@ -5964,7 +5980,9 @@
           "date": "2026-12-20",
           "result_count": 688
         }
-      ]
+      ],
+      "city": "west-palm-beach",
+      "intent": "rent"
     },
     {
       "slug": "jupiter-homes-for-rent",
@@ -6072,7 +6090,9 @@
           "date": "2026-12-20",
           "result_count": 77
         }
-      ]
+      ],
+      "city": "jupiter",
+      "intent": "rent"
     },
     {
       "slug": "palm-beach-gardens-homes-for-rent",
@@ -6180,7 +6200,9 @@
           "date": "2026-12-20",
           "result_count": 111
         }
-      ]
+      ],
+      "city": "palm-beach-gardens",
+      "intent": "rent"
     },
     {
       "slug": "fort-lauderdale-homes-for-rent",
@@ -6288,7 +6310,9 @@
           "date": "2026-12-20",
           "result_count": 718
         }
-      ]
+      ],
+      "city": "fort-lauderdale",
+      "intent": "rent"
     },
     {
       "slug": "homes-for-sale-west-boca-raton-high-school-zone",
@@ -7016,6 +7040,1181 @@
       },
       "no_alerts": true,
       "hub_meta": "For landlords \u00b7 current asking rents"
+    },
+    {
+      "slug": "boca-raton-investment-property-for-sale",
+      "search_name": "WSS-LP-INV-BocaRaton",
+      "category": "multifamily",
+      "short": "Boca Raton Duplexes & Fourplexes for Sale",
+      "h1": "Boca Raton Duplexes, Triplexes & Fourplexes for Sale",
+      "title": "Boca Raton Investment Property for Sale: 2\u20134 Units",
+      "description": "Duplexes, triplexes and fourplexes for sale in Boca Raton, FL. Weekly count, median price, price per unit and a link to every active listing.",
+      "subhead": "Two-to-four-unit rental properties for sale in Boca Raton, updated every week.",
+      "image": {
+        "file": "small-mf.svg",
+        "alt": "Illustration of a small two-story duplex"
+      },
+      "intro": [
+        "This search tracks residential income property with two to four units, duplexes, triplexes and fourplexes, for sale in the city of Boca Raton, Palm Beach County, at any price.",
+        "Two-to-four-unit property can be financed with residential mortgages, and some buyers live in one unit and rent the others. Bill helps compare each listing's current rents, leases, insurance and condition.",
+        "Each week the search is re-run, and this page shows the current count, the median price and a link to every active listing. For buildings with five or more units, see the links below."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Boca Raton (Palm Beach County)"
+        ],
+        [
+          "Property type",
+          "Residential income"
+        ],
+        [
+          "Units",
+          "2 to 4"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Can I live in one unit and rent the others?",
+          "Many buyers do. Loan programs for owner-occupied two-to-four-unit property have their own rules on down payment and how rental income is counted, so talk with a lender early."
+        ],
+        [
+          "What should I check on a duplex or fourplex?",
+          "Current leases and rents, security deposits, separate meters, the age of the roof and systems, insurance cost and wind mitigation, and any open permits."
+        ],
+        [
+          "Why do few listings show a cap rate?",
+          "A cap rate needs net operating income. Many small listings report rent but not expenses, so Bill requests the rent roll and expenses for any listing you want to compare."
+        ],
+        [
+          "Where are buildings with five or more units?",
+          "On the apartment buildings (5+ units) and Florida apartment buildings searches linked below."
+        ]
+      ],
+      "related": [
+        "boca-raton-homes-for-sale",
+        "duplexes-and-rental-homes-for-sale",
+        "apartment-buildings-5-plus-units",
+        "florida-apartment-buildings-for-sale"
+      ],
+      "agile_tag": "seg-inv-town-boca-raton",
+      "form_placeholder": "e.g. fourplex in Boca Raton under $1.2M with current rent roll",
+      "intent": "invest",
+      "new_search": true,
+      "criteria_verified": false,
+      "hold": true,
+      "city": "boca-raton",
+      "area_label": "Boca Raton, Palm Beach County",
+      "place_name": "Boca Raton, Florida",
+      "held_reason": "Awaiting FlexMLS saved search figures and public link (handoff 2026-12-23_1150_savingsre_city-landing-pages-wave1_5e2c)"
+    },
+    {
+      "slug": "delray-beach-investment-property-for-sale",
+      "search_name": "WSS-LP-INV-DelrayBeach",
+      "category": "multifamily",
+      "short": "Delray Beach Duplexes & Fourplexes for Sale",
+      "h1": "Delray Beach Duplexes, Triplexes & Fourplexes for Sale",
+      "title": "Delray Beach Investment Property for Sale: 2\u20134 Units",
+      "description": "Duplexes, triplexes and fourplexes for sale in Delray Beach, FL. Weekly count, median price, price per unit and a link to every active listing.",
+      "subhead": "Two-to-four-unit rental properties for sale in Delray Beach, updated every week.",
+      "image": {
+        "file": "small-mf.svg",
+        "alt": "Illustration of a small two-story duplex"
+      },
+      "intro": [
+        "This search tracks residential income property with two to four units, duplexes, triplexes and fourplexes, for sale in the city of Delray Beach, Palm Beach County, at any price.",
+        "Two-to-four-unit property can be financed with residential mortgages, and some buyers live in one unit and rent the others. Bill helps compare each listing's current rents, leases, insurance and condition.",
+        "Each week the search is re-run, and this page shows the current count, the median price and a link to every active listing. For buildings with five or more units, see the links below."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Delray Beach (Palm Beach County)"
+        ],
+        [
+          "Property type",
+          "Residential income"
+        ],
+        [
+          "Units",
+          "2 to 4"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Can I live in one unit and rent the others?",
+          "Many buyers do. Loan programs for owner-occupied two-to-four-unit property have their own rules on down payment and how rental income is counted, so talk with a lender early."
+        ],
+        [
+          "What should I check on a duplex or fourplex?",
+          "Current leases and rents, security deposits, separate meters, the age of the roof and systems, insurance cost and wind mitigation, and any open permits."
+        ],
+        [
+          "Why do few listings show a cap rate?",
+          "A cap rate needs net operating income. Many small listings report rent but not expenses, so Bill requests the rent roll and expenses for any listing you want to compare."
+        ],
+        [
+          "Where are buildings with five or more units?",
+          "On the apartment buildings (5+ units) and Florida apartment buildings searches linked below."
+        ]
+      ],
+      "related": [
+        "delray-beach-homes-for-sale",
+        "duplexes-and-rental-homes-for-sale",
+        "apartment-buildings-5-plus-units",
+        "florida-apartment-buildings-for-sale"
+      ],
+      "agile_tag": "seg-inv-town-delray-beach",
+      "form_placeholder": "e.g. fourplex in Delray Beach under $1.2M with current rent roll",
+      "intent": "invest",
+      "new_search": true,
+      "criteria_verified": false,
+      "hold": true,
+      "city": "delray-beach",
+      "area_label": "Delray Beach, Palm Beach County",
+      "place_name": "Delray Beach, Florida",
+      "held_reason": "Awaiting FlexMLS saved search figures and public link (handoff 2026-12-23_1150_savingsre_city-landing-pages-wave1_5e2c)"
+    },
+    {
+      "slug": "jupiter-investment-property-for-sale",
+      "search_name": "WSS-LP-INV-Jupiter",
+      "category": "multifamily",
+      "short": "Jupiter Duplexes & Fourplexes for Sale",
+      "h1": "Jupiter Duplexes, Triplexes & Fourplexes for Sale",
+      "title": "Jupiter Investment Property for Sale: 2\u20134 Units",
+      "description": "Duplexes, triplexes and fourplexes for sale in Jupiter, FL. Weekly count, median price, price per unit and a link to every active listing.",
+      "subhead": "Two-to-four-unit rental properties for sale in Jupiter, updated every week.",
+      "image": {
+        "file": "small-mf.svg",
+        "alt": "Illustration of a small two-story duplex"
+      },
+      "intro": [
+        "This search tracks residential income property with two to four units, duplexes, triplexes and fourplexes, for sale in the city of Jupiter, Palm Beach County, at any price.",
+        "Two-to-four-unit property can be financed with residential mortgages, and some buyers live in one unit and rent the others. Bill helps compare each listing's current rents, leases, insurance and condition.",
+        "Each week the search is re-run, and this page shows the current count, the median price and a link to every active listing. For buildings with five or more units, see the links below."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Jupiter (Palm Beach County)"
+        ],
+        [
+          "Property type",
+          "Residential income"
+        ],
+        [
+          "Units",
+          "2 to 4"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Can I live in one unit and rent the others?",
+          "Many buyers do. Loan programs for owner-occupied two-to-four-unit property have their own rules on down payment and how rental income is counted, so talk with a lender early."
+        ],
+        [
+          "What should I check on a duplex or fourplex?",
+          "Current leases and rents, security deposits, separate meters, the age of the roof and systems, insurance cost and wind mitigation, and any open permits."
+        ],
+        [
+          "Why do few listings show a cap rate?",
+          "A cap rate needs net operating income. Many small listings report rent but not expenses, so Bill requests the rent roll and expenses for any listing you want to compare."
+        ],
+        [
+          "Where are buildings with five or more units?",
+          "On the apartment buildings (5+ units) and Florida apartment buildings searches linked below."
+        ]
+      ],
+      "related": [
+        "jupiter-homes-for-sale",
+        "duplexes-and-rental-homes-for-sale",
+        "apartment-buildings-5-plus-units",
+        "florida-apartment-buildings-for-sale"
+      ],
+      "agile_tag": "seg-inv-town-jupiter",
+      "form_placeholder": "e.g. fourplex in Jupiter under $1.2M with current rent roll",
+      "intent": "invest",
+      "new_search": true,
+      "criteria_verified": false,
+      "hold": true,
+      "city": "jupiter",
+      "area_label": "Jupiter, Palm Beach County",
+      "place_name": "Jupiter, Florida",
+      "held_reason": "Awaiting FlexMLS saved search figures and public link (handoff 2026-12-23_1150_savingsre_city-landing-pages-wave1_5e2c)"
+    },
+    {
+      "slug": "palm-beach-gardens-investment-property-for-sale",
+      "search_name": "WSS-LP-INV-PalmBeachGardens",
+      "category": "multifamily",
+      "short": "Palm Beach Gardens Duplexes & Fourplexes for Sale",
+      "h1": "Palm Beach Gardens Duplexes, Triplexes & Fourplexes for Sale",
+      "title": "Palm Beach Gardens Investment Property for Sale: 2\u20134 Units",
+      "description": "Duplexes, triplexes and fourplexes for sale in Palm Beach Gardens, FL. Weekly count, median price, price per unit and a link to every active listing.",
+      "subhead": "Two-to-four-unit rental properties for sale in Palm Beach Gardens, updated every week.",
+      "image": {
+        "file": "small-mf.svg",
+        "alt": "Illustration of a small two-story duplex"
+      },
+      "intro": [
+        "This search tracks residential income property with two to four units, duplexes, triplexes and fourplexes, for sale in the city of Palm Beach Gardens, Palm Beach County, at any price.",
+        "Two-to-four-unit property can be financed with residential mortgages, and some buyers live in one unit and rent the others. Bill helps compare each listing's current rents, leases, insurance and condition.",
+        "Each week the search is re-run, and this page shows the current count, the median price and a link to every active listing. For buildings with five or more units, see the links below."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Palm Beach Gardens (Palm Beach County)"
+        ],
+        [
+          "Property type",
+          "Residential income"
+        ],
+        [
+          "Units",
+          "2 to 4"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Can I live in one unit and rent the others?",
+          "Many buyers do. Loan programs for owner-occupied two-to-four-unit property have their own rules on down payment and how rental income is counted, so talk with a lender early."
+        ],
+        [
+          "What should I check on a duplex or fourplex?",
+          "Current leases and rents, security deposits, separate meters, the age of the roof and systems, insurance cost and wind mitigation, and any open permits."
+        ],
+        [
+          "Why do few listings show a cap rate?",
+          "A cap rate needs net operating income. Many small listings report rent but not expenses, so Bill requests the rent roll and expenses for any listing you want to compare."
+        ],
+        [
+          "Where are buildings with five or more units?",
+          "On the apartment buildings (5+ units) and Florida apartment buildings searches linked below."
+        ]
+      ],
+      "related": [
+        "palm-beach-gardens-homes-for-sale",
+        "duplexes-and-rental-homes-for-sale",
+        "apartment-buildings-5-plus-units",
+        "florida-apartment-buildings-for-sale"
+      ],
+      "agile_tag": "seg-inv-town-palm-beach-gardens",
+      "form_placeholder": "e.g. fourplex in Palm Beach Gardens under $1.2M with current rent roll",
+      "intent": "invest",
+      "new_search": true,
+      "criteria_verified": false,
+      "hold": true,
+      "city": "palm-beach-gardens",
+      "area_label": "Palm Beach Gardens, Palm Beach County",
+      "place_name": "Palm Beach Gardens, Florida",
+      "held_reason": "Awaiting FlexMLS saved search figures and public link (handoff 2026-12-23_1150_savingsre_city-landing-pages-wave1_5e2c)"
+    },
+    {
+      "slug": "fort-lauderdale-investment-property-for-sale",
+      "search_name": "WSS-LP-INV-FortLauderdale",
+      "category": "multifamily",
+      "short": "Fort Lauderdale Duplexes & Fourplexes for Sale",
+      "h1": "Fort Lauderdale Duplexes, Triplexes & Fourplexes for Sale",
+      "title": "Fort Lauderdale Investment Property for Sale: 2\u20134 Units",
+      "description": "Duplexes, triplexes and fourplexes for sale in Fort Lauderdale, FL. Weekly count, median price, price per unit and a link to every active listing.",
+      "subhead": "Two-to-four-unit rental properties for sale in Fort Lauderdale, updated every week.",
+      "image": {
+        "file": "small-mf.svg",
+        "alt": "Illustration of a small two-story duplex"
+      },
+      "intro": [
+        "This search tracks residential income property with two to four units, duplexes, triplexes and fourplexes, for sale in the city of Fort Lauderdale, Broward County, at any price.",
+        "Two-to-four-unit property can be financed with residential mortgages, and some buyers live in one unit and rent the others. Bill helps compare each listing's current rents, leases, insurance and condition.",
+        "Each week the search is re-run, and this page shows the current count, the median price and a link to every active listing. For buildings with five or more units, see the links below."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Fort Lauderdale (Broward County)"
+        ],
+        [
+          "Property type",
+          "Residential income"
+        ],
+        [
+          "Units",
+          "2 to 4"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Can I live in one unit and rent the others?",
+          "Many buyers do. Loan programs for owner-occupied two-to-four-unit property have their own rules on down payment and how rental income is counted, so talk with a lender early."
+        ],
+        [
+          "What should I check on a duplex or fourplex?",
+          "Current leases and rents, security deposits, separate meters, the age of the roof and systems, insurance cost and wind mitigation, and any open permits."
+        ],
+        [
+          "Why do few listings show a cap rate?",
+          "A cap rate needs net operating income. Many small listings report rent but not expenses, so Bill requests the rent roll and expenses for any listing you want to compare."
+        ],
+        [
+          "Where are buildings with five or more units?",
+          "On the apartment buildings (5+ units) and Florida apartment buildings searches linked below."
+        ]
+      ],
+      "related": [
+        "fort-lauderdale-homes-for-sale",
+        "duplexes-and-rental-homes-for-sale",
+        "apartment-buildings-5-plus-units",
+        "florida-apartment-buildings-for-sale"
+      ],
+      "agile_tag": "seg-inv-town-fort-lauderdale",
+      "form_placeholder": "e.g. fourplex in Fort Lauderdale under $1.2M with current rent roll",
+      "intent": "invest",
+      "new_search": true,
+      "criteria_verified": false,
+      "hold": true,
+      "city": "fort-lauderdale",
+      "area_label": "Fort Lauderdale, Broward County",
+      "place_name": "Fort Lauderdale, Florida",
+      "held_reason": "Awaiting FlexMLS saved search figures and public link (handoff 2026-12-23_1150_savingsre_city-landing-pages-wave1_5e2c)"
+    },
+    {
+      "slug": "boynton-beach-homes-for-sale",
+      "search_name": "WSS-LP-RES-BoyntonBeach",
+      "category": "residential-sale",
+      "short": "Boynton Beach Homes for Sale",
+      "h1": "Boynton Beach Homes & Condos for Sale",
+      "title": "Boynton Beach Homes for Sale: Houses, Condos & Townhomes",
+      "description": "Boynton Beach, FL homes for sale: single-family houses, condos and townhomes. Weekly count, median price and a link to every active MLS listing.",
+      "subhead": "Every active home, condo and townhome listed for sale in Boynton Beach, updated weekly.",
+      "image": {
+        "file": "luxury-home.svg",
+        "alt": "Illustration of a Mediterranean-style home with palm trees"
+      },
+      "intro": [
+        "This search tracks every active residential listing in the city of Boynton Beach, Palm Beach County: single-family homes, condominiums, townhomes and villas at any price.",
+        "Prices, association rules and flood zones can differ a lot from one Boynton Beach neighborhood to the next. Bill helps buyers narrow the search, compare recent sales nearby, and review insurance, association and inspection details before making an offer.",
+        "Each week the search is re-run, and this page shows the current count, the median asking price and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Boynton Beach (Palm Beach County)"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Price",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Does this include condos and townhomes in Boynton Beach?",
+          "Yes. It includes every residential property type in the MLS: single-family homes, condominiums, townhomes and villas. Ask Bill to narrow it by type, price or neighborhood."
+        ],
+        [
+          "How is the city decided?",
+          "By the City field on each MLS listing. Some addresses with a city mailing address are outside the city limits and may be listed under a different city or unincorporated area."
+        ],
+        [
+          "What should I budget for besides the price?",
+          "Closing costs, homeowners and flood insurance, property taxes and any association fees or assessments. Insurance can vary a lot by age, roof and flood zone, so get quotes early."
+        ]
+      ],
+      "related": [
+        "boynton-beach-homes-for-rent",
+        "boynton-beach-investment-property-for-sale",
+        "luxury-homes-for-sale",
+        "condos-for-sale-under-500k"
+      ],
+      "agile_tag": "seg-res-town-boynton-beach",
+      "form_placeholder": "e.g. 3-bed home under $600K in Boynton Beach, pool, no HOA",
+      "intent": "buy",
+      "new_search": true,
+      "criteria_verified": false,
+      "hold": true,
+      "city": "boynton-beach",
+      "area_label": "Boynton Beach, Palm Beach County",
+      "place_name": "Boynton Beach, Florida",
+      "held_reason": "Awaiting FlexMLS saved search figures and public link (handoff 2026-12-23_1150_savingsre_city-landing-pages-wave1_5e2c)"
+    },
+    {
+      "slug": "boynton-beach-homes-for-rent",
+      "search_name": "WSS-LP-RENT-BoyntonBeach",
+      "category": "residential-lease",
+      "short": "Boynton Beach Homes for Rent",
+      "h1": "Boynton Beach Homes & Apartments for Rent",
+      "title": "Boynton Beach Homes for Rent: Houses, Condos & Apartments",
+      "description": "Boynton Beach, FL homes, condos and apartments for rent on an annual lease. Weekly count, median rent and a link to every active MLS rental.",
+      "subhead": "Every annual-lease home, condo and townhome for rent in Boynton Beach, updated weekly.",
+      "image": {
+        "file": "sfr-rent.svg",
+        "alt": "Illustration of a single-family home with a lawn and palm trees"
+      },
+      "intro": [
+        "This search tracks every active annual-lease rental (one year or more) in the city of Boynton Beach, Palm Beach County: single-family homes, condominiums, townhomes and apartments, at any rent.",
+        "Many condos and communities require an association application before move-in, which can add time. Bill helps renters shortlist homes, arrange showings and get applications in order. In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign.",
+        "Each week the search is re-run, and this page shows the current count, the median asking rent and a link to every active rental."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Boynton Beach (Palm Beach County)"
+        ],
+        [
+          "Lease",
+          "Annual (1 year or more)"
+        ],
+        [
+          "Rent",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Who pays the agent fee on a rental?",
+          "In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign."
+        ],
+        [
+          "What do I need to apply?",
+          "Typically a photo ID, proof of income, and consent to credit and background checks. Many condos and communities also require an association application and approval, which can take extra time."
+        ],
+        [
+          "Are seasonal or short-term rentals included?",
+          "No, this search is annual leases only. See the seasonal furnished rentals search for monthly and seasonal stays."
+        ]
+      ],
+      "related": [
+        "boynton-beach-homes-for-sale",
+        "homes-for-rent",
+        "seasonal-furnished-rentals",
+        "ocean-view-rentals"
+      ],
+      "agile_tag": "seg-rent-town-boynton-beach",
+      "form_placeholder": "e.g. 2-bed condo under $2,800 in Boynton Beach, pets OK, May move-in",
+      "intent": "rent",
+      "new_search": true,
+      "criteria_verified": false,
+      "hold": true,
+      "city": "boynton-beach",
+      "area_label": "Boynton Beach, Palm Beach County",
+      "place_name": "Boynton Beach, Florida",
+      "held_reason": "Awaiting FlexMLS saved search figures and public link (handoff 2026-12-23_1150_savingsre_city-landing-pages-wave1_5e2c)"
+    },
+    {
+      "slug": "boynton-beach-investment-property-for-sale",
+      "search_name": "WSS-LP-INV-BoyntonBeach",
+      "category": "multifamily",
+      "short": "Boynton Beach Duplexes & Fourplexes for Sale",
+      "h1": "Boynton Beach Duplexes, Triplexes & Fourplexes for Sale",
+      "title": "Boynton Beach Investment Property for Sale: 2\u20134 Units",
+      "description": "Duplexes, triplexes and fourplexes for sale in Boynton Beach, FL. Weekly count, median price, price per unit and a link to every active listing.",
+      "subhead": "Two-to-four-unit rental properties for sale in Boynton Beach, updated every week.",
+      "image": {
+        "file": "small-mf.svg",
+        "alt": "Illustration of a small two-story duplex"
+      },
+      "intro": [
+        "This search tracks residential income property with two to four units, duplexes, triplexes and fourplexes, for sale in the city of Boynton Beach, Palm Beach County, at any price.",
+        "Two-to-four-unit property can be financed with residential mortgages, and some buyers live in one unit and rent the others. Bill helps compare each listing's current rents, leases, insurance and condition.",
+        "Each week the search is re-run, and this page shows the current count, the median price and a link to every active listing. For buildings with five or more units, see the links below."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Boynton Beach (Palm Beach County)"
+        ],
+        [
+          "Property type",
+          "Residential income"
+        ],
+        [
+          "Units",
+          "2 to 4"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Can I live in one unit and rent the others?",
+          "Many buyers do. Loan programs for owner-occupied two-to-four-unit property have their own rules on down payment and how rental income is counted, so talk with a lender early."
+        ],
+        [
+          "What should I check on a duplex or fourplex?",
+          "Current leases and rents, security deposits, separate meters, the age of the roof and systems, insurance cost and wind mitigation, and any open permits."
+        ],
+        [
+          "Why do few listings show a cap rate?",
+          "A cap rate needs net operating income. Many small listings report rent but not expenses, so Bill requests the rent roll and expenses for any listing you want to compare."
+        ],
+        [
+          "Where are buildings with five or more units?",
+          "On the apartment buildings (5+ units) and Florida apartment buildings searches linked below."
+        ]
+      ],
+      "related": [
+        "boynton-beach-homes-for-sale",
+        "duplexes-and-rental-homes-for-sale",
+        "apartment-buildings-5-plus-units",
+        "florida-apartment-buildings-for-sale"
+      ],
+      "agile_tag": "seg-inv-town-boynton-beach",
+      "form_placeholder": "e.g. fourplex in Boynton Beach under $1.2M with current rent roll",
+      "intent": "invest",
+      "new_search": true,
+      "criteria_verified": false,
+      "hold": true,
+      "city": "boynton-beach",
+      "area_label": "Boynton Beach, Palm Beach County",
+      "place_name": "Boynton Beach, Florida",
+      "held_reason": "Awaiting FlexMLS saved search figures and public link (handoff 2026-12-23_1150_savingsre_city-landing-pages-wave1_5e2c)"
+    },
+    {
+      "slug": "pompano-beach-homes-for-sale",
+      "search_name": "WSS-LP-RES-PompanoBeach",
+      "category": "residential-sale",
+      "short": "Pompano Beach Homes for Sale",
+      "h1": "Pompano Beach Homes & Condos for Sale",
+      "title": "Pompano Beach Homes for Sale: Houses, Condos & Townhomes",
+      "description": "Pompano Beach, FL homes for sale: single-family houses, condos and townhomes. Weekly count, median price and a link to every active MLS listing.",
+      "subhead": "Every active home, condo and townhome listed for sale in Pompano Beach, updated weekly.",
+      "image": {
+        "file": "luxury-home.svg",
+        "alt": "Illustration of a Mediterranean-style home with palm trees"
+      },
+      "intro": [
+        "This search tracks every active residential listing in the city of Pompano Beach, Broward County: single-family homes, condominiums, townhomes and villas at any price.",
+        "Prices, association rules and flood zones can differ a lot from one Pompano Beach neighborhood to the next. Bill helps buyers narrow the search, compare recent sales nearby, and review insurance, association and inspection details before making an offer.",
+        "Each week the search is re-run, and this page shows the current count, the median asking price and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Pompano Beach (Broward County)"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Price",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Does this include condos and townhomes in Pompano Beach?",
+          "Yes. It includes every residential property type in the MLS: single-family homes, condominiums, townhomes and villas. Ask Bill to narrow it by type, price or neighborhood."
+        ],
+        [
+          "How is the city decided?",
+          "By the City field on each MLS listing. Some addresses with a city mailing address are outside the city limits and may be listed under a different city or unincorporated area."
+        ],
+        [
+          "What should I budget for besides the price?",
+          "Closing costs, homeowners and flood insurance, property taxes and any association fees or assessments. Insurance can vary a lot by age, roof and flood zone, so get quotes early."
+        ]
+      ],
+      "related": [
+        "pompano-beach-homes-for-rent",
+        "pompano-beach-investment-property-for-sale",
+        "luxury-homes-for-sale",
+        "condos-for-sale-under-500k"
+      ],
+      "agile_tag": "seg-res-town-pompano-beach",
+      "form_placeholder": "e.g. 3-bed home under $600K in Pompano Beach, pool, no HOA",
+      "intent": "buy",
+      "new_search": true,
+      "criteria_verified": false,
+      "hold": true,
+      "city": "pompano-beach",
+      "area_label": "Pompano Beach, Broward County",
+      "place_name": "Pompano Beach, Florida",
+      "held_reason": "Awaiting FlexMLS saved search figures and public link (handoff 2026-12-23_1150_savingsre_city-landing-pages-wave1_5e2c)"
+    },
+    {
+      "slug": "pompano-beach-homes-for-rent",
+      "search_name": "WSS-LP-RENT-PompanoBeach",
+      "category": "residential-lease",
+      "short": "Pompano Beach Homes for Rent",
+      "h1": "Pompano Beach Homes & Apartments for Rent",
+      "title": "Pompano Beach Homes for Rent: Houses, Condos & Apartments",
+      "description": "Pompano Beach, FL homes, condos and apartments for rent on an annual lease. Weekly count, median rent and a link to every active MLS rental.",
+      "subhead": "Every annual-lease home, condo and townhome for rent in Pompano Beach, updated weekly.",
+      "image": {
+        "file": "sfr-rent.svg",
+        "alt": "Illustration of a single-family home with a lawn and palm trees"
+      },
+      "intro": [
+        "This search tracks every active annual-lease rental (one year or more) in the city of Pompano Beach, Broward County: single-family homes, condominiums, townhomes and apartments, at any rent.",
+        "Many condos and communities require an association application before move-in, which can add time. Bill helps renters shortlist homes, arrange showings and get applications in order. In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign.",
+        "Each week the search is re-run, and this page shows the current count, the median asking rent and a link to every active rental."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Pompano Beach (Broward County)"
+        ],
+        [
+          "Lease",
+          "Annual (1 year or more)"
+        ],
+        [
+          "Rent",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Who pays the agent fee on a rental?",
+          "In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign."
+        ],
+        [
+          "What do I need to apply?",
+          "Typically a photo ID, proof of income, and consent to credit and background checks. Many condos and communities also require an association application and approval, which can take extra time."
+        ],
+        [
+          "Are seasonal or short-term rentals included?",
+          "No, this search is annual leases only. See the seasonal furnished rentals search for monthly and seasonal stays."
+        ]
+      ],
+      "related": [
+        "pompano-beach-homes-for-sale",
+        "homes-for-rent",
+        "seasonal-furnished-rentals",
+        "ocean-view-rentals"
+      ],
+      "agile_tag": "seg-rent-town-pompano-beach",
+      "form_placeholder": "e.g. 2-bed condo under $2,800 in Pompano Beach, pets OK, May move-in",
+      "intent": "rent",
+      "new_search": true,
+      "criteria_verified": false,
+      "hold": true,
+      "city": "pompano-beach",
+      "area_label": "Pompano Beach, Broward County",
+      "place_name": "Pompano Beach, Florida",
+      "held_reason": "Awaiting FlexMLS saved search figures and public link (handoff 2026-12-23_1150_savingsre_city-landing-pages-wave1_5e2c)"
+    },
+    {
+      "slug": "pompano-beach-investment-property-for-sale",
+      "search_name": "WSS-LP-INV-PompanoBeach",
+      "category": "multifamily",
+      "short": "Pompano Beach Duplexes & Fourplexes for Sale",
+      "h1": "Pompano Beach Duplexes, Triplexes & Fourplexes for Sale",
+      "title": "Pompano Beach Investment Property for Sale: 2\u20134 Units",
+      "description": "Duplexes, triplexes and fourplexes for sale in Pompano Beach, FL. Weekly count, median price, price per unit and a link to every active listing.",
+      "subhead": "Two-to-four-unit rental properties for sale in Pompano Beach, updated every week.",
+      "image": {
+        "file": "small-mf.svg",
+        "alt": "Illustration of a small two-story duplex"
+      },
+      "intro": [
+        "This search tracks residential income property with two to four units, duplexes, triplexes and fourplexes, for sale in the city of Pompano Beach, Broward County, at any price.",
+        "Two-to-four-unit property can be financed with residential mortgages, and some buyers live in one unit and rent the others. Bill helps compare each listing's current rents, leases, insurance and condition.",
+        "Each week the search is re-run, and this page shows the current count, the median price and a link to every active listing. For buildings with five or more units, see the links below."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Pompano Beach (Broward County)"
+        ],
+        [
+          "Property type",
+          "Residential income"
+        ],
+        [
+          "Units",
+          "2 to 4"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Can I live in one unit and rent the others?",
+          "Many buyers do. Loan programs for owner-occupied two-to-four-unit property have their own rules on down payment and how rental income is counted, so talk with a lender early."
+        ],
+        [
+          "What should I check on a duplex or fourplex?",
+          "Current leases and rents, security deposits, separate meters, the age of the roof and systems, insurance cost and wind mitigation, and any open permits."
+        ],
+        [
+          "Why do few listings show a cap rate?",
+          "A cap rate needs net operating income. Many small listings report rent but not expenses, so Bill requests the rent roll and expenses for any listing you want to compare."
+        ],
+        [
+          "Where are buildings with five or more units?",
+          "On the apartment buildings (5+ units) and Florida apartment buildings searches linked below."
+        ]
+      ],
+      "related": [
+        "pompano-beach-homes-for-sale",
+        "duplexes-and-rental-homes-for-sale",
+        "apartment-buildings-5-plus-units",
+        "florida-apartment-buildings-for-sale"
+      ],
+      "agile_tag": "seg-inv-town-pompano-beach",
+      "form_placeholder": "e.g. fourplex in Pompano Beach under $1.2M with current rent roll",
+      "intent": "invest",
+      "new_search": true,
+      "criteria_verified": false,
+      "hold": true,
+      "city": "pompano-beach",
+      "area_label": "Pompano Beach, Broward County",
+      "place_name": "Pompano Beach, Florida",
+      "held_reason": "Awaiting FlexMLS saved search figures and public link (handoff 2026-12-23_1150_savingsre_city-landing-pages-wave1_5e2c)"
+    },
+    {
+      "slug": "hollywood-homes-for-sale",
+      "search_name": "WSS-LP-RES-Hollywood",
+      "category": "residential-sale",
+      "short": "Hollywood Homes for Sale",
+      "h1": "Hollywood Homes & Condos for Sale",
+      "title": "Hollywood Homes for Sale: Houses, Condos & Townhomes",
+      "description": "Hollywood, FL homes for sale: single-family houses, condos and townhomes. Weekly count, median price and a link to every active MLS listing.",
+      "subhead": "Every active home, condo and townhome listed for sale in Hollywood, updated weekly.",
+      "image": {
+        "file": "luxury-home.svg",
+        "alt": "Illustration of a Mediterranean-style home with palm trees"
+      },
+      "intro": [
+        "This search tracks every active residential listing in the city of Hollywood, Broward County: single-family homes, condominiums, townhomes and villas at any price.",
+        "Prices, association rules and flood zones can differ a lot from one Hollywood neighborhood to the next. Bill helps buyers narrow the search, compare recent sales nearby, and review insurance, association and inspection details before making an offer.",
+        "Each week the search is re-run, and this page shows the current count, the median asking price and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Hollywood (Broward County)"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Price",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Does this include condos and townhomes in Hollywood?",
+          "Yes. It includes every residential property type in the MLS: single-family homes, condominiums, townhomes and villas. Ask Bill to narrow it by type, price or neighborhood."
+        ],
+        [
+          "How is the city decided?",
+          "By the City field on each MLS listing. Some addresses with a city mailing address are outside the city limits and may be listed under a different city or unincorporated area."
+        ],
+        [
+          "What should I budget for besides the price?",
+          "Closing costs, homeowners and flood insurance, property taxes and any association fees or assessments. Insurance can vary a lot by age, roof and flood zone, so get quotes early."
+        ]
+      ],
+      "related": [
+        "hollywood-homes-for-rent",
+        "hollywood-investment-property-for-sale",
+        "luxury-homes-for-sale",
+        "condos-for-sale-under-500k"
+      ],
+      "agile_tag": "seg-res-town-hollywood",
+      "form_placeholder": "e.g. 3-bed home under $600K in Hollywood, pool, no HOA",
+      "intent": "buy",
+      "new_search": true,
+      "criteria_verified": false,
+      "hold": true,
+      "city": "hollywood",
+      "area_label": "Hollywood, Broward County",
+      "place_name": "Hollywood, Florida",
+      "held_reason": "Awaiting FlexMLS saved search figures and public link (handoff 2026-12-23_1150_savingsre_city-landing-pages-wave1_5e2c)"
+    },
+    {
+      "slug": "hollywood-homes-for-rent",
+      "search_name": "WSS-LP-RENT-Hollywood",
+      "category": "residential-lease",
+      "short": "Hollywood Homes for Rent",
+      "h1": "Hollywood Homes & Apartments for Rent",
+      "title": "Hollywood Homes for Rent: Houses, Condos & Apartments",
+      "description": "Hollywood, FL homes, condos and apartments for rent on an annual lease. Weekly count, median rent and a link to every active MLS rental.",
+      "subhead": "Every annual-lease home, condo and townhome for rent in Hollywood, updated weekly.",
+      "image": {
+        "file": "sfr-rent.svg",
+        "alt": "Illustration of a single-family home with a lawn and palm trees"
+      },
+      "intro": [
+        "This search tracks every active annual-lease rental (one year or more) in the city of Hollywood, Broward County: single-family homes, condominiums, townhomes and apartments, at any rent.",
+        "Many condos and communities require an association application before move-in, which can add time. Bill helps renters shortlist homes, arrange showings and get applications in order. In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign.",
+        "Each week the search is re-run, and this page shows the current count, the median asking rent and a link to every active rental."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Hollywood (Broward County)"
+        ],
+        [
+          "Lease",
+          "Annual (1 year or more)"
+        ],
+        [
+          "Rent",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Who pays the agent fee on a rental?",
+          "In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign."
+        ],
+        [
+          "What do I need to apply?",
+          "Typically a photo ID, proof of income, and consent to credit and background checks. Many condos and communities also require an association application and approval, which can take extra time."
+        ],
+        [
+          "Are seasonal or short-term rentals included?",
+          "No, this search is annual leases only. See the seasonal furnished rentals search for monthly and seasonal stays."
+        ]
+      ],
+      "related": [
+        "hollywood-homes-for-sale",
+        "homes-for-rent",
+        "seasonal-furnished-rentals",
+        "ocean-view-rentals"
+      ],
+      "agile_tag": "seg-rent-town-hollywood",
+      "form_placeholder": "e.g. 2-bed condo under $2,800 in Hollywood, pets OK, May move-in",
+      "intent": "rent",
+      "new_search": true,
+      "criteria_verified": false,
+      "hold": true,
+      "city": "hollywood",
+      "area_label": "Hollywood, Broward County",
+      "place_name": "Hollywood, Florida",
+      "held_reason": "Awaiting FlexMLS saved search figures and public link (handoff 2026-12-23_1150_savingsre_city-landing-pages-wave1_5e2c)"
+    },
+    {
+      "slug": "hollywood-investment-property-for-sale",
+      "search_name": "WSS-LP-INV-Hollywood",
+      "category": "multifamily",
+      "short": "Hollywood Duplexes & Fourplexes for Sale",
+      "h1": "Hollywood Duplexes, Triplexes & Fourplexes for Sale",
+      "title": "Hollywood Investment Property for Sale: 2\u20134 Units",
+      "description": "Duplexes, triplexes and fourplexes for sale in Hollywood, FL. Weekly count, median price, price per unit and a link to every active listing.",
+      "subhead": "Two-to-four-unit rental properties for sale in Hollywood, updated every week.",
+      "image": {
+        "file": "small-mf.svg",
+        "alt": "Illustration of a small two-story duplex"
+      },
+      "intro": [
+        "This search tracks residential income property with two to four units, duplexes, triplexes and fourplexes, for sale in the city of Hollywood, Broward County, at any price.",
+        "Two-to-four-unit property can be financed with residential mortgages, and some buyers live in one unit and rent the others. Bill helps compare each listing's current rents, leases, insurance and condition.",
+        "Each week the search is re-run, and this page shows the current count, the median price and a link to every active listing. For buildings with five or more units, see the links below."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Hollywood (Broward County)"
+        ],
+        [
+          "Property type",
+          "Residential income"
+        ],
+        [
+          "Units",
+          "2 to 4"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Can I live in one unit and rent the others?",
+          "Many buyers do. Loan programs for owner-occupied two-to-four-unit property have their own rules on down payment and how rental income is counted, so talk with a lender early."
+        ],
+        [
+          "What should I check on a duplex or fourplex?",
+          "Current leases and rents, security deposits, separate meters, the age of the roof and systems, insurance cost and wind mitigation, and any open permits."
+        ],
+        [
+          "Why do few listings show a cap rate?",
+          "A cap rate needs net operating income. Many small listings report rent but not expenses, so Bill requests the rent roll and expenses for any listing you want to compare."
+        ],
+        [
+          "Where are buildings with five or more units?",
+          "On the apartment buildings (5+ units) and Florida apartment buildings searches linked below."
+        ]
+      ],
+      "related": [
+        "hollywood-homes-for-sale",
+        "duplexes-and-rental-homes-for-sale",
+        "apartment-buildings-5-plus-units",
+        "florida-apartment-buildings-for-sale"
+      ],
+      "agile_tag": "seg-inv-town-hollywood",
+      "form_placeholder": "e.g. fourplex in Hollywood under $1.2M with current rent roll",
+      "intent": "invest",
+      "new_search": true,
+      "criteria_verified": false,
+      "hold": true,
+      "city": "hollywood",
+      "area_label": "Hollywood, Broward County",
+      "place_name": "Hollywood, Florida",
+      "held_reason": "Awaiting FlexMLS saved search figures and public link (handoff 2026-12-23_1150_savingsre_city-landing-pages-wave1_5e2c)"
+    },
+    {
+      "slug": "deerfield-beach-homes-for-sale",
+      "search_name": "WSS-LP-RES-DeerfieldBeach",
+      "category": "residential-sale",
+      "short": "Deerfield Beach Homes for Sale",
+      "h1": "Deerfield Beach Homes & Condos for Sale",
+      "title": "Deerfield Beach Homes for Sale: Houses, Condos & Townhomes",
+      "description": "Deerfield Beach, FL homes for sale: single-family houses, condos and townhomes. Weekly count, median price and a link to every active MLS listing.",
+      "subhead": "Every active home, condo and townhome listed for sale in Deerfield Beach, updated weekly.",
+      "image": {
+        "file": "luxury-home.svg",
+        "alt": "Illustration of a Mediterranean-style home with palm trees"
+      },
+      "intro": [
+        "This search tracks every active residential listing in the city of Deerfield Beach, Broward County: single-family homes, condominiums, townhomes and villas at any price.",
+        "Prices, association rules and flood zones can differ a lot from one Deerfield Beach neighborhood to the next. Bill helps buyers narrow the search, compare recent sales nearby, and review insurance, association and inspection details before making an offer.",
+        "Each week the search is re-run, and this page shows the current count, the median asking price and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Deerfield Beach (Broward County)"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Price",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Does this include condos and townhomes in Deerfield Beach?",
+          "Yes. It includes every residential property type in the MLS: single-family homes, condominiums, townhomes and villas. Ask Bill to narrow it by type, price or neighborhood."
+        ],
+        [
+          "How is the city decided?",
+          "By the City field on each MLS listing. Some addresses with a city mailing address are outside the city limits and may be listed under a different city or unincorporated area."
+        ],
+        [
+          "What should I budget for besides the price?",
+          "Closing costs, homeowners and flood insurance, property taxes and any association fees or assessments. Insurance can vary a lot by age, roof and flood zone, so get quotes early."
+        ]
+      ],
+      "related": [
+        "deerfield-beach-homes-for-rent",
+        "deerfield-beach-investment-property-for-sale",
+        "luxury-homes-for-sale",
+        "condos-for-sale-under-500k"
+      ],
+      "agile_tag": "seg-res-town-deerfield-beach",
+      "form_placeholder": "e.g. 3-bed home under $600K in Deerfield Beach, pool, no HOA",
+      "intent": "buy",
+      "new_search": true,
+      "criteria_verified": false,
+      "hold": true,
+      "city": "deerfield-beach",
+      "area_label": "Deerfield Beach, Broward County",
+      "place_name": "Deerfield Beach, Florida",
+      "held_reason": "Awaiting FlexMLS saved search figures and public link (handoff 2026-12-23_1150_savingsre_city-landing-pages-wave1_5e2c)"
+    },
+    {
+      "slug": "deerfield-beach-homes-for-rent",
+      "search_name": "WSS-LP-RENT-DeerfieldBeach",
+      "category": "residential-lease",
+      "short": "Deerfield Beach Homes for Rent",
+      "h1": "Deerfield Beach Homes & Apartments for Rent",
+      "title": "Deerfield Beach Homes for Rent: Houses, Condos & Apartments",
+      "description": "Deerfield Beach, FL homes, condos and apartments for rent on an annual lease. Weekly count, median rent and a link to every active MLS rental.",
+      "subhead": "Every annual-lease home, condo and townhome for rent in Deerfield Beach, updated weekly.",
+      "image": {
+        "file": "sfr-rent.svg",
+        "alt": "Illustration of a single-family home with a lawn and palm trees"
+      },
+      "intro": [
+        "This search tracks every active annual-lease rental (one year or more) in the city of Deerfield Beach, Broward County: single-family homes, condominiums, townhomes and apartments, at any rent.",
+        "Many condos and communities require an association application before move-in, which can add time. Bill helps renters shortlist homes, arrange showings and get applications in order. In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign.",
+        "Each week the search is re-run, and this page shows the current count, the median asking rent and a link to every active rental."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Deerfield Beach (Broward County)"
+        ],
+        [
+          "Lease",
+          "Annual (1 year or more)"
+        ],
+        [
+          "Rent",
+          "Any"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Who pays the agent fee on a rental?",
+          "In most rentals the landlord pays the agent fee \u2014 we'll confirm before you sign."
+        ],
+        [
+          "What do I need to apply?",
+          "Typically a photo ID, proof of income, and consent to credit and background checks. Many condos and communities also require an association application and approval, which can take extra time."
+        ],
+        [
+          "Are seasonal or short-term rentals included?",
+          "No, this search is annual leases only. See the seasonal furnished rentals search for monthly and seasonal stays."
+        ]
+      ],
+      "related": [
+        "deerfield-beach-homes-for-sale",
+        "homes-for-rent",
+        "seasonal-furnished-rentals",
+        "ocean-view-rentals"
+      ],
+      "agile_tag": "seg-rent-town-deerfield-beach",
+      "form_placeholder": "e.g. 2-bed condo under $2,800 in Deerfield Beach, pets OK, May move-in",
+      "intent": "rent",
+      "new_search": true,
+      "criteria_verified": false,
+      "hold": true,
+      "city": "deerfield-beach",
+      "area_label": "Deerfield Beach, Broward County",
+      "place_name": "Deerfield Beach, Florida",
+      "held_reason": "Awaiting FlexMLS saved search figures and public link (handoff 2026-12-23_1150_savingsre_city-landing-pages-wave1_5e2c)"
+    },
+    {
+      "slug": "deerfield-beach-investment-property-for-sale",
+      "search_name": "WSS-LP-INV-DeerfieldBeach",
+      "category": "multifamily",
+      "short": "Deerfield Beach Duplexes & Fourplexes for Sale",
+      "h1": "Deerfield Beach Duplexes, Triplexes & Fourplexes for Sale",
+      "title": "Deerfield Beach Investment Property for Sale: 2\u20134 Units",
+      "description": "Duplexes, triplexes and fourplexes for sale in Deerfield Beach, FL. Weekly count, median price, price per unit and a link to every active listing.",
+      "subhead": "Two-to-four-unit rental properties for sale in Deerfield Beach, updated every week.",
+      "image": {
+        "file": "small-mf.svg",
+        "alt": "Illustration of a small two-story duplex"
+      },
+      "intro": [
+        "This search tracks residential income property with two to four units, duplexes, triplexes and fourplexes, for sale in the city of Deerfield Beach, Broward County, at any price.",
+        "Two-to-four-unit property can be financed with residential mortgages, and some buyers live in one unit and rent the others. Bill helps compare each listing's current rents, leases, insurance and condition.",
+        "Each week the search is re-run, and this page shows the current count, the median price and a link to every active listing. For buildings with five or more units, see the links below."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Deerfield Beach (Broward County)"
+        ],
+        [
+          "Property type",
+          "Residential income"
+        ],
+        [
+          "Units",
+          "2 to 4"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Can I live in one unit and rent the others?",
+          "Many buyers do. Loan programs for owner-occupied two-to-four-unit property have their own rules on down payment and how rental income is counted, so talk with a lender early."
+        ],
+        [
+          "What should I check on a duplex or fourplex?",
+          "Current leases and rents, security deposits, separate meters, the age of the roof and systems, insurance cost and wind mitigation, and any open permits."
+        ],
+        [
+          "Why do few listings show a cap rate?",
+          "A cap rate needs net operating income. Many small listings report rent but not expenses, so Bill requests the rent roll and expenses for any listing you want to compare."
+        ],
+        [
+          "Where are buildings with five or more units?",
+          "On the apartment buildings (5+ units) and Florida apartment buildings searches linked below."
+        ]
+      ],
+      "related": [
+        "deerfield-beach-homes-for-sale",
+        "duplexes-and-rental-homes-for-sale",
+        "apartment-buildings-5-plus-units",
+        "florida-apartment-buildings-for-sale"
+      ],
+      "agile_tag": "seg-inv-town-deerfield-beach",
+      "form_placeholder": "e.g. fourplex in Deerfield Beach under $1.2M with current rent roll",
+      "intent": "invest",
+      "new_search": true,
+      "criteria_verified": false,
+      "hold": true,
+      "city": "deerfield-beach",
+      "area_label": "Deerfield Beach, Broward County",
+      "place_name": "Deerfield Beach, Florida",
+      "held_reason": "Awaiting FlexMLS saved search figures and public link (handoff 2026-12-23_1150_savingsre_city-landing-pages-wave1_5e2c)"
     }
   ]
 }

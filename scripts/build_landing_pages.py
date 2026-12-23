@@ -409,8 +409,14 @@ def search_gate(seg, cfg, url, n, noun, w, rep):
         {open_link}
         {note}{rep}
       </div>"""
-    tags = ",".join(["search-gate", f"search-gate-{slug}", "listing-alerts", f"listing-alerts-{slug}",
-                     "landing-page", seg["agile_tag"]])
+    tag_list = ["search-gate", f"search-gate-{slug}", "listing-alerts", f"listing-alerts-{slug}",
+                "landing-page", seg["agile_tag"]]
+    # City and intent tags (Wave 1, 2026-12-23): city-<city>, intent-buy | intent-rent | intent-invest.
+    if seg.get("city"):
+        tag_list.append(f"city-{seg['city']}")
+    if seg.get("intent"):
+        tag_list.append(f"intent-{seg['intent']}")
+    tags = ",".join(tag_list)
     consent = e(cfg["form_consent"]).format(
         privacy='<a href="/privacy/">Privacy Policy</a>', terms='<a href="/terms/">Terms</a>')
     return f"""      <div class="listings-link-wrap search-gate" id="search-gate" data-segment="{e(slug)}">
@@ -725,6 +731,10 @@ def validate(segs):
         img = s.get("image")
         if img and not ((ROOT / IMG_DIR.strip("/") / img.get("file", "")).is_file() and img.get("alt")):
             problems.append(f"{s['slug']}: image needs an existing file under {IMG_DIR} and alt text")
+        if s.get("intent") and s["intent"] not in ("buy", "rent", "invest"):
+            problems.append(f"{s['slug']}: intent must be buy, rent or invest")
+        if bool(s.get("city")) != bool(s.get("intent")):
+            problems.append(f"{s['slug']}: city and intent go together")
         if s["category"] not in CAT_LABEL:
             problems.append(f"{s['slug']}: unknown category {s['category']}")
         if len(s["title"]) > 65:
@@ -748,8 +758,9 @@ def validate(segs):
 def main():
     data = json.loads(DATA.read_text())
     cfg = json.loads(CONFIG.read_text())
-    segs = data["segments"]
-    problems = validate(segs)
+    # "hold": true keeps a drafted segment out of the build until its FlexMLS figures exist.
+    segs = [x for x in data["segments"] if not x.get("hold")]
+    problems = validate(data["segments"])
     if problems:
         print("Data problems:\n  " + "\n  ".join(problems))
         sys.exit(1)
