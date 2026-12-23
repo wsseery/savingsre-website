@@ -477,6 +477,16 @@ def llms_txt():
     out += [f"- [{p['note_head']}](https://savingsre.com/blog/{p['note_slug']}.html): {p['note_dek']}" for p in PAGES]
     out += ["", "## Listing pages", "Weekly-updated search pages; each links to every active listing and takes a sign-up for new listings.", "",
             "- [All listing pages](https://savingsre.com/listings/): index of every search"]
+    # City pages (Wave 1, 2026-12-23): /listings/<city>/ for every city that has a city-tagged search.
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("blp", ROOT / "scripts" / "build_landing_pages.py")
+    blp = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(blp)
+    hubs = blp.hub_cities(list(SEG.values()))
+    if hubs:
+        out += ["", "### City pages", ""]
+        out += [f"- [{blp.CITIES[c][0]} Real Estate](https://savingsre.com/listings/{c}/): {blp.city_offer(c, list(SEG.values()))} "
+                f"in {blp.CITIES[c][0]}, {blp.CITIES[c][1]}" for c in hubs]
     for c in ("residential-sale", "residential-lease", "multifamily", "commercial-sale", "commercial-lease"):
         if c in cats:
             out += ["", f"### {names[c]}", ""]
