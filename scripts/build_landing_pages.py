@@ -208,6 +208,15 @@ def footer(cfg):
 """
 
 
+# Phone consent notice (2026-12-23, Bill). Exact wording; do not edit without Bill. Shown under every
+# phone field. The submit handlers add the consent-* Agile tags only when a number is entered.
+PHONE_CONSENT_VERSION = "20261223"
+PHONE_CONSENT = ("By entering your phone number and submitting this form, you agree that Bill Seery of "
+                 "Savings RE / United Realty Group may call and text you at that number about your search, "
+                 "including by automated dialing and prerecorded messages. Consent is not a condition of "
+                 "buying or renting any property. Message and data rates may apply. Reply STOP to opt out.")
+
+
 def inquiry_form(seg, cfg):
     """The page's single call to action. Posts to Agile CRM when the form is
     configured in data/landing-config.json; otherwise shows phone and email."""
@@ -238,8 +247,9 @@ def inquiry_form(seg, cfg):
         </div>
         <div class="form-row">
           <div class="form-group"><label for="f-email">Email</label><input id="f-email" type="email" name="email" autocomplete="email" required></div>
-          <div class="form-group"><label for="f-phone">Phone</label><input id="f-phone" type="tel" name="phone" autocomplete="tel"></div>
+          <div class="form-group"><label for="f-phone">Phone</label><input id="f-phone" type="tel" name="phone" autocomplete="tel" aria-describedby="phone-consent"></div>
         </div>
+        <p class="phone-consent" id="phone-consent">{e(PHONE_CONSENT)}</p>
         <div class="form-group"><label for="f-msg">What are you looking for?</label><textarea id="f-msg" name="{e(a.get('message_field', 'note'))}" rows="4" placeholder="{e(seg['form_placeholder'])}"></textarea></div>
         <p class="form-consent">{consent}</p>
         <button type="submit" class="form-submit">Send My Inquiry</button>
@@ -430,7 +440,8 @@ def search_gate(seg, cfg, url, n, noun, w, rep):
             <div class="form-group"><label for="g-first">First name</label><input id="g-first" name="first_name" autocomplete="given-name"></div>
             <div class="form-group"><label for="g-email">Email</label><input id="g-email" type="email" name="email" autocomplete="email" required></div>
           </div>
-          <div class="form-group"><label for="g-phone">Phone (optional)</label><input id="g-phone" type="tel" name="phone" autocomplete="tel"></div>
+          <div class="form-group"><label for="g-phone">Phone (optional)</label><input id="g-phone" type="tel" name="phone" autocomplete="tel" aria-describedby="g-phone-consent"></div>
+          <p class="phone-consent" id="g-phone-consent">{e(PHONE_CONSENT)}</p>
           <p class="form-consent">{consent}</p>
           <button type="submit" class="form-submit">Show Me the Listings</button>
         </form>
@@ -511,6 +522,17 @@ def inquiry_script():
 
 SCRIPT = """<script>
 (function () {
+  // Phone consent (2026-12-23): when a number is entered, tag the submission with the call/text
+  // consent tags and the notice version. No number, no tags. Runs before the form data is read.
+  window.sreConsentTags = function (f) {
+    var p = f.querySelector('[name=phone]'), t = f.querySelector('[name=tags]');
+    if (!p || !t) return;
+    var keep = t.value.split(',').filter(function (x) { return x && x !== 'consent-call-text-web' && x.indexOf('consent-v') !== 0; });
+    if (/\\d/.test(p.value)) keep.push('consent-call-text-web', 'consent-v20261223');
+    t.value = keep.join(',');
+  };
+})();
+(function () {
   // Search gate (2026-12-20): the FlexMLS link shows after a short sign-up.
   var g = document.getElementById('search-gate');
   if (g) {
@@ -534,6 +556,7 @@ SCRIPT = """<script>
         var em = document.getElementById('g-email'); if (em) em.focus();
       });
       gf.addEventListener('submit', function (ev) {
+        window.sreConsentTags(gf);
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({ event: 'generate_lead', form_name: 'search_gate', segment: gf.getAttribute('data-segment') });
         if (!window.fetch || !window.URLSearchParams || !window.FormData) return;
@@ -558,6 +581,7 @@ SCRIPT = """<script>
   }
   if (!f) return;
   f.addEventListener('submit', function (ev) {
+    window.sreConsentTags(f);
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({ event: 'generate_lead', form_name: 'landing_inquiry', segment: f.getAttribute('data-segment') });
     // Send in the background and confirm on this page, so visitors are not left on

@@ -302,8 +302,9 @@
         </div>
         <div class="form-row">
           <div class="form-group"><label for="f-email">Email</label><input id="f-email" type="email" name="email" autocomplete="email" required></div>
-          <div class="form-group"><label for="f-phone">Phone</label><input id="f-phone" type="tel" name="phone" autocomplete="tel"></div>
+          <div class="form-group"><label for="f-phone">Phone</label><input id="f-phone" type="tel" name="phone" autocomplete="tel" aria-describedby="phone-consent"></div>
         </div>
+        <p class="phone-consent" id="phone-consent">By entering your phone number and submitting this form, you agree that Bill Seery of Savings RE / United Realty Group may call and text you at that number about your search, including by automated dialing and prerecorded messages. Consent is not a condition of buying or renting any property. Message and data rates may apply. Reply STOP to opt out.</p>
         <div class="form-group"><label for="f-msg">What are you looking for?</label><textarea id="f-msg" name="note" rows="4" placeholder="e.g. flagged or independent, number of rooms, area and price range"></textarea></div>
         <p class="form-consent">By sending, you agree to our <a href="/privacy/">Privacy Policy</a> and <a href="/terms/">Terms</a>, and that Bill may reply by phone, text or email, including automated texts. Msg &amp; data rates may apply. Reply STOP to opt out anytime. You don&#x27;t have to agree to buy or rent.</p>
         <button type="submit" class="form-submit">Send My Inquiry</button>
@@ -326,6 +327,17 @@
   </aside>
 </main>
 <script>
+(function () {
+  // Phone consent (2026-12-23): when a number is entered, tag the submission with the call/text
+  // consent tags and the notice version. No number, no tags. Runs before the form data is read.
+  window.sreConsentTags = function (f) {
+    var p = f.querySelector('[name=phone]'), t = f.querySelector('[name=tags]');
+    if (!p || !t) return;
+    var keep = t.value.split(',').filter(function (x) { return x && x !== 'consent-call-text-web' && x.indexOf('consent-v') !== 0; });
+    if (/\d/.test(p.value)) keep.push('consent-call-text-web', 'consent-v20261223');
+    t.value = keep.join(',');
+  };
+})();
 (function () {
   // Search gate (2026-12-20): the FlexMLS link shows after a short sign-up.
   var g = document.getElementById('search-gate');
@@ -350,6 +362,7 @@
         var em = document.getElementById('g-email'); if (em) em.focus();
       });
       gf.addEventListener('submit', function (ev) {
+        window.sreConsentTags(gf);
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({ event: 'generate_lead', form_name: 'search_gate', segment: gf.getAttribute('data-segment') });
         if (!window.fetch || !window.URLSearchParams || !window.FormData) return;
@@ -374,6 +387,7 @@
   }
   if (!f) return;
   f.addEventListener('submit', function (ev) {
+    window.sreConsentTags(f);
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({ event: 'generate_lead', form_name: 'landing_inquiry', segment: f.getAttribute('data-segment') });
     // Send in the background and confirm on this page, so visitors are not left on
