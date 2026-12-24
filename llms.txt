@@ -37,6 +37,19 @@ Weekly-updated search pages; each links to every active listing and takes a sign
 
 - [All listing pages](https://savingsre.com/listings/): index of every search
 
+### City pages
+
+- [Boca Raton Real Estate](https://savingsre.com/listings/boca-raton/): homes for sale and annual rentals in Boca Raton, Palm Beach County
+- [Delray Beach Real Estate](https://savingsre.com/listings/delray-beach/): homes for sale, annual rentals and income property in Delray Beach, Palm Beach County
+- [Boynton Beach Real Estate](https://savingsre.com/listings/boynton-beach/): homes for sale, annual rentals and income property in Boynton Beach, Palm Beach County
+- [West Palm Beach Real Estate](https://savingsre.com/listings/west-palm-beach/): homes for sale, annual rentals and income property in West Palm Beach, Palm Beach County
+- [Palm Beach Gardens Real Estate](https://savingsre.com/listings/palm-beach-gardens/): homes for sale and annual rentals in Palm Beach Gardens, Palm Beach County
+- [Jupiter Real Estate](https://savingsre.com/listings/jupiter/): homes for sale and annual rentals in Jupiter, Palm Beach County
+- [Deerfield Beach Real Estate](https://savingsre.com/listings/deerfield-beach/): homes for sale, annual rentals and income property in Deerfield Beach, Broward County
+- [Pompano Beach Real Estate](https://savingsre.com/listings/pompano-beach/): homes for sale, annual rentals and income property in Pompano Beach, Broward County
+- [Fort Lauderdale Real Estate](https://savingsre.com/listings/fort-lauderdale/): homes for sale, annual rentals and income property in Fort Lauderdale, Broward County
+- [Hollywood Real Estate](https://savingsre.com/listings/hollywood/): homes for sale, annual rentals and income property in Hollywood, Broward County
+
 ### Homes and condos for sale
 
 - [Luxury Homes $2M+](https://savingsre.com/listings/luxury-homes-for-sale/): Single-family homes from $2M across South Florida, updated every week.
@@ -57,6 +70,10 @@ Weekly-updated search pages; each links to every active listing and takes a sign
 - [Homes Zoned for Boca Raton High](https://savingsre.com/listings/homes-for-sale-boca-raton-high-school-zone/): Every active residential listing whose MLS record names Boca Raton Community High School, updated weekly.
 - [Homes Zoned for Jupiter High](https://savingsre.com/listings/homes-for-sale-jupiter-high-school-zone/): Every active residential listing whose MLS record names Jupiter Community High School, updated weekly.
 - [Boca Raton & Delray Home Values](https://savingsre.com/listings/boca-raton-delray-beach-home-values/): Twelve months of closed sales from the MLS, and a comparative market analysis of your home on request.
+- [Boynton Beach Homes for Sale](https://savingsre.com/listings/boynton-beach-homes-for-sale/): Every active home, condo and townhome listed for sale in Boynton Beach, updated weekly.
+- [Pompano Beach Homes for Sale](https://savingsre.com/listings/pompano-beach-homes-for-sale/): Every active home, condo and townhome listed for sale in Pompano Beach, updated weekly.
+- [Hollywood Homes for Sale](https://savingsre.com/listings/hollywood-homes-for-sale/): Every active home, condo and townhome listed for sale in Hollywood, updated weekly.
+- [Deerfield Beach Homes for Sale](https://savingsre.com/listings/deerfield-beach-homes-for-sale/): Every active home, condo and townhome listed for sale in Deerfield Beach, updated weekly.
 
 ### Homes for rent
 
@@ -70,6 +87,10 @@ Weekly-updated search pages; each links to every active listing and takes a sign
 - [Palm Beach Gardens Homes for Rent](https://savingsre.com/listings/palm-beach-gardens-homes-for-rent/): Every annual-lease home, condo and townhome for rent in Palm Beach Gardens, updated weekly.
 - [Fort Lauderdale Homes for Rent](https://savingsre.com/listings/fort-lauderdale-homes-for-rent/): Every annual-lease home, condo and townhome for rent in Fort Lauderdale, updated weekly.
 - [List Your Rental Property](https://savingsre.com/listings/list-your-rental-property/): For owners renting out a home, condo or townhome on an annual lease.
+- [Boynton Beach Homes for Rent](https://savingsre.com/listings/boynton-beach-homes-for-rent/): Every annual-lease home, condo and townhome for rent in Boynton Beach, updated weekly.
+- [Pompano Beach Homes for Rent](https://savingsre.com/listings/pompano-beach-homes-for-rent/): Every annual-lease home, condo and townhome for rent in Pompano Beach, updated weekly.
+- [Hollywood Homes for Rent](https://savingsre.com/listings/hollywood-homes-for-rent/): Every annual-lease home, condo and townhome for rent in Hollywood, updated weekly.
+- [Deerfield Beach Homes for Rent](https://savingsre.com/listings/deerfield-beach-homes-for-rent/): Every annual-lease home, condo and townhome for rent in Deerfield Beach, updated weekly.
 
 ### Multifamily and investment properties
 
@@ -82,6 +103,12 @@ Weekly-updated search pages; each links to every active listing and takes a sign
 - [Multifamily 2–8 Units Near the Beach](https://savingsre.com/listings/multifamily-2-to-8-units-near-beach/): Two- to eight-unit income properties near the beach, Jupiter to Hollywood, $500K to $5M, updated every week.
 - [Florida Apartment Buildings for Sale](https://savingsre.com/listings/florida-apartment-buildings-for-sale/): Five-plus-unit apartment buildings and complexes listed for sale in the MLS, statewide, updated every week.
 - [Duplexes & Small Rental Properties for Sale](https://savingsre.com/listings/duplexes-and-rental-homes-for-sale/): Two-to-four-unit rental properties for investors and owner-occupants, updated every week.
+- [Delray Beach Duplexes & Fourplexes for Sale](https://savingsre.com/listings/delray-beach-investment-property-for-sale/): Two-to-four-unit rental properties for sale in Delray Beach, updated every week.
+- [Fort Lauderdale Duplexes & Fourplexes for Sale](https://savingsre.com/listings/fort-lauderdale-investment-property-for-sale/): Two-to-four-unit rental properties for sale in Fort Lauderdale, updated every week.
+- [Boynton Beach Duplexes & Fourplexes for Sale](https://savingsre.com/listings/boynton-beach-investment-property-for-sale/): Two-to-four-unit rental properties for sale in Boynton Beach, updated every week.
+- [Pompano Beach Duplexes & Fourplexes for Sale](https://savingsre.com/listings/pompano-beach-investment-property-for-sale/): Two-to-four-unit rental properties for sale in Pompano Beach, updated every week.
+- [Hollywood Duplexes & Fourplexes for Sale](https://savingsre.com/listings/hollywood-investment-property-for-sale/): Two-to-four-unit rental properties for sale in Hollywood, updated every week.
+- [Deerfield Beach Duplexes & Fourplexes for Sale](https://savingsre.com/listings/deerfield-beach-investment-property-for-sale/): Two-to-four-unit rental properties for sale in Deerfield Beach, updated every week.
 
 ### Commercial properties for sale
 

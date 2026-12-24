@@ -67,6 +67,45 @@ def hero_figure(img, eager=True):
 DEFAULT_AREA = "Palm Beach · Broward · Miami-Dade"
 DEFAULT_PLACE = "Palm Beach, Broward and Miami-Dade Counties, Florida"
 
+# City hubs (/listings/<city>/), Wave 1 2026-12-23. A segment joins its city's hub by its
+# "city" field; CITY_EXTRA adds older city-specific pages that have no city field.
+CITIES = {
+    "boca-raton": ("Boca Raton", "Palm Beach County"),
+    "delray-beach": ("Delray Beach", "Palm Beach County"),
+    "boynton-beach": ("Boynton Beach", "Palm Beach County"),
+    "west-palm-beach": ("West Palm Beach", "Palm Beach County"),
+    "palm-beach-gardens": ("Palm Beach Gardens", "Palm Beach County"),
+    "jupiter": ("Jupiter", "Palm Beach County"),
+    "deerfield-beach": ("Deerfield Beach", "Broward County"),
+    "pompano-beach": ("Pompano Beach", "Broward County"),
+    "fort-lauderdale": ("Fort Lauderdale", "Broward County"),
+    "hollywood": ("Hollywood", "Broward County"),
+}
+CITY_EXTRA = {
+    "boca-raton": ["homes-for-sale-west-boca-raton-high-school-zone", "homes-for-sale-spanish-river-high-school-zone",
+                   "homes-for-sale-boca-raton-high-school-zone", "boca-raton-delray-beach-home-values"],
+    "delray-beach": ["boca-raton-delray-beach-home-values"],
+    "west-palm-beach": ["west-palm-beach-multifamily-for-sale"],
+    "jupiter": ["homes-for-sale-jupiter-high-school-zone"],
+}
+INTENT_ORDER = {"buy": 0, "rent": 1, "invest": 2}
+
+
+def city_url(city):
+    return f"{SITE}/listings/{city}/"
+
+
+def note_href(seg):
+    """Market Note for a segment, if one exists: blog/<slug>-<month>-<year>.html via seg["note"]."""
+    n = seg.get("note")
+    return f"/blog/{n}.html" if n and (ROOT / "blog" / f"{n}.html").is_file() else ""
+
+
+def has_figures(seg):
+    """Counted and dated, but no FlexMLS public link yet (a new search before its first refresh)."""
+    w = seg.get("weekly") or {}
+    return not is_live(seg) and w.get("result_count") is not None and bool(w.get("date"))
+
 
 def area_label(seg):
     """Hero badge text. Town, school-zone and statewide pages set their own."""
@@ -110,7 +149,9 @@ def jsonld(seg, cfg):
             "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
                 {"@type": "ListItem", "position": 2, "name": "Listings", "item": SITE + "/listings/"},
-                {"@type": "ListItem", "position": 3, "name": seg["h1"], "item": url},
+            ] + ([{"@type": "ListItem", "position": 3, "name": CITIES[seg["city"]][0] + " Real Estate",
+                   "item": city_url(seg["city"])}] if seg.get("city") in CITIES else []) + [
+                {"@type": "ListItem", "position": 4 if seg.get("city") in CITIES else 3, "name": seg["h1"], "item": url},
             ],
         },
         cfg["agent_jsonld"],
@@ -362,6 +403,28 @@ def buy_box_card(seg):
 
 def this_week(seg, cfg):
     w = seg.get("weekly") or {}
+    if has_figures(seg):
+        n = int(w["result_count"])
+        noun = "listing" if n == 1 else "listings"
+        paras = "\n".join(f"      <p>{e(p)}</p>" for p in w.get("commentary") or [])
+        return f"""
+  <div class="search-card week-card">
+    <div class="search-card-header">
+      <h2>This Week's Market Update</h2>
+      <div class="search-meta">
+        <div class="search-meta-item">Updated: <span><time datetime="{e(w['date'])}">{e(money_date(w['date']))}</time></span></div>
+        <div class="search-meta-item">Active {noun}: <span>{n:,}</span></div>
+        <div class="search-meta-item">Source: <span>FlexMLS</span></div>
+      </div>
+    </div>
+    <div class="search-card-body">
+{paras}{figures_table(w.get("figures"))}
+      <div class="listings-link-wrap">
+        <a href="#inquiry" class="listings-link">Ask Bill for the full list &darr;</a>
+        <div class="mls-note">The direct link to every listing in this search is added with the next weekly update. Until then, use the form and Bill will send the list.</div>
+      </div>
+    </div>
+  </div>"""
     if not is_live(seg):
         return """
   <div class="search-card week-card">
@@ -419,8 +482,14 @@ def search_gate(seg, cfg, url, n, noun, w, rep):
         {open_link}
         {note}{rep}
       </div>"""
-    tags = ",".join(["search-gate", f"search-gate-{slug}", "listing-alerts", f"listing-alerts-{slug}",
-                     "landing-page", seg["agile_tag"]])
+    tag_list = ["search-gate", f"search-gate-{slug}", "listing-alerts", f"listing-alerts-{slug}",
+                "landing-page", seg["agile_tag"]]
+    # City and intent tags (Wave 1, 2026-12-23): city-<city>, intent-buy | intent-rent | intent-invest.
+    if seg.get("city"):
+        tag_list.append(f"city-{seg['city']}")
+    if seg.get("intent"):
+        tag_list.append(f"intent-{seg['intent']}")
+    tags = ",".join(tag_list)
     consent = e(cfg["form_consent"]).format(
         privacy='<a href="/privacy/">Privacy Policy</a>', terms='<a href="/terms/">Terms</a>')
     return f"""      <div class="listings-link-wrap search-gate" id="search-gate" data-segment="{e(slug)}">
@@ -452,6 +521,12 @@ def search_gate(seg, cfg, url, n, noun, w, rep):
       </div>"""
 
 
+def city_crumb(seg):
+    if seg.get("city") not in CITIES:
+        return ""
+    return f'<a href="/listings/{seg["city"]}/">{e(CITIES[seg["city"]][0])}</a> <span aria-hidden="true">›</span> '
+
+
 def landing_page(seg, cfg, by_slug, header_html):
     live = is_published(seg)
     robots = "index,follow,max-image-preview:large" if live else "noindex,follow"
@@ -460,7 +535,7 @@ def landing_page(seg, cfg, by_slug, header_html):
     out.append(f"""
 <section class="hero landing-hero">
   <div class="hero-content">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/listings/">Listings</a> <span aria-hidden="true">›</span> <span aria-current="page">{e(seg['short'])}</span></nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/listings/">Listings</a> <span aria-hidden="true">›</span> {city_crumb(seg)}<span aria-current="page">{e(seg['short'])}</span></nav>
     <div class="hero-badge"><span class="hero-badge-pill">{e(CAT_LABEL[seg['category']])}</span><span class="hero-badge-dot"></span><span>{e(area_label(seg))}</span></div>
     <h1>{e(seg['h1'])}</h1>
     <p class="hero-sub">{e(seg['subhead'])}</p>{alerts_box(seg, cfg, compact=True)}{hero_figure(seg.get('image'))}
@@ -496,6 +571,10 @@ def landing_page(seg, cfg, by_slug, header_html):
     rel = [by_slug[s] for s in seg.get("related", []) if s in by_slug]
     if rel:
         links = "\n".join(f'      <li><a href="/listings/{r["slug"]}/">{e(r["h1"])}</a></li>' for r in rel)
+        if seg.get("city") in CITIES:
+            links += f'\n      <li><a href="/listings/{seg["city"]}/">All {e(CITIES[seg["city"]][0])} real estate</a></li>'
+        if note_href(seg):
+            links += f'\n      <li><a href="{note_href(seg)}">Read the market note: {e(seg["short"])}</a></li>'
         out.append(f"""
   <nav class="related" aria-labelledby="related-h">
     <h2 id="related-h">Related Searches</h2>
@@ -664,6 +743,16 @@ def hub_page(segs, cfg, header_html):
 {chr(10).join(cards)}
     </div>
   </section>""")
+    cities = hub_cities(segs)
+    if cities:
+        li = "\n".join(f'      <li><a href="/listings/{c}/">{e(CITIES[c][0])}</a></li>' for c in cities)
+        out.append(f"""
+  <nav class="related" aria-labelledby="h-cities">
+    <h2 id="h-cities">Browse by City</h2>
+    <ul>
+{li}
+    </ul>
+  </nav>""")
     hub_seg = {"slug": "", "short": "South Florida property", "h1": "General inquiry (listings hub)",
                "agile_tag": "seg-general", "form_heading": "Not sure which search fits? Ask Bill",
                "form_placeholder": "e.g. what you want to buy, sell or lease, where, and your budget"}
@@ -674,6 +763,109 @@ def hub_page(segs, cfg, header_html):
 {inquiry_script()}""")
     out.append(footer(cfg))
     return "".join(out)
+
+
+def city_hub_page(city, segs, by_slug, cfg, header_html):
+    """/listings/<city>/: every page for one city (buy, rent, invest, plus CITY_EXTRA), its
+    Market Notes, and the county-wide searches. Wave 1, 2026-12-23."""
+    name, county = CITIES[city]
+    own = sorted((s for s in segs if s.get("city") == city), key=lambda s: INTENT_ORDER.get(s.get("intent"), 9))
+    own += [by_slug[x] for x in CITY_EXTRA.get(city, []) if x in by_slug]
+    url = city_url(city)
+    offer = city_offer(city, segs)
+    title = f"{name} Real Estate: " + ("Homes for Sale, Rentals & Investment" if "income" in offer
+                                        else "Homes for Sale & Rentals")
+    if len(title) > 65:
+        title = f"{name} Real Estate: Sale, Rent & Investment"
+    desc = f"{name}, FL {offer} in one place, each search updated weekly from the MLS."
+    ld = json.dumps({"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "@id": url + "#page", "url": url, "name": title, "description": desc,
+         "inLanguage": "en-US", "isPartOf": {"@id": SITE + "/#website"},
+         "about": {"@type": "Place", "name": f"{name}, Florida"}, "provider": {"@id": SITE + "/#agent"},
+         "breadcrumb": {"@id": url + "#breadcrumb"}},
+        {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Listings", "item": SITE + "/listings/"},
+            {"@type": "ListItem", "position": 3, "name": f"{name} Real Estate", "item": url}]},
+        cfg["agent_jsonld"]]}, indent=1, ensure_ascii=False)
+    out = [head(title, desc, url, "index,follow", f'  <script type="application/ld+json">\n{ld}\n  </script>\n'),
+           header_html]
+    out.append(f"""
+<section class="hero landing-hero">
+  <div class="hero-content">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/listings/">Listings</a> <span aria-hidden="true">›</span> <span aria-current="page">{e(name)}</span></nav>
+    <div class="hero-badge"><span class="hero-badge-pill">City Guide</span><span class="hero-badge-dot"></span><span>{e(name)}, {e(county)}</span></div>
+    <h1>{e(name)} Real Estate</h1>
+    <p class="hero-sub">{e(offer[0].upper() + offer[1:])} in {e(name)}, each search updated every week from the MLS.</p>{alerts_box({"slug": city}, cfg, compact=True)}
+  </div>
+</section>
+<main class="main landing-main">""")
+    cards = []
+    for sg in own:
+        w = sg.get("weekly") or {}
+        if is_live(sg) or has_figures(sg):
+            meta = f'{int(w["result_count"]):,} active · {e(money_date(w["date"]))}'
+        elif is_alerts_only(sg):
+            meta = e(sg.get("hub_meta") or "Updated " + money_date(sg["updated"]))
+        else:
+            meta = "Being set up"
+        cards.append(f"""      <a class="hub-card" href="/listings/{sg['slug']}/">
+        <span class="hub-title">{e(sg['h1'])}</span>
+        <span class="hub-sub">{e(sg['subhead'])}</span>
+        <span class="hub-meta">{meta}</span>
+      </a>""")
+    out.append(f"""
+  <section class="hub-group" aria-labelledby="h-city">
+    <h2 id="h-city">Searches in {e(name)}</h2>
+    <div class="hub-grid">
+{chr(10).join(cards)}
+    </div>
+  </section>""")
+    notes = [(sg, note_href(sg)) for sg in own if note_href(sg)]
+    if notes:
+        li = "\n".join(f'      <li><a href="{h}">{e(sg["short"])}: this month\'s market note</a></li>' for sg, h in notes)
+        out.append(f"""
+  <nav class="related" aria-labelledby="notes-h">
+    <h2 id="notes-h">{e(name)} Market Notes</h2>
+    <ul>
+{li}
+      <li><a href="/blog/">All Market Notes &rarr;</a></li>
+    </ul>
+  </nav>""")
+    others = [c for c in CITIES if c != city and CITIES[c][1] == county]
+    li = "\n".join(f'      <li><a href="/listings/{c}/">{e(CITIES[c][0])} real estate</a></li>' for c in others)
+    out.append(f"""
+  <nav class="related" aria-labelledby="near-h">
+    <h2 id="near-h">More in {e(county)}</h2>
+    <ul>
+{li}
+      <li><a href="/listings/">All South Florida property searches &rarr;</a></li>
+    </ul>
+  </nav>""")
+    hub_seg = {"slug": city, "short": f"{name} real estate", "h1": f"{name} Real Estate (city page)",
+               "agile_tag": f"seg-city-{city}", "form_heading": f"Buying, renting or investing in {name}? Ask Bill",
+               "form_placeholder": f"e.g. what you want to buy or rent in {name}, and your budget"}
+    out.append(inquiry_form(hub_seg, cfg))
+    out.append(f"""
+  <aside class="attribution" aria-label="Listing data attribution"><p>{e(cfg['attribution'])}</p></aside>
+</main>
+{inquiry_script()}""")
+    out.append(footer(cfg))
+    return "".join(out)
+
+
+def city_offer(city, segs):
+    """What a city's searches cover, for its hub copy: only the intents that have a page."""
+    have = {s.get("intent") for s in segs if s.get("city") == city}
+    if city in CITY_EXTRA and "west-palm-beach-multifamily-for-sale" in CITY_EXTRA[city]:
+        have.add("invest")
+    parts = [t for k, t in (("buy", "homes for sale"), ("rent", "annual rentals"), ("invest", "income property"))
+             if k in have]
+    return parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
+
+
+def hub_cities(segs):
+    return [c for c in CITIES if any(s.get("city") == c for s in segs)]
 
 
 def legal_page(slug, cfg, header_html):
@@ -723,6 +915,9 @@ def update_sitemap(segs):
     urls = [f"  <url><loc>{SITE}/listings/</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>",
             f"  <url><loc>{SITE}/privacy/</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>",
             f"  <url><loc>{SITE}/terms/</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>"]
+    for c in hub_cities(segs):
+        urls.append(f"  <url><loc>{city_url(c)}</loc><lastmod>{today}</lastmod>"
+                    f"<changefreq>weekly</changefreq><priority>0.8</priority></url>")
     for s in segs:
         if is_published(s):
             lastmod = s["weekly"]["date"] if is_live(s) else s["updated"]
@@ -749,6 +944,10 @@ def validate(segs):
         img = s.get("image")
         if img and not ((ROOT / IMG_DIR.strip("/") / img.get("file", "")).is_file() and img.get("alt")):
             problems.append(f"{s['slug']}: image needs an existing file under {IMG_DIR} and alt text")
+        if s.get("intent") and s["intent"] not in ("buy", "rent", "invest"):
+            problems.append(f"{s['slug']}: intent must be buy, rent or invest")
+        if bool(s.get("city")) != bool(s.get("intent")):
+            problems.append(f"{s['slug']}: city and intent go together")
         if s["category"] not in CAT_LABEL:
             problems.append(f"{s['slug']}: unknown category {s['category']}")
         if len(s["title"]) > 65:
@@ -772,8 +971,9 @@ def validate(segs):
 def main():
     data = json.loads(DATA.read_text())
     cfg = json.loads(CONFIG.read_text())
-    segs = data["segments"]
-    problems = validate(segs)
+    # "hold": true keeps a drafted segment out of the build until its FlexMLS figures exist.
+    segs = [x for x in data["segments"] if not x.get("hold")]
+    problems = validate(data["segments"])
     if problems:
         print("Data problems:\n  " + "\n  ".join(problems))
         sys.exit(1)
@@ -784,6 +984,9 @@ def main():
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(landing_page(s, cfg, by_slug, header_html))
     (OUT / "index.html").write_text(hub_page(segs, cfg, header_html))
+    for c in hub_cities(segs):
+        (OUT / c).mkdir(parents=True, exist_ok=True)
+        (OUT / c / "index.html").write_text(city_hub_page(c, segs, by_slug, cfg, header_html))
     for slug in cfg.get("legal_pages", {}):
         (ROOT / slug).mkdir(exist_ok=True)
         (ROOT / slug / "index.html").write_text(legal_page(slug, cfg, header_html))
