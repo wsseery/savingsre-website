@@ -554,8 +554,8 @@
       "search_name": "WSS-LP-COM-Retail",
       "category": "commercial-sale",
       "short": "Retail & Strip Centers for Sale",
-      "h1": "Retail Buildings & Strip Centers for Sale in South Florida",
-      "title": "Strip Centers & Shopping Centers for Sale: South Florida",
+      "h1": "Strip Malls & Retail Buildings for Sale in South Florida",
+      "title": "Strip Malls & Strip Centers for Sale: Miami to Palm Beach",
       "description": "Strip centers, strip malls and retail buildings for sale in Miami-Dade, Broward and Palm Beach, from $750K. Refreshed weekly with commentary.",
       "subhead": "Strip centers, retail buildings and free-standing retail from $750K, updated every week.",
       "image": {
@@ -563,7 +563,7 @@
         "alt": "Illustration of a neighborhood strip shopping center and parking lot"
       },
       "intro": [
-        "This search tracks retail investment property for sale across South Florida: neighborhood strip centers, multi-tenant retail buildings, and free-standing retail, priced from $750,000.",
+        "This search tracks retail investment property for sale across South Florida, from Miami-Dade to Palm Beach: neighborhood strip centers and strip malls, multi-tenant retail buildings, and free-standing retail, priced from $750,000.",
         "Retail has been one of the region's strongest property types, with grocery-anchored and service tenants leading demand. Bill helps investors review rent rolls, lease terms and tenant quality, and compare pricing across listings.",
         "Each week the search is re-run, and this page shows the count, what changed, and a link to every active listing."
       ],
@@ -697,7 +697,8 @@
           "result_count": 147
         }
       ],
-      "source_search": "WSS-COM-Retail"
+      "source_search": "WSS-COM-Retail",
+      "note": "south-florida-strip-centers-for-sale-q3-2026"
     },
     {
       "slug": "industrial-warehouse-for-sale",
@@ -1353,7 +1354,8 @@
         "retail-strip-centers-for-sale",
         "office-buildings-for-sale",
         "apartment-buildings-5-plus-units",
-        "land-development-sites-for-sale"
+        "land-development-sites-for-sale",
+        "hotels-motels-for-sale"
       ],
       "agile_tag": "seg-com-mixeduse",
       "form_placeholder": "e.g. downtown Delray or Lake Worth, retail + apartments, under $4M",
@@ -1582,7 +1584,7 @@
       "search_name": "WSS-LP-COM-NNN",
       "category": "commercial-sale",
       "short": "NNN Net-Lease Properties",
-      "h1": "NNN Net-Lease Investment Properties for Sale in Florida",
+      "h1": "NNN Properties for Sale in Miami-Dade, Broward & Palm Beach",
       "title": "NNN Properties for Sale: Miami-Dade, Broward, Palm Beach",
       "description": "NNN (triple-net) properties for sale in Miami-Dade, Broward and Palm Beach counties: the tenant pays taxes, insurance and maintenance. Refreshed weekly.",
       "subhead": "Single-tenant properties where the tenant pays taxes, insurance and maintenance, updated every week.",
@@ -2212,16 +2214,16 @@
       "search_name": "WSS-LP-MF-20plus",
       "category": "multifamily",
       "short": "Apartment Complexes, 20+ Units",
-      "h1": "Apartment Complexes for Sale: 20+ Units in South Florida",
-      "title": "Apartment Complexes for Sale, 20+ Units: South Florida",
-      "description": "Apartment complexes and 20+ unit apartment buildings for sale in South Florida, for syndicators and institutional buyers. Refreshed weekly.",
+      "h1": "20+ Unit Apartment Buildings & Complexes for Sale in South Florida",
+      "title": "20+ Unit Apartment Buildings for Sale: South Florida",
+      "description": "20+ unit apartment buildings and apartment complexes for sale in Miami-Dade, Broward and Palm Beach, for operators and investor groups. Refreshed weekly.",
       "subhead": "Larger apartment communities for experienced operators and investor groups, updated every week.",
       "image": {
         "file": "apartment-complex.svg",
         "alt": "Illustration of an apartment community with three buildings and a pool"
       },
       "intro": [
-        "This search tracks larger apartment communities with 20 or more units across South Florida, suited to experienced operators, syndicators and family offices.",
+        "This search tracks 20-plus-unit apartment buildings and larger apartment communities for sale across South Florida, suited to experienced operators, syndicators and family offices.",
         "South Florida's multifamily vacancy has stayed below the national average thanks to steady population growth and high barriers to new building, which keeps investor interest strong. Bill helps buyer groups source listings, coordinate underwriting and due diligence, and work through financing and insurance.",
         "The search is refreshed weekly with the current count and a link to every active listing."
       ],
@@ -2365,7 +2367,8 @@
           "result_count": 7
         }
       ],
-      "source_search": "new (commercial Multi Family)"
+      "source_search": "new (commercial Multi Family)",
+      "note": "20-unit-apartment-buildings-for-sale-florida"
     },
     {
       "slug": "short-term-rental-investment-properties",
@@ -2421,7 +2424,8 @@
         "multifamily-under-1m",
         "seasonal-furnished-rentals",
         "small-multifamily-1m-to-3m",
-        "oceanfront-homes-for-sale"
+        "oceanfront-homes-for-sale",
+        "hotels-motels-for-sale"
       ],
       "agile_tag": "seg-str-east",
       "form_placeholder": "e.g. 3-bed home or duplex near the beach that allows short-term rentals",
@@ -4116,8 +4120,8 @@
       "category": "multifamily",
       "short": "Florida Apartment Buildings for Sale",
       "h1": "Apartment Buildings for Sale in Florida (5+ Units)",
-      "title": "Apartment Buildings & Complexes for Sale in Florida: 5+ Units",
-      "description": "Florida apartment buildings and apartment complexes for sale, 5 units and up, from $750K. Weekly count, median price and a link to every active MLS listing.",
+      "title": "Florida Apartment Buildings & Complexes for Sale: 5+ Units",
+      "description": "Florida apartment buildings and complexes for sale, 5 units and up, from $750K. Weekly count, median price and a link to every active MLS listing.",
       "subhead": "Five-plus-unit apartment buildings and complexes listed for sale in the MLS, statewide, updated every week.",
       "image": {
         "file": "apartments.svg",
@@ -4225,7 +4229,8 @@
           "date": "2026-12-20",
           "result_count": 89
         }
-      ]
+      ],
+      "note": "florida-apartment-buildings-for-sale-december-2026"
     },
     {
       "slug": "small-warehouse-flex-space-for-lease",
