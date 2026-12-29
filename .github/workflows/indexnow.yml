@@ -1,0 +1,33 @@
+name: indexnow
+# Pings IndexNow (Bing and others) with new or changed pages after each push to main.
+# Bill, 2026-12-29: "Add the new pages to the indexing automatically as well."
+on:
+  push:
+    branches: [main]
+    paths: ["**/*.html", "sitemap.xml"]
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "Send every sitemap URL"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Wait for GitHub Pages to publish
+        run: sleep 150
+      - name: Ping IndexNow
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.all }}" = "true" ]; then
+            python3 scripts/indexnow_ping.py --all
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python3 scripts/indexnow_ping.py HEAD~1 HEAD
+          else
+            python3 scripts/indexnow_ping.py "${{ github.event.before }}" "${{ github.sha }}"
+          fi
