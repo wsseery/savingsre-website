@@ -223,6 +223,7 @@
       <input type="text" name="entry.1278692118" id="d_first">
       <input type="text" name="entry.1953954792" id="d_last">
       <input type="text" name="entry.951643722" id="d_phone">
+      <input type="hidden" name="entry.2069115514" id="d_consent" value="">
       <input type="text" name="entry.856250213" id="d_markets">
       <textarea name="entry.75457957" id="d_notes"></textarea>
       <!-- Required server-side verification token: the investor Google Form REQUIRES entry.643669903,
@@ -276,6 +277,7 @@
         document.getElementById('d_first').value = first;
         document.getElementById('d_last').value = last;
         document.getElementById('d_phone').value = document.getElementById('f_phone').value.trim();
+        document.getElementById('d_consent').value = document.getElementById('f_phone').value.replace(/[^0-9]/g, '').length >= 7 ? 'consent-call-text-web v20261223: phone entered with the call/text notice shown, ' + new Date().toISOString() : '';
         document.getElementById('d_markets').value = document.getElementById('f_markets').value.trim();
         document.getElementById('d_notes').value = lines.join('\n');
         // submit hidden form to Google
