@@ -1,5 +1,45 @@
 [
   {
+    "id": 324,
+    "date": "2026-12-29",
+    "title": "PXV Multifamily buys 247-unit Hollywood East apartments for $63M, $254,858/unit",
+    "summary": "Miami-based PXV Multifamily acquired the 247-unit Hollywood East at 2165 Van Buren Street in Hollywood for $63M, or $254,858 per unit, from JSB Capital Group entities. Berkadia brokered the sale; the buyer assumed a mortgage reduced to $51.2M, held through Freddie Mac with a January 2032 maturity. The 14-story, 579,420-SF building was completed in 2021 and sold then for $102M.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/data/miami/2026/south-florida-top-real-estate-deals-dec-28-2026/",
+    "category": "Multifamily",
+    "importance": "high"
+  },
+  {
+    "id": 323,
+    "date": "2026-12-28",
+    "title": "South Florida multifamily glut seen lasting into 2027",
+    "summary": "Landlords hoping for rent growth may be disappointed: concessions, including a couple of months of free rent, are expected to continue into 2027 amid slower migration. Some developers are pivoting to distressed purchases, while ultra-luxury rentals ($15,000-$25,000/month at Fivesixty in Edgewater) and affordable housing remain viable. Miami-Dade has a shortage of nearly 118,000 affordable units.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/miami/2026/12/28/supply-glut-clouds-multifamily-outlook-in-south-florida/",
+    "category": "Market Data",
+    "importance": "medium"
+  },
+  {
+    "id": 322,
+    "date": "2026-12-28",
+    "title": "Bank OZK, Santander lend $160M for Palm Beach County apartment projects",
+    "summary": "Bank OZK issued a $93M construction loan for Beztak's 298-unit Bocora apartments at 6419 Congress Ave in Boca Raton. Santander provided $67M for the 318-unit Alton West Palm Beach from Kolter Multifamily and Carlyle, including 44 workforce units. Bank OZK has provided $710M of South Florida construction financing this year.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/miami/2026/12/28/bank-ozk-santander-provide-160-million-in-palm-beach-loans/",
+    "category": "Multifamily",
+    "importance": "medium"
+  },
+  {
+    "id": 321,
+    "date": "2026-12-28",
+    "title": "Related Ross' Boca Raton Innovation Campus tops 2026 South Florida office deals",
+    "summary": "Steve Ross' Related Ross bought the nearly 1.8M-SF Boca Raton Innovation Campus (former IBM campus) in September. The price is undisclosed and no deed is recorded, but a $463.8M Ares acquisition loan exceeds every other office price. For the first time in at least three years the top office trade was not in Brickell, which had no deal in the top 10.",
+    "source": "The Real Deal",
+    "sourceUrl": "https://therealdeal.com/miami/2026/12/28/related-ross-deal-tops-south-florida-office-sales-of-2026/",
+    "category": "Commercial/CRE",
+    "importance": "high"
+  },
+  {
     "id": 320,
     "date": "2026-12-24",
     "title": "Related Ross' 254K SF Fiserv lease at Boca campus tops South Florida 2026 office deals",
@@ -117,46 +157,6 @@
     "source": "The Real Deal",
     "sourceUrl": "https://therealdeal.com/miami/2026/12/21/aby-rosens-rfr-nabs-78-million-loan-for-miami-tower/",
     "category": "Development",
-    "importance": "medium"
-  },
-  {
-    "id": 308,
-    "date": "2026-12-18",
-    "title": "Ryder takes 409K-SF Kurv Gratigny warehouse, South Florida's largest 2026 industrial lease",
-    "summary": "Ryder System signed the year's biggest South Florida industrial lease, 409,190 SF at Kurv Gratigny near Miami-Opa Locka Executive Airport, topping the runner-up by more than 100,000 SF. Six of the top 10 leases were renewals; seven were in Miami-Dade. Per Colliers, third-quarter vacancy was 8.5% in Palm Beach, 7.7% in Miami-Dade and 7.5% in Broward, Miami-Dade and Broward each about 1.2 points higher year over year.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/miami/2026/12/18/inside-south-floridas-top-industrial-leases-of-2026/",
-    "category": "Commercial/CRE",
-    "importance": "medium"
-  },
-  {
-    "id": 307,
-    "date": "2026-12-18",
-    "title": "Nora District developers land $190M Bank of America loan for 350-unit The George in West Palm",
-    "summary": "Bank of America provided a $190 million construction loan to an LLC managed by Wheelock Street Capital for a 2.9-acre parcel at 424 11th Street in West Palm Beach's Nora District. The planned 12-story rental high-rise, The George, is slated for 350 apartments, including 52 affordable or workforce units tied to city housing incentives. Amenities include a fifth-story pool and a rooftop gym. It is phase two of the 40-acre district.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/miami/2026/12/18/how-much-did-nora-district-developers-snag-for-rentals/",
-    "category": "Multifamily",
-    "importance": "medium"
-  },
-  {
-    "id": 306,
-    "date": "2026-12-17",
-    "title": "Waldorf Astoria Miami tops off at 1,049 feet, the city's first supertall",
-    "summary": "PMG's Waldorf Astoria Hotel & Residences Miami at 300 Biscayne Boulevard reached its full 1,049-foot height, making it the tallest residential building south of Manhattan. The tower will hold 387 condos and a 205-key hotel; more than 90% of residences are pre-sold, with remaining units starting at $3 million. Completion is expected in 2028. The project closed a $668 million construction loan from Bank OZK and Related Fund Management in 2024.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/miami/2026/12/17/pmgs-waldorf-astoria-tops-off-as-miamis-first-supertall/",
-    "category": "Development",
-    "importance": "high"
-  },
-  {
-    "id": 305,
-    "date": "2026-12-17",
-    "title": "IMC Equity sells 250,000-SF Peppertree Plaza in Margate for $57.3M",
-    "summary": "An IMC Equity Group entity sold the Winn-Dixie-anchored plaza at 5400-5688 W Sample Rd for $57.3M, or $230 per SF. The deed shows an Investcorp-linked buyer, which received a $44.1M Unitedbank mortgage. The 26.7-acre center last sold for $45.5M in 2018.",
-    "source": "The Real Deal",
-    "sourceUrl": "https://therealdeal.com/data/miami/2026/imc-equity-group-sells-margate-shopping-plaza/",
-    "category": "Commercial/CRE",
     "importance": "medium"
   }
 ]

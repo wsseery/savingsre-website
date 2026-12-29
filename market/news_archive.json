@@ -1,11 +1,55 @@
 {
   "meta": {
     "created": "2026-07-06",
-    "updated": "2026-12-25",
+    "updated": "2026-12-29",
     "note": "Archive of items rotated off the live market/news_data.json 16-item list. Weekly refresh APPENDS dropped items here (newest first) - never delete. Same item schema as news_data.json. Not rendered on the site; kept for content reuse, history, and a future archive/search section.",
-    "count": 298
+    "count": 302
   },
   "items": [
+    {
+      "id": 308,
+      "date": "2026-12-18",
+      "title": "Ryder takes 409K-SF Kurv Gratigny warehouse, South Florida's largest 2026 industrial lease",
+      "summary": "Ryder System signed the year's biggest South Florida industrial lease, 409,190 SF at Kurv Gratigny near Miami-Opa Locka Executive Airport, topping the runner-up by more than 100,000 SF. Six of the top 10 leases were renewals; seven were in Miami-Dade. Per Colliers, third-quarter vacancy was 8.5% in Palm Beach, 7.7% in Miami-Dade and 7.5% in Broward, Miami-Dade and Broward each about 1.2 points higher year over year.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/18/inside-south-floridas-top-industrial-leases-of-2026/",
+      "category": "Commercial/CRE",
+      "importance": "medium",
+      "archivedOn": "2026-12-29"
+    },
+    {
+      "id": 307,
+      "date": "2026-12-18",
+      "title": "Nora District developers land $190M Bank of America loan for 350-unit The George in West Palm",
+      "summary": "Bank of America provided a $190 million construction loan to an LLC managed by Wheelock Street Capital for a 2.9-acre parcel at 424 11th Street in West Palm Beach's Nora District. The planned 12-story rental high-rise, The George, is slated for 350 apartments, including 52 affordable or workforce units tied to city housing incentives. Amenities include a fifth-story pool and a rooftop gym. It is phase two of the 40-acre district.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/18/how-much-did-nora-district-developers-snag-for-rentals/",
+      "category": "Multifamily",
+      "importance": "medium",
+      "archivedOn": "2026-12-29"
+    },
+    {
+      "id": 306,
+      "date": "2026-12-17",
+      "title": "Waldorf Astoria Miami tops off at 1,049 feet, the city's first supertall",
+      "summary": "PMG's Waldorf Astoria Hotel & Residences Miami at 300 Biscayne Boulevard reached its full 1,049-foot height, making it the tallest residential building south of Manhattan. The tower will hold 387 condos and a 205-key hotel; more than 90% of residences are pre-sold, with remaining units starting at $3 million. Completion is expected in 2028. The project closed a $668 million construction loan from Bank OZK and Related Fund Management in 2024.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/17/pmgs-waldorf-astoria-tops-off-as-miamis-first-supertall/",
+      "category": "Development",
+      "importance": "high",
+      "archivedOn": "2026-12-29"
+    },
+    {
+      "id": 305,
+      "date": "2026-12-17",
+      "title": "IMC Equity sells 250,000-SF Peppertree Plaza in Margate for $57.3M",
+      "summary": "An IMC Equity Group entity sold the Winn-Dixie-anchored plaza at 5400-5688 W Sample Rd for $57.3M, or $230 per SF. The deed shows an Investcorp-linked buyer, which received a $44.1M Unitedbank mortgage. The 26.7-acre center last sold for $45.5M in 2018.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/data/miami/2026/imc-equity-group-sells-margate-shopping-plaza/",
+      "category": "Commercial/CRE",
+      "importance": "medium",
+      "archivedOn": "2026-12-29"
+    },
     {
       "id": 304,
       "date": "2026-12-16",
