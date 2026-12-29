@@ -575,6 +575,9 @@ def landing_page(seg, cfg, by_slug, header_html):
             links += f'\n      <li><a href="/listings/{seg["city"]}/">All {e(CITIES[seg["city"]][0])} real estate</a></li>'
         if note_href(seg):
             links += f'\n      <li><a href="{note_href(seg)}">Read the market note: {e(seg["short"])}</a></li>'
+        # Optional extra links (2026-12-29): seg["more_links"] = [[href, label], ...], e.g. a city hub or an answer page.
+        for href, label in seg.get("more_links", []):
+            links += f'\n      <li><a href="{e(href)}">{e(label)}</a></li>'
         out.append(f"""
   <nav class="related" aria-labelledby="related-h">
     <h2 id="related-h">Related Searches</h2>

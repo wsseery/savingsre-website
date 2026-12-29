@@ -1391,7 +1391,8 @@
         "office-buildings-for-sale",
         "apartment-buildings-5-plus-units",
         "land-development-sites-for-sale",
-        "hotels-motels-for-sale"
+        "hotels-motels-for-sale",
+        "fort-lauderdale-mixed-use-properties-for-sale"
       ],
       "agile_tag": "seg-com-mixeduse",
       "form_placeholder": "e.g. downtown Delray or Lake Worth, retail + apartments, under $4M",
@@ -2632,7 +2633,8 @@
         "oceanfront-homes-for-sale",
         "intracoastal-homes-for-sale",
         "country-club-homes-for-sale",
-        "condos-for-sale-under-500k"
+        "condos-for-sale-under-500k",
+        "luxury-55-plus-communities"
       ],
       "agile_tag": "seg-res-lux-sfr",
       "form_placeholder": "e.g. 4+ bedrooms, pool, east Boca or Fort Lauderdale, $2.5M\u2013$4M",
@@ -2918,7 +2920,8 @@
         "oceanfront-homes-for-sale",
         "luxury-homes-for-sale",
         "country-club-homes-for-sale",
-        "seasonal-furnished-rentals"
+        "seasonal-furnished-rentals",
+        "intracoastal-condos-for-sale"
       ],
       "agile_tag": "seg-lux-intracoastal",
       "form_placeholder": "e.g. Intracoastal home with a 50 ft dock, no fixed bridges, Boca to Pompano",
@@ -3057,7 +3060,8 @@
         "luxury-homes-for-sale",
         "intracoastal-homes-for-sale",
         "oceanfront-homes-for-sale",
-        "condos-for-sale-under-500k"
+        "condos-for-sale-under-500k",
+        "luxury-55-plus-communities"
       ],
       "agile_tag": "seg-lux-countryclub",
       "form_placeholder": "e.g. golf community, non-mandatory membership, 3\u20134 bedrooms, Boca or Delray",
@@ -3212,7 +3216,10 @@
         "oceanfront-homes-for-sale",
         "luxury-homes-for-sale",
         "homes-for-rent",
-        "seasonal-furnished-rentals"
+        "seasonal-furnished-rentals",
+        "boca-raton-condos-for-sale",
+        "fort-lauderdale-condos-for-sale",
+        "intracoastal-condos-for-sale"
       ],
       "agile_tag": "seg-res-condo-500k",
       "form_placeholder": "e.g. 2-bed condo under $400K, low fees, pets allowed",
@@ -4503,7 +4510,9 @@
         "office-space-for-lease",
         "medical-office-for-lease",
         "palm-beach-county-retail-space-for-lease",
-        "owner-user-office-flex-for-sale"
+        "owner-user-office-flex-for-sale",
+        "broward-county-office-space-for-lease",
+        "miami-dade-county-office-space-for-lease"
       ],
       "agile_tag": "seg-lease-office-pbc",
       "form_placeholder": "e.g. 1,200 sq ft, 3 offices + reception, Boca or West Palm",
@@ -4709,7 +4718,9 @@
         "industrial-warehouse-for-lease",
         "small-warehouse-flex-space-for-lease",
         "palm-beach-county-office-space-for-lease",
-        "industrial-warehouse-for-sale"
+        "industrial-warehouse-for-sale",
+        "broward-county-industrial-warehouse-for-lease",
+        "miami-dade-county-industrial-warehouse-for-lease"
       ],
       "agile_tag": "seg-lease-industrial-pbc",
       "form_placeholder": "e.g. 4,000 sq ft warehouse, dock door, Riviera Beach or Lake Worth",
@@ -4935,7 +4946,10 @@
         "condos-for-sale-under-500k",
         "country-club-homes-for-sale",
         "boca-raton-homes-for-sale",
-        "delray-beach-homes-for-sale"
+        "delray-beach-homes-for-sale",
+        "55-plus-communities-palm-beach-county",
+        "55-plus-communities-broward-county",
+        "luxury-55-plus-communities"
       ],
       "agile_tag": "seg-res-55plus",
       "form_placeholder": "e.g. 2-bed condo or villa, under $300K, Boynton or Delray, golf nearby",
@@ -8905,6 +8919,1814 @@
       ],
       "source_search": "WSS-LP-MF-2to4-Duplex with City added (Save Type New, 2026-12-23)",
       "note": "deerfield-beach-duplexes-fourplexes-for-sale-december-2026"
+    },
+    {
+      "slug": "broward-county-office-space-for-lease",
+      "search_name": "WSS-LP-LSE-Office-Broward",
+      "category": "commercial-lease",
+      "short": "Broward County Office Space for Lease",
+      "h1": "Broward County Office Space for Lease",
+      "title": "Broward County Office Space for Lease: Hollywood to Deerfield",
+      "description": "Broward County office space for lease, from Fort Lauderdale and Hollywood to Pompano Beach and Deerfield Beach. Weekly count and every active listing.",
+      "subhead": "Executive suites, professional offices and full floors for lease in Broward County, updated every week.",
+      "image": {
+        "file": "office-tower.svg",
+        "alt": "Illustration of an office building"
+      },
+      "intro": [
+        "This search tracks office space listed for lease in Broward County only, from Hollywood and Fort Lauderdale north through Pompano Beach and Deerfield Beach: executive suites, professional offices and full floors.",
+        "A Broward County search is smaller than the three-county one, so it is quicker to review. Bill helps tenants compare each space on location, size, parking and zoning for the intended use, and negotiates rent, term and build-out with the landlord.",
+        "Each week the search is refreshed with the current number of spaces and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Broward County"
+        ],
+        [
+          "Property type",
+          "Commercial lease \u00b7 Office"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Why does this search show fewer spaces than the South Florida search?",
+          "It covers Broward County only. The three-county search adds Palm Beach and Miami-Dade, where more spaces are listed."
+        ],
+        [
+          "What costs come on top of the base rent?",
+          "Many commercial leases add the tenant's share of taxes, insurance and common-area maintenance, sales tax on rent where it applies, and utilities. Ask for the full monthly figure before comparing spaces."
+        ],
+        [
+          "Who pays the broker on a commercial lease?",
+          "Usually the landlord pays the leasing commissions, including the tenant's broker. Bill confirms the arrangement for each space."
+        ]
+      ],
+      "related": [
+        "office-space-for-lease",
+        "palm-beach-county-office-space-for-lease",
+        "miami-dade-county-office-space-for-lease",
+        "broward-county-industrial-warehouse-for-lease",
+        "medical-office-for-lease"
+      ],
+      "agile_tag": "seg-lease-office-broward",
+      "form_placeholder": "e.g. 1,500 sq ft, 4 offices + reception, Fort Lauderdale or Plantation",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-29)",
+      "area_label": "Broward County",
+      "place_name": "Broward County, Florida",
+      "more_links": [
+        [
+          "/listings/fort-lauderdale/",
+          "All Fort Lauderdale real estate"
+        ]
+      ],
+      "weekly": {
+        "date": "2026-12-29",
+        "result_count": 298,
+        "prior_count": null,
+        "mls_url": "",
+        "link_generated": null,
+        "link_expires": null,
+        "commentary": [
+          "This week the search shows 298 active listings in Broward County. The median space has been on the market 127.5 days, and 69 listings have changed their asking rent since they were listed."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "298",
+            "source": "FlexMLS saved search WSS-LP-LSE-Office-Broward, run Dec 29, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "127.5",
+            "source": "FlexMLS saved search WSS-LP-LSE-Office-Broward, run Dec 29, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "69",
+            "source": "FlexMLS saved search WSS-LP-LSE-Office-Broward, run Dec 29, 2026"
+          }
+        ]
+      },
+      "history": [],
+      "note": "broward-county-office-space-for-lease-december-2026"
+    },
+    {
+      "slug": "miami-dade-county-office-space-for-lease",
+      "search_name": "WSS-LP-LSE-Office-MiamiDade",
+      "category": "commercial-lease",
+      "short": "Miami-Dade County Office Space for Lease",
+      "h1": "Miami-Dade County Office Space for Lease",
+      "title": "Miami-Dade County Office Space for Lease: Miami, Doral & More",
+      "description": "Miami-Dade County office space for lease, from Miami and Coral Gables to Doral and Aventura. Weekly count and a link to every active listing.",
+      "subhead": "Executive suites, professional offices and full floors for lease in Miami-Dade County, updated every week.",
+      "image": {
+        "file": "office-tower.svg",
+        "alt": "Illustration of an office building"
+      },
+      "intro": [
+        "This search tracks office space listed for lease in Miami-Dade County only, from Miami and Coral Gables to Doral and Aventura: executive suites, professional offices and full floors.",
+        "A Miami-Dade County search is smaller than the three-county one, so it is quicker to review. Bill helps tenants compare each space on location, size, parking and zoning for the intended use, and negotiates rent, term and build-out with the landlord.",
+        "Each week the search is refreshed with the current number of spaces and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Miami-Dade County"
+        ],
+        [
+          "Property type",
+          "Commercial lease \u00b7 Office"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Why does this search show fewer spaces than the South Florida search?",
+          "It covers Miami-Dade County only. The three-county search adds Palm Beach and Broward, where more spaces are listed."
+        ],
+        [
+          "What costs come on top of the base rent?",
+          "Many commercial leases add the tenant's share of taxes, insurance and common-area maintenance, sales tax on rent where it applies, and utilities. Ask for the full monthly figure before comparing spaces."
+        ],
+        [
+          "Who pays the broker on a commercial lease?",
+          "Usually the landlord pays the leasing commissions, including the tenant's broker. Bill confirms the arrangement for each space."
+        ]
+      ],
+      "related": [
+        "office-space-for-lease",
+        "palm-beach-county-office-space-for-lease",
+        "broward-county-office-space-for-lease",
+        "miami-dade-county-industrial-warehouse-for-lease",
+        "medical-office-for-lease"
+      ],
+      "agile_tag": "seg-lease-office-miamidade",
+      "form_placeholder": "e.g. 2,000 sq ft, 5 offices + conference room, Brickell or Doral",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-29)",
+      "area_label": "Miami-Dade County",
+      "place_name": "Miami-Dade County, Florida",
+      "weekly": {
+        "date": "2026-12-29",
+        "result_count": 594,
+        "prior_count": null,
+        "mls_url": "",
+        "link_generated": null,
+        "link_expires": null,
+        "commentary": [
+          "This week the search shows 594 active listings in Miami-Dade County. The median space has been on the market 107 days, and 153 listings have changed their asking rent since they were listed."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "594",
+            "source": "FlexMLS saved search WSS-LP-LSE-Office-MiamiDade, run Dec 29, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "107",
+            "source": "FlexMLS saved search WSS-LP-LSE-Office-MiamiDade, run Dec 29, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "153",
+            "source": "FlexMLS saved search WSS-LP-LSE-Office-MiamiDade, run Dec 29, 2026"
+          }
+        ]
+      },
+      "history": [],
+      "note": "miami-dade-county-office-space-for-lease-december-2026"
+    },
+    {
+      "slug": "broward-county-industrial-warehouse-for-lease",
+      "search_name": "WSS-LP-LSE-Industrial-Broward",
+      "category": "commercial-lease",
+      "short": "Broward County Industrial & Warehouse Space for Lease",
+      "h1": "Broward County Industrial & Warehouse Space for Lease",
+      "title": "Broward County Industrial & Warehouse Space for Lease",
+      "description": "Broward County industrial and warehouse space for lease, including Fort Lauderdale warehouses. Weekly count and a link to every active listing.",
+      "subhead": "Warehouses, flex units and industrial buildings for lease in Broward County, updated every week.",
+      "image": {
+        "file": "warehouse.svg",
+        "alt": "Illustration of a warehouse with loading docks"
+      },
+      "intro": [
+        "This search tracks industrial space listed for lease in Broward County only, from Hollywood and Fort Lauderdale north through Pompano Beach and Deerfield Beach: warehouses, flex units and industrial buildings.",
+        "A Broward County search is smaller than the three-county one, so it is quicker to review. Bill helps tenants compare each space on location, size, parking and zoning for the intended use, and negotiates rent, term and build-out with the landlord.",
+        "Each week the search is refreshed with the current number of spaces and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Broward County"
+        ],
+        [
+          "Property type",
+          "Commercial lease \u00b7 Industrial"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Why does this search show fewer spaces than the South Florida search?",
+          "It covers Broward County only. The three-county search adds Palm Beach and Miami-Dade, where more spaces are listed."
+        ],
+        [
+          "What costs come on top of the base rent?",
+          "Many commercial leases add the tenant's share of taxes, insurance and common-area maintenance, sales tax on rent where it applies, and utilities. Ask for the full monthly figure before comparing spaces."
+        ],
+        [
+          "Who pays the broker on a commercial lease?",
+          "Usually the landlord pays the leasing commissions, including the tenant's broker. Bill confirms the arrangement for each space."
+        ]
+      ],
+      "related": [
+        "industrial-warehouse-for-lease",
+        "small-warehouse-flex-space-for-lease",
+        "palm-beach-county-industrial-space-for-lease",
+        "miami-dade-county-industrial-warehouse-for-lease",
+        "broward-county-office-space-for-lease"
+      ],
+      "agile_tag": "seg-lease-industrial-broward",
+      "form_placeholder": "e.g. 5,000 sq ft warehouse, dock door, Fort Lauderdale or Pompano Beach",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-29)",
+      "area_label": "Broward County",
+      "place_name": "Broward County, Florida",
+      "more_links": [
+        [
+          "/listings/fort-lauderdale/",
+          "All Fort Lauderdale real estate"
+        ]
+      ],
+      "weekly": {
+        "date": "2026-12-29",
+        "result_count": 121,
+        "prior_count": null,
+        "mls_url": "",
+        "link_generated": null,
+        "link_expires": null,
+        "commentary": [
+          "This week the search shows 121 active listings in Broward County. The median space has been on the market 102 days, and 31 listings have changed their asking rent since they were listed."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "121",
+            "source": "FlexMLS saved search WSS-LP-LSE-Industrial-Broward, run Dec 29, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "102",
+            "source": "FlexMLS saved search WSS-LP-LSE-Industrial-Broward, run Dec 29, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "31",
+            "source": "FlexMLS saved search WSS-LP-LSE-Industrial-Broward, run Dec 29, 2026"
+          }
+        ]
+      },
+      "history": [],
+      "note": "broward-county-industrial-warehouse-for-lease-december-2026"
+    },
+    {
+      "slug": "miami-dade-county-industrial-warehouse-for-lease",
+      "search_name": "WSS-LP-LSE-Industrial-MiamiDade",
+      "category": "commercial-lease",
+      "short": "Miami-Dade County Industrial & Warehouse Space for Lease",
+      "h1": "Miami-Dade County Industrial & Warehouse Space for Lease",
+      "title": "Miami-Dade County Industrial & Warehouse Space for Lease",
+      "description": "Miami-Dade County industrial and warehouse space for lease, from Miami and Medley to Doral and Homestead. Weekly count and every active listing.",
+      "subhead": "Warehouses, flex units and industrial buildings for lease in Miami-Dade County, updated every week.",
+      "image": {
+        "file": "warehouse.svg",
+        "alt": "Illustration of a warehouse with loading docks"
+      },
+      "intro": [
+        "This search tracks industrial space listed for lease in Miami-Dade County only, from Miami and Medley to Doral and Homestead: warehouses, flex units and industrial buildings.",
+        "A Miami-Dade County search is smaller than the three-county one, so it is quicker to review. Bill helps tenants compare each space on location, size, parking and zoning for the intended use, and negotiates rent, term and build-out with the landlord.",
+        "Each week the search is refreshed with the current number of spaces and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Miami-Dade County"
+        ],
+        [
+          "Property type",
+          "Commercial lease \u00b7 Industrial"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Why does this search show fewer spaces than the South Florida search?",
+          "It covers Miami-Dade County only. The three-county search adds Palm Beach and Broward, where more spaces are listed."
+        ],
+        [
+          "What costs come on top of the base rent?",
+          "Many commercial leases add the tenant's share of taxes, insurance and common-area maintenance, sales tax on rent where it applies, and utilities. Ask for the full monthly figure before comparing spaces."
+        ],
+        [
+          "Who pays the broker on a commercial lease?",
+          "Usually the landlord pays the leasing commissions, including the tenant's broker. Bill confirms the arrangement for each space."
+        ]
+      ],
+      "related": [
+        "industrial-warehouse-for-lease",
+        "small-warehouse-flex-space-for-lease",
+        "palm-beach-county-industrial-space-for-lease",
+        "broward-county-industrial-warehouse-for-lease",
+        "miami-dade-county-office-space-for-lease"
+      ],
+      "agile_tag": "seg-lease-industrial-miamidade",
+      "form_placeholder": "e.g. 8,000 sq ft warehouse, dock doors, Doral or Medley",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-29)",
+      "area_label": "Miami-Dade County",
+      "place_name": "Miami-Dade County, Florida",
+      "weekly": {
+        "date": "2026-12-29",
+        "result_count": 261,
+        "prior_count": null,
+        "mls_url": "",
+        "link_generated": null,
+        "link_expires": null,
+        "commentary": [
+          "This week the search shows 261 active listings in Miami-Dade County. The median space has been on the market 124 days, and 57 listings have changed their asking rent since they were listed."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "261",
+            "source": "FlexMLS saved search WSS-LP-LSE-Industrial-MiamiDade, run Dec 29, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "124",
+            "source": "FlexMLS saved search WSS-LP-LSE-Industrial-MiamiDade, run Dec 29, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "57",
+            "source": "FlexMLS saved search WSS-LP-LSE-Industrial-MiamiDade, run Dec 29, 2026"
+          }
+        ]
+      },
+      "history": [],
+      "note": "miami-dade-county-industrial-warehouse-for-lease-december-2026"
+    },
+    {
+      "slug": "fort-lauderdale-mixed-use-properties-for-sale",
+      "search_name": "WSS-LP-COM-MixedUse-FortLauderdale",
+      "category": "commercial-sale",
+      "short": "Fort Lauderdale Mixed-Use Property for Sale",
+      "h1": "Mixed-Use Property for Sale in Fort Lauderdale",
+      "title": "Mixed-Use Property for Sale in Fort Lauderdale, FL",
+      "description": "Mixed-use buildings with retail, office and apartments for sale in Fort Lauderdale, from $750K. Weekly count and a link to every active listing.",
+      "subhead": "Buildings combining retail or office with apartments in Fort Lauderdale, updated every week.",
+      "image": {
+        "file": "mixed-use.svg",
+        "alt": "Illustration of a mixed-use building with shops below and apartments above"
+      },
+      "intro": [
+        "This search tracks mixed-use property for sale in Fort Lauderdale, priced from $750,000: main-street buildings with shops below and apartments above, and larger properties combining retail, office and residential income.",
+        "Mixed use spreads risk across tenant types and often sits in walkable areas with steady demand. It also adds complexity in leasing, insurance and financing. Bill helps investors sort through each income stream and compare listings on a like-for-like basis.",
+        "The search is refreshed weekly with the current count and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Fort Lauderdale (Broward County)"
+        ],
+        [
+          "Property type",
+          "Mixed use"
+        ],
+        [
+          "Price",
+          "$750K and up"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "How is mixed-use property financed?",
+          "Lenders look at the share of residential versus commercial income. Properties that are mostly residential may qualify for multifamily-style loans; others need commercial financing."
+        ],
+        [
+          "What are the advantages of mixed-use property?",
+          "Diversified income from different tenant types, often in walkable, high-demand locations, and sometimes favorable zoning for redevelopment."
+        ],
+        [
+          "What risks should I watch for?",
+          "Different lease structures for each use, higher insurance complexity, and the effect of a commercial vacancy on total income."
+        ],
+        [
+          "Why are there so few listings in this search?",
+          "It covers one city and starts at $750,000, so the pool is small and changes slowly. Bill also tracks off-market opportunities and can search a wider area for you."
+        ]
+      ],
+      "related": [
+        "mixed-use-properties-for-sale",
+        "fort-lauderdale-investment-property-for-sale",
+        "fort-lauderdale-homes-for-sale",
+        "office-buildings-for-sale",
+        "retail-strip-centers-for-sale"
+      ],
+      "agile_tag": "seg-com-mixeduse-fortlauderdale",
+      "form_placeholder": "e.g. retail + apartments, Las Olas or Wilton Manors area, under $3M",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-29)",
+      "area_label": "Fort Lauderdale, Broward County",
+      "place_name": "Fort Lauderdale, Florida",
+      "weekly": {
+        "date": "2026-12-29",
+        "result_count": 14,
+        "prior_count": null,
+        "mls_url": "",
+        "link_generated": null,
+        "link_expires": null,
+        "commentary": [
+          "This week the search shows 14 active listings in Fort Lauderdale, with a median asking price of $1,799,500. The median listing has been on the market 227.5 days, and 6 listings (43%) have changed price since they were listed."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "14",
+            "source": "FlexMLS saved search WSS-LP-COM-MixedUse-FortLauderdale, run Dec 29, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$1,799,500",
+            "source": "FlexMLS saved search WSS-LP-COM-MixedUse-FortLauderdale, run Dec 29, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "227.5",
+            "source": "FlexMLS saved search WSS-LP-COM-MixedUse-FortLauderdale, run Dec 29, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "6",
+            "source": "FlexMLS saved search WSS-LP-COM-MixedUse-FortLauderdale, run Dec 29, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "43%",
+            "source": "6 of 14, FlexMLS saved search WSS-LP-COM-MixedUse-FortLauderdale, run Dec 29, 2026"
+          },
+          {
+            "label": "Price floor of the search",
+            "value": "$750,000",
+            "source": "Search criteria, FlexMLS saved search WSS-LP-COM-MixedUse-FortLauderdale"
+          }
+        ]
+      },
+      "history": [],
+      "city": "fort-lauderdale",
+      "intent": "invest",
+      "note": "fort-lauderdale-mixed-use-properties-for-sale-december-2026"
+    },
+    {
+      "slug": "55-plus-communities-palm-beach-county",
+      "search_name": "WSS-LP-RES-55Plus-PBC",
+      "category": "residential-sale",
+      "short": "55+ Communities in Palm Beach County",
+      "h1": "55+ Communities in Palm Beach County: Homes & Condos for Sale",
+      "title": "55+ Communities in Palm Beach County: Homes & Condos for Sale",
+      "description": "Homes, villas and condos for sale in 55-and-over communities across Palm Beach County. Weekly count, median price and every active listing.",
+      "subhead": "Homes, villas and condos in communities listed as 55-and-over across Palm Beach County, updated every week.",
+      "image": {
+        "file": "country-club.svg",
+        "alt": "Illustration of a single-story villa by a golf course"
+      },
+      "intro": [
+        "This search tracks residential listings that the listing agent has marked as being in a senior (55-and-over) community in Palm Beach County: condominiums, villas, townhomes and single-family homes, from Boca Raton and Delray Beach to West Palm Beach and Jupiter.",
+        "Each 55-and-over community sets its own rules on age, occupancy, leasing, pets and association approval, and fees and amenities differ widely. Whether a buyer meets a community's requirements is decided by its association, not by this page or by Bill. Bill helps buyers compare communities and review the association's documents, budget and approval process before making an offer.",
+        "Each week the search is re-run, and this page shows the current count and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Palm Beach County"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Community",
+          "Senior (55+) community"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "How is a 55+ community defined here?",
+          "By the MLS field Senior Community, which the listing agent fills in. Always confirm a community's age and occupancy rules in its association documents."
+        ],
+        [
+          "Does every 55+ community have the same rules?",
+          "No. Age-restriction rules, association approvals and leasing limits vary from one community to the next. Ask for the association's governing documents and application requirements early. The association, not the MLS listing, decides who is approved."
+        ],
+        [
+          "Is there an association approval process?",
+          "Most 55-and-over condominiums and many homeowners associations require an application and approval before closing. Allow time for it in the contract."
+        ],
+        [
+          "Can I rent out a home in a 55+ community?",
+          "It depends on the community. Many limit or prohibit leasing, or require a waiting period after purchase. Check the rules before you buy."
+        ],
+        [
+          "What do association fees cover?",
+          "It varies: often building insurance, exterior maintenance, common areas and amenities, and sometimes cable or water. Ask for the budget and any planned assessments."
+        ]
+      ],
+      "related": [
+        "55-plus-community-homes-for-sale",
+        "55-plus-communities-boca-raton",
+        "55-plus-communities-delray-beach",
+        "55-plus-communities-boynton-beach",
+        "55-plus-communities-west-palm-beach",
+        "55-plus-communities-broward-county",
+        "luxury-55-plus-communities",
+        "country-club-homes-for-sale",
+        "condos-for-sale-under-500k"
+      ],
+      "agile_tag": "seg-res-55plus-pbc",
+      "form_placeholder": "e.g. 2-bed condo or villa, under $300K, Boynton or Delray, golf nearby",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-29)",
+      "area_label": "Palm Beach County",
+      "place_name": "Palm Beach County, Florida",
+      "more_links": [
+        [
+          "/answers/how-much-do-55-plus-community-homes-cost-in-south-florida/",
+          "How much do homes in 55+ communities cost in Palm Beach and Broward?"
+        ]
+      ],
+      "weekly": {
+        "date": "2026-12-29",
+        "result_count": 3330,
+        "prior_count": null,
+        "mls_url": "",
+        "link_generated": null,
+        "link_expires": null,
+        "commentary": [
+          "This week the search shows 3,330 active listings in 55-and-over communities in Palm Beach County, with a median asking price of $185,000. The median listing has been on the market 83 days, and 1,659 listings (50%) have changed price since they were listed."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "3,330",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-PBC, run Dec 29, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$185,000",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-PBC, run Dec 29, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "83",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-PBC, run Dec 29, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "1,659",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-PBC, run Dec 29, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "50%",
+            "source": "1,659 of 3,330, FlexMLS saved search WSS-LP-RES-55Plus-PBC, run Dec 29, 2026"
+          }
+        ]
+      },
+      "history": [],
+      "note": "55-plus-communities-palm-beach-county-december-2026"
+    },
+    {
+      "slug": "55-plus-communities-boynton-beach",
+      "search_name": "WSS-LP-RES-55Plus-BoyntonBeach",
+      "category": "residential-sale",
+      "short": "55+ Communities in Boynton Beach",
+      "h1": "55+ Communities in Boynton Beach: Homes & Condos for Sale",
+      "title": "55+ Communities in Boynton Beach: Homes & Condos for Sale",
+      "description": "Homes, villas and condos for sale in 55-and-over communities in Boynton Beach, FL. Weekly count, median price and a link to every active listing.",
+      "subhead": "Homes, villas and condos in communities listed as 55-and-over in Boynton Beach, updated every week.",
+      "image": {
+        "file": "country-club.svg",
+        "alt": "Illustration of a single-story villa by a golf course"
+      },
+      "intro": [
+        "This search tracks residential listings in the city of Boynton Beach, Palm Beach County, that the listing agent has marked as being in a senior (55-and-over) community: condominiums, villas, townhomes and single-family homes.",
+        "Each 55-and-over community sets its own rules on age, occupancy, leasing, pets and association approval, and fees and amenities differ widely. Whether a buyer meets a community's requirements is decided by its association, not by this page or by Bill. Bill helps buyers compare communities and review the association's documents, budget and approval process before making an offer.",
+        "Each week the search is re-run, and this page shows the current count and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Boynton Beach (Palm Beach County)"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Community",
+          "Senior (55+) community"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "How is a 55+ community defined here?",
+          "By the MLS field Senior Community, which the listing agent fills in. Always confirm a community's age and occupancy rules in its association documents."
+        ],
+        [
+          "Does every 55+ community have the same rules?",
+          "No. Age-restriction rules, association approvals and leasing limits vary from one community to the next. Ask for the association's governing documents and application requirements early. The association, not the MLS listing, decides who is approved."
+        ],
+        [
+          "Is there an association approval process?",
+          "Most 55-and-over condominiums and many homeowners associations require an application and approval before closing. Allow time for it in the contract."
+        ],
+        [
+          "Can I rent out a home in a 55+ community?",
+          "It depends on the community. Many limit or prohibit leasing, or require a waiting period after purchase. Check the rules before you buy."
+        ],
+        [
+          "What do association fees cover?",
+          "It varies: often building insurance, exterior maintenance, common areas and amenities, and sometimes cable or water. Ask for the budget and any planned assessments."
+        ],
+        [
+          "How is the city decided?",
+          "By the City field on each MLS listing. Some addresses with a Boynton Beach mailing address are outside the city limits and may be listed under a different city or unincorporated area."
+        ]
+      ],
+      "related": [
+        "boynton-beach-homes-for-sale",
+        "55-plus-communities-palm-beach-county",
+        "luxury-55-plus-communities",
+        "55-plus-community-homes-for-sale"
+      ],
+      "agile_tag": "seg-res-55plus-boynton-beach",
+      "form_placeholder": "e.g. 2-bed villa under $350K in Boynton Beach, pool, golf nearby",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-29)",
+      "area_label": "Boynton Beach, Palm Beach County",
+      "place_name": "Boynton Beach, Florida",
+      "weekly": {
+        "date": "2026-12-29",
+        "result_count": 707,
+        "prior_count": null,
+        "mls_url": "",
+        "link_generated": null,
+        "link_expires": null,
+        "commentary": [
+          "This week the search shows 707 active listings in 55-and-over communities in Boynton Beach, with a median asking price of $275,000. The median listing has been on the market 75 days, and 357 listings (50%) have changed price since they were listed."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "707",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-BoyntonBeach, run Dec 29, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$275,000",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-BoyntonBeach, run Dec 29, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "75",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-BoyntonBeach, run Dec 29, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "357",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-BoyntonBeach, run Dec 29, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "50%",
+            "source": "357 of 707, FlexMLS saved search WSS-LP-RES-55Plus-BoyntonBeach, run Dec 29, 2026"
+          }
+        ]
+      },
+      "history": [],
+      "city": "boynton-beach",
+      "intent": "buy",
+      "note": "55-plus-communities-boynton-beach-december-2026"
+    },
+    {
+      "slug": "55-plus-communities-west-palm-beach",
+      "search_name": "WSS-LP-RES-55Plus-WestPalmBeach",
+      "category": "residential-sale",
+      "short": "55+ Communities in West Palm Beach",
+      "h1": "55+ Communities in West Palm Beach: Homes & Condos for Sale",
+      "title": "55+ Communities in West Palm Beach: Homes & Condos for Sale",
+      "description": "Homes, villas and condos for sale in 55-and-over communities in West Palm Beach, FL. Weekly count, median price and a link to every active listing.",
+      "subhead": "Homes, villas and condos in communities listed as 55-and-over in West Palm Beach, updated every week.",
+      "image": {
+        "file": "country-club.svg",
+        "alt": "Illustration of a single-story villa by a golf course"
+      },
+      "intro": [
+        "This search tracks residential listings in the city of West Palm Beach, Palm Beach County, that the listing agent has marked as being in a senior (55-and-over) community: condominiums, villas, townhomes and single-family homes.",
+        "Each 55-and-over community sets its own rules on age, occupancy, leasing, pets and association approval, and fees and amenities differ widely. Whether a buyer meets a community's requirements is decided by its association, not by this page or by Bill. Bill helps buyers compare communities and review the association's documents, budget and approval process before making an offer.",
+        "Each week the search is re-run, and this page shows the current count and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "West Palm Beach (Palm Beach County)"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Community",
+          "Senior (55+) community"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "How is a 55+ community defined here?",
+          "By the MLS field Senior Community, which the listing agent fills in. Always confirm a community's age and occupancy rules in its association documents."
+        ],
+        [
+          "Does every 55+ community have the same rules?",
+          "No. Age-restriction rules, association approvals and leasing limits vary from one community to the next. Ask for the association's governing documents and application requirements early. The association, not the MLS listing, decides who is approved."
+        ],
+        [
+          "Is there an association approval process?",
+          "Most 55-and-over condominiums and many homeowners associations require an application and approval before closing. Allow time for it in the contract."
+        ],
+        [
+          "Can I rent out a home in a 55+ community?",
+          "It depends on the community. Many limit or prohibit leasing, or require a waiting period after purchase. Check the rules before you buy."
+        ],
+        [
+          "What do association fees cover?",
+          "It varies: often building insurance, exterior maintenance, common areas and amenities, and sometimes cable or water. Ask for the budget and any planned assessments."
+        ],
+        [
+          "Are there 55+ condos for sale in West Palm Beach?",
+          "Yes. Many 55-and-over communities in West Palm Beach are condominiums, and this search includes condos, villas, townhomes and single-family homes marked as senior community. Fees, rental rules and approval steps differ by building, so review the association's documents."
+        ],
+        [
+          "How is the city decided?",
+          "By the City field on each MLS listing. Some addresses with a West Palm Beach mailing address are outside the city limits and may be listed under a different city or unincorporated area."
+        ]
+      ],
+      "related": [
+        "west-palm-beach-homes-for-sale",
+        "55-plus-communities-palm-beach-county",
+        "luxury-55-plus-communities",
+        "55-plus-community-homes-for-sale"
+      ],
+      "agile_tag": "seg-res-55plus-west-palm-beach",
+      "form_placeholder": "e.g. 1- or 2-bed condo under $200K in West Palm Beach, elevator, low fees",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-29)",
+      "area_label": "West Palm Beach, Palm Beach County",
+      "place_name": "West Palm Beach, Florida",
+      "weekly": {
+        "date": "2026-12-29",
+        "result_count": 501,
+        "prior_count": null,
+        "mls_url": "",
+        "link_generated": null,
+        "link_expires": null,
+        "commentary": [
+          "This week the search shows 501 active listings in 55-and-over communities in West Palm Beach, with a median asking price of $125,700. The median listing has been on the market 89 days, and 243 listings (49%) have changed price since they were listed."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "501",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-WestPalmBeach, run Dec 29, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$125,700",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-WestPalmBeach, run Dec 29, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "89",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-WestPalmBeach, run Dec 29, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "243",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-WestPalmBeach, run Dec 29, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "49%",
+            "source": "243 of 501, FlexMLS saved search WSS-LP-RES-55Plus-WestPalmBeach, run Dec 29, 2026"
+          }
+        ]
+      },
+      "history": [],
+      "city": "west-palm-beach",
+      "intent": "buy",
+      "note": "55-plus-communities-west-palm-beach-december-2026"
+    },
+    {
+      "slug": "55-plus-communities-delray-beach",
+      "search_name": "WSS-LP-RES-55Plus-DelrayBeach",
+      "category": "residential-sale",
+      "short": "55+ Communities in Delray Beach",
+      "h1": "55+ Communities in Delray Beach: Homes & Condos for Sale",
+      "title": "55+ Communities in Delray Beach: Homes & Condos for Sale",
+      "description": "Homes, villas and condos for sale in 55-and-over communities in Delray Beach, FL. Weekly count, median price and a link to every active listing.",
+      "subhead": "Homes, villas and condos in communities listed as 55-and-over in Delray Beach, updated every week.",
+      "image": {
+        "file": "country-club.svg",
+        "alt": "Illustration of a single-story villa by a golf course"
+      },
+      "intro": [
+        "This search tracks residential listings in the city of Delray Beach, Palm Beach County, that the listing agent has marked as being in a senior (55-and-over) community: condominiums, villas, townhomes and single-family homes.",
+        "Each 55-and-over community sets its own rules on age, occupancy, leasing, pets and association approval, and fees and amenities differ widely. Whether a buyer meets a community's requirements is decided by its association, not by this page or by Bill. Bill helps buyers compare communities and review the association's documents, budget and approval process before making an offer.",
+        "Each week the search is re-run, and this page shows the current count and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Delray Beach (Palm Beach County)"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Community",
+          "Senior (55+) community"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "How is a 55+ community defined here?",
+          "By the MLS field Senior Community, which the listing agent fills in. Always confirm a community's age and occupancy rules in its association documents."
+        ],
+        [
+          "Does every 55+ community have the same rules?",
+          "No. Age-restriction rules, association approvals and leasing limits vary from one community to the next. Ask for the association's governing documents and application requirements early. The association, not the MLS listing, decides who is approved."
+        ],
+        [
+          "Is there an association approval process?",
+          "Most 55-and-over condominiums and many homeowners associations require an application and approval before closing. Allow time for it in the contract."
+        ],
+        [
+          "Can I rent out a home in a 55+ community?",
+          "It depends on the community. Many limit or prohibit leasing, or require a waiting period after purchase. Check the rules before you buy."
+        ],
+        [
+          "What do association fees cover?",
+          "It varies: often building insurance, exterior maintenance, common areas and amenities, and sometimes cable or water. Ask for the budget and any planned assessments."
+        ],
+        [
+          "How is the city decided?",
+          "By the City field on each MLS listing. Some addresses with a Delray Beach mailing address are outside the city limits and may be listed under a different city or unincorporated area."
+        ]
+      ],
+      "related": [
+        "delray-beach-homes-for-sale",
+        "55-plus-communities-palm-beach-county",
+        "luxury-55-plus-communities",
+        "55-plus-community-homes-for-sale"
+      ],
+      "agile_tag": "seg-res-55plus-delray-beach",
+      "form_placeholder": "e.g. 2-bed condo under $250K in Delray Beach, pool and clubhouse",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-29)",
+      "area_label": "Delray Beach, Palm Beach County",
+      "place_name": "Delray Beach, Florida",
+      "weekly": {
+        "date": "2026-12-29",
+        "result_count": 906,
+        "prior_count": null,
+        "mls_url": "",
+        "link_generated": null,
+        "link_expires": null,
+        "commentary": [
+          "This week the search shows 906 active listings in 55-and-over communities in Delray Beach, with a median asking price of $185,000. The median listing has been on the market 81 days, and 458 listings (51%) have changed price since they were listed."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "906",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-DelrayBeach, run Dec 29, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$185,000",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-DelrayBeach, run Dec 29, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "81",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-DelrayBeach, run Dec 29, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "458",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-DelrayBeach, run Dec 29, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "51%",
+            "source": "458 of 906, FlexMLS saved search WSS-LP-RES-55Plus-DelrayBeach, run Dec 29, 2026"
+          }
+        ]
+      },
+      "history": [],
+      "city": "delray-beach",
+      "intent": "buy",
+      "note": "55-plus-communities-delray-beach-december-2026"
+    },
+    {
+      "slug": "55-plus-communities-boca-raton",
+      "search_name": "WSS-LP-RES-55Plus-BocaRaton",
+      "category": "residential-sale",
+      "short": "55+ Communities in Boca Raton",
+      "h1": "55+ Communities in Boca Raton: Homes & Condos for Sale",
+      "title": "55+ Communities in Boca Raton: Homes & Condos for Sale",
+      "description": "Homes, villas and condos for sale in 55-and-over communities in Boca Raton, FL. Weekly count, median price and a link to every active listing.",
+      "subhead": "Homes, villas and condos in communities listed as 55-and-over in Boca Raton, updated every week.",
+      "image": {
+        "file": "country-club.svg",
+        "alt": "Illustration of a single-story villa by a golf course"
+      },
+      "intro": [
+        "This search tracks residential listings in the city of Boca Raton, Palm Beach County, that the listing agent has marked as being in a senior (55-and-over) community: condominiums, villas, townhomes and single-family homes.",
+        "Each 55-and-over community sets its own rules on age, occupancy, leasing, pets and association approval, and fees and amenities differ widely. Whether a buyer meets a community's requirements is decided by its association, not by this page or by Bill. Bill helps buyers compare communities and review the association's documents, budget and approval process before making an offer.",
+        "Each week the search is re-run, and this page shows the current count and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Boca Raton (Palm Beach County)"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Community",
+          "Senior (55+) community"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "How is a 55+ community defined here?",
+          "By the MLS field Senior Community, which the listing agent fills in. Always confirm a community's age and occupancy rules in its association documents."
+        ],
+        [
+          "Does every 55+ community have the same rules?",
+          "No. Age-restriction rules, association approvals and leasing limits vary from one community to the next. Ask for the association's governing documents and application requirements early. The association, not the MLS listing, decides who is approved."
+        ],
+        [
+          "Is there an association approval process?",
+          "Most 55-and-over condominiums and many homeowners associations require an application and approval before closing. Allow time for it in the contract."
+        ],
+        [
+          "Can I rent out a home in a 55+ community?",
+          "It depends on the community. Many limit or prohibit leasing, or require a waiting period after purchase. Check the rules before you buy."
+        ],
+        [
+          "What do association fees cover?",
+          "It varies: often building insurance, exterior maintenance, common areas and amenities, and sometimes cable or water. Ask for the budget and any planned assessments."
+        ],
+        [
+          "How is the city decided?",
+          "By the City field on each MLS listing. Some addresses with a Boca Raton mailing address are outside the city limits and may be listed under a different city or unincorporated area."
+        ]
+      ],
+      "related": [
+        "boca-raton-homes-for-sale",
+        "55-plus-communities-palm-beach-county",
+        "luxury-55-plus-communities",
+        "55-plus-community-homes-for-sale"
+      ],
+      "agile_tag": "seg-res-55plus-boca-raton",
+      "form_placeholder": "e.g. 2-bed condo under $300K in Boca Raton, pool, golf nearby",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-29)",
+      "area_label": "Boca Raton, Palm Beach County",
+      "place_name": "Boca Raton, Florida",
+      "weekly": {
+        "date": "2026-12-29",
+        "result_count": 405,
+        "prior_count": null,
+        "mls_url": "",
+        "link_generated": null,
+        "link_expires": null,
+        "commentary": [
+          "This week the search shows 405 active listings in 55-and-over communities in Boca Raton, with a median asking price of $199,900. The median listing has been on the market 94 days, and 204 listings (50%) have changed price since they were listed."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "405",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-BocaRaton, run Dec 29, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$199,900",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-BocaRaton, run Dec 29, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "94",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-BocaRaton, run Dec 29, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "204",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-BocaRaton, run Dec 29, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "50%",
+            "source": "204 of 405, FlexMLS saved search WSS-LP-RES-55Plus-BocaRaton, run Dec 29, 2026"
+          }
+        ]
+      },
+      "history": [],
+      "city": "boca-raton",
+      "intent": "buy",
+      "note": "55-plus-communities-boca-raton-december-2026"
+    },
+    {
+      "slug": "55-plus-communities-deerfield-beach",
+      "search_name": "WSS-LP-RES-55Plus-DeerfieldBeach",
+      "category": "residential-sale",
+      "short": "55+ Communities in Deerfield Beach",
+      "h1": "55+ Communities in Deerfield Beach: Homes & Condos for Sale",
+      "title": "55+ Communities in Deerfield Beach: Homes & Condos for Sale",
+      "description": "Homes, villas and condos for sale in 55-and-over communities in Deerfield Beach, FL. Weekly count, median price and a link to every active listing.",
+      "subhead": "Homes, villas and condos in communities listed as 55-and-over in Deerfield Beach, updated every week.",
+      "image": {
+        "file": "country-club.svg",
+        "alt": "Illustration of a single-story villa by a golf course"
+      },
+      "intro": [
+        "This search tracks residential listings in the city of Deerfield Beach, Broward County, that the listing agent has marked as being in a senior (55-and-over) community: condominiums, villas, townhomes and single-family homes.",
+        "Each 55-and-over community sets its own rules on age, occupancy, leasing, pets and association approval, and fees and amenities differ widely. Whether a buyer meets a community's requirements is decided by its association, not by this page or by Bill. Bill helps buyers compare communities and review the association's documents, budget and approval process before making an offer.",
+        "Each week the search is re-run, and this page shows the current count and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Deerfield Beach (Broward County)"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Community",
+          "Senior (55+) community"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "How is a 55+ community defined here?",
+          "By the MLS field Senior Community, which the listing agent fills in. Always confirm a community's age and occupancy rules in its association documents."
+        ],
+        [
+          "Does every 55+ community have the same rules?",
+          "No. Age-restriction rules, association approvals and leasing limits vary from one community to the next. Ask for the association's governing documents and application requirements early. The association, not the MLS listing, decides who is approved."
+        ],
+        [
+          "Is there an association approval process?",
+          "Most 55-and-over condominiums and many homeowners associations require an application and approval before closing. Allow time for it in the contract."
+        ],
+        [
+          "Can I rent out a home in a 55+ community?",
+          "It depends on the community. Many limit or prohibit leasing, or require a waiting period after purchase. Check the rules before you buy."
+        ],
+        [
+          "What do association fees cover?",
+          "It varies: often building insurance, exterior maintenance, common areas and amenities, and sometimes cable or water. Ask for the budget and any planned assessments."
+        ],
+        [
+          "How is the city decided?",
+          "By the City field on each MLS listing. Some addresses with a Deerfield Beach mailing address are outside the city limits and may be listed under a different city or unincorporated area."
+        ]
+      ],
+      "related": [
+        "deerfield-beach-homes-for-sale",
+        "55-plus-communities-broward-county",
+        "luxury-55-plus-communities",
+        "55-plus-community-homes-for-sale"
+      ],
+      "agile_tag": "seg-res-55plus-deerfield-beach",
+      "form_placeholder": "e.g. 1- or 2-bed condo under $200K in Deerfield Beach, elevator, low fees",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-29)",
+      "area_label": "Deerfield Beach, Broward County",
+      "place_name": "Deerfield Beach, Florida",
+      "weekly": {
+        "date": "2026-12-29",
+        "result_count": 387,
+        "prior_count": null,
+        "mls_url": "",
+        "link_generated": null,
+        "link_expires": null,
+        "commentary": [
+          "This week the search shows 387 active listings in 55-and-over communities in Deerfield Beach, with a median asking price of $125,000. The median listing has been on the market 87 days, and 182 listings (47%) have changed price since they were listed."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "387",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-DeerfieldBeach, run Dec 29, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$125,000",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-DeerfieldBeach, run Dec 29, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "87",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-DeerfieldBeach, run Dec 29, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "182",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-DeerfieldBeach, run Dec 29, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "47%",
+            "source": "182 of 387, FlexMLS saved search WSS-LP-RES-55Plus-DeerfieldBeach, run Dec 29, 2026"
+          }
+        ]
+      },
+      "history": [],
+      "city": "deerfield-beach",
+      "intent": "buy",
+      "note": "55-plus-communities-deerfield-beach-december-2026"
+    },
+    {
+      "slug": "55-plus-communities-broward-county",
+      "search_name": "WSS-LP-RES-55Plus-Broward",
+      "category": "residential-sale",
+      "short": "55+ Communities in Broward County",
+      "h1": "55+ Communities in Broward County: Homes & Condos for Sale",
+      "title": "55+ Communities in Broward County: Homes & Condos for Sale",
+      "description": "Homes, villas and condos for sale in 55-and-over communities across Broward County. Weekly count, median price and every active listing.",
+      "subhead": "Homes, villas and condos in communities listed as 55-and-over across Broward County, updated every week.",
+      "image": {
+        "file": "country-club.svg",
+        "alt": "Illustration of a single-story villa by a golf course"
+      },
+      "intro": [
+        "This search tracks residential listings that the listing agent has marked as being in a senior (55-and-over) community in Broward County: condominiums, villas, townhomes and single-family homes, from Hollywood and Fort Lauderdale to Pompano Beach and Deerfield Beach.",
+        "Each 55-and-over community sets its own rules on age, occupancy, leasing, pets and association approval, and fees and amenities differ widely. Whether a buyer meets a community's requirements is decided by its association, not by this page or by Bill. Bill helps buyers compare communities and review the association's documents, budget and approval process before making an offer.",
+        "Each week the search is re-run, and this page shows the current count and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Broward County"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Community",
+          "Senior (55+) community"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "How is a 55+ community defined here?",
+          "By the MLS field Senior Community, which the listing agent fills in. Always confirm a community's age and occupancy rules in its association documents."
+        ],
+        [
+          "Does every 55+ community have the same rules?",
+          "No. Age-restriction rules, association approvals and leasing limits vary from one community to the next. Ask for the association's governing documents and application requirements early. The association, not the MLS listing, decides who is approved."
+        ],
+        [
+          "Is there an association approval process?",
+          "Most 55-and-over condominiums and many homeowners associations require an application and approval before closing. Allow time for it in the contract."
+        ],
+        [
+          "Can I rent out a home in a 55+ community?",
+          "It depends on the community. Many limit or prohibit leasing, or require a waiting period after purchase. Check the rules before you buy."
+        ],
+        [
+          "What do association fees cover?",
+          "It varies: often building insurance, exterior maintenance, common areas and amenities, and sometimes cable or water. Ask for the budget and any planned assessments."
+        ]
+      ],
+      "related": [
+        "55-plus-community-homes-for-sale",
+        "55-plus-communities-deerfield-beach",
+        "55-plus-communities-palm-beach-county",
+        "luxury-55-plus-communities",
+        "country-club-homes-for-sale",
+        "condos-for-sale-under-500k"
+      ],
+      "agile_tag": "seg-res-55plus-broward",
+      "form_placeholder": "e.g. 2-bed condo under $250K, Pembroke Pines or Coconut Creek, pool and clubhouse",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-29)",
+      "area_label": "Broward County",
+      "place_name": "Broward County, Florida",
+      "more_links": [
+        [
+          "/answers/how-much-do-55-plus-community-homes-cost-in-south-florida/",
+          "How much do homes in 55+ communities cost in Palm Beach and Broward?"
+        ]
+      ],
+      "weekly": {
+        "date": "2026-12-29",
+        "result_count": 3445,
+        "prior_count": null,
+        "mls_url": "",
+        "link_generated": null,
+        "link_expires": null,
+        "commentary": [
+          "This week the search shows 3,445 active listings in 55-and-over communities in Broward County, with a median asking price of $154,900. The median listing has been on the market 107 days, and 1,662 listings (48%) have changed price since they were listed."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "3,445",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-Broward, run Dec 29, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$154,900",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-Broward, run Dec 29, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "107",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-Broward, run Dec 29, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "1,662",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-Broward, run Dec 29, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "48%",
+            "source": "1,662 of 3,445, FlexMLS saved search WSS-LP-RES-55Plus-Broward, run Dec 29, 2026"
+          }
+        ]
+      },
+      "history": [],
+      "note": "55-plus-communities-broward-county-december-2026"
+    },
+    {
+      "slug": "luxury-55-plus-communities",
+      "search_name": "WSS-LP-RES-55Plus-Luxury600K",
+      "category": "residential-sale",
+      "short": "Luxury 55+ Communities, $600K+",
+      "h1": "Luxury 55+ Communities: Homes for Sale from $600K in Palm Beach & Broward",
+      "title": "Luxury 55+ Communities: Homes from $600K, Palm Beach & Broward",
+      "description": "Homes for sale from $600K in 55-and-over communities across Palm Beach and Broward counties. Weekly count, median price and every active listing.",
+      "subhead": "Higher-end homes and condos in communities listed as 55-and-over, from $600K, updated every week.",
+      "image": {
+        "file": "luxury-home.svg",
+        "alt": "Illustration of a modern luxury home with a pool"
+      },
+      "intro": [
+        "This search tracks higher-end residential listings, priced from $600,000, that the listing agent has marked as being in a senior (55-and-over) community in Palm Beach and Broward counties. The median home here has 3 bedrooms, 3 bathrooms and 2,309 square feet, and the median asking price is $939,000, against $185,000 for 55-and-over communities in Palm Beach County overall.",
+        "Each 55-and-over community sets its own rules on age, occupancy, leasing, pets and association approval, and fees and amenities differ widely. Look at what each community offers, such as a clubhouse, fitness center, pools, golf or gated entry, and at what the monthly fee covers. Whether a buyer meets a community's requirements is decided by its association, not by this page or by Bill.",
+        "Each week the search is re-run, and this page shows the current count and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Palm Beach \u00b7 Broward"
+        ],
+        [
+          "Property type",
+          "Residential (all types)"
+        ],
+        [
+          "Community",
+          "Senior (55+) community"
+        ],
+        [
+          "Price",
+          "$600K and up"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "What makes this search different from the other 55+ pages?",
+          "It starts at $600,000, so it shows the higher-priced end of 55-and-over communities in Palm Beach and Broward: a median asking price of $939,000 and larger homes, with a median of 3 bedrooms, 3 bathrooms and 2,309 square feet."
+        ],
+        [
+          "How is a 55+ community defined here?",
+          "By the MLS field Senior Community, which the listing agent fills in. Always confirm a community's age and occupancy rules in its association documents."
+        ],
+        [
+          "Does every 55+ community have the same rules?",
+          "No. Age-restriction rules, association approvals and leasing limits vary from one community to the next. Ask for the association's governing documents and application requirements early. The association, not the MLS listing, decides who is approved."
+        ],
+        [
+          "Is there an association approval process?",
+          "Most 55-and-over condominiums and many homeowners associations require an application and approval before closing. Allow time for it in the contract."
+        ],
+        [
+          "Can I rent out a home in a 55+ community?",
+          "It depends on the community. Many limit or prohibit leasing, or require a waiting period after purchase. Check the rules before you buy."
+        ],
+        [
+          "What do association fees cover in higher-priced communities?",
+          "It varies by community: often building insurance, exterior maintenance, common areas and amenities, and sometimes golf, club or gate costs. Ask for the budget, what the fee includes and any planned assessments."
+        ]
+      ],
+      "related": [
+        "luxury-homes-for-sale",
+        "country-club-homes-for-sale",
+        "55-plus-community-homes-for-sale",
+        "55-plus-communities-palm-beach-county",
+        "55-plus-communities-broward-county",
+        "55-plus-communities-boca-raton",
+        "55-plus-communities-delray-beach",
+        "55-plus-communities-boynton-beach",
+        "55-plus-communities-west-palm-beach",
+        "55-plus-communities-deerfield-beach"
+      ],
+      "agile_tag": "seg-res-55plus-luxury",
+      "form_placeholder": "e.g. 3-bed home or condo, $700K\u2013$1.2M, golf and clubhouse, Boca to Palm Beach Gardens",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-29)",
+      "area_label": "Palm Beach \u00b7 Broward",
+      "place_name": "Palm Beach and Broward Counties, Florida",
+      "weekly": {
+        "date": "2026-12-29",
+        "result_count": 459,
+        "prior_count": null,
+        "mls_url": "",
+        "link_generated": null,
+        "link_expires": null,
+        "commentary": [
+          "This week the search shows 459 active listings in higher-priced 55-and-over communities across Palm Beach and Broward, with a median asking price of $939,000. The median listing has been on the market 78 days, and 198 listings (43%) have changed price since they were listed."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "459",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-Luxury600K, run Dec 29, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$939,000",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-Luxury600K, run Dec 29, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "78",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-Luxury600K, run Dec 29, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "198",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-Luxury600K, run Dec 29, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "43%",
+            "source": "198 of 459, FlexMLS saved search WSS-LP-RES-55Plus-Luxury600K, run Dec 29, 2026"
+          },
+          {
+            "label": "Median home size",
+            "value": "2,309 sq ft",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-Luxury600K, run Dec 29, 2026"
+          },
+          {
+            "label": "Median bedrooms and bathrooms",
+            "value": "3 bedrooms, 3 bathrooms",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-Luxury600K, run Dec 29, 2026"
+          },
+          {
+            "label": "Price floor of the search",
+            "value": "$600,000",
+            "source": "Search criteria, FlexMLS saved search WSS-LP-RES-55Plus-Luxury600K"
+          },
+          {
+            "label": "Median list price, 55+ communities in Palm Beach County (for comparison)",
+            "value": "$185,000",
+            "source": "FlexMLS saved search WSS-LP-RES-55Plus-PBC, run Dec 29, 2026"
+          }
+        ]
+      },
+      "history": [],
+      "note": "luxury-55-plus-communities-december-2026"
+    },
+    {
+      "slug": "boca-raton-condos-for-sale",
+      "search_name": "WSS-LP-RES-Condo-BocaRaton",
+      "category": "residential-sale",
+      "short": "Boca Raton Condos for Sale",
+      "h1": "Boca Raton Condos for Sale",
+      "title": "Boca Raton Condos for Sale: Oceanside, Intracoastal & More",
+      "description": "Boca Raton, FL condos for sale: high-rise, beach and low-rise condominiums. Weekly count, median price and a link to every active MLS listing.",
+      "subhead": "Every active condominium listed for sale in Boca Raton, updated weekly.",
+      "image": {
+        "file": "condo-tower.svg",
+        "alt": "Illustration of condominium towers by the water"
+      },
+      "intro": [
+        "This search tracks every active condominium listing in the city of Boca Raton, Palm Beach County: high-rise, low-rise and garden-style buildings.",
+        "Association fees, building age, insurance and flood zones differ a lot from one Boca Raton condo building to the next. Bill helps buyers narrow the search, compare recent sales in the same building, and review each association's budget, reserves, inspection reports and any assessments before making an offer.",
+        "The search is refreshed weekly with the current count, the median asking price and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Boca Raton (Palm Beach County)"
+        ],
+        [
+          "Property type",
+          "Condominium"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Does this include townhomes and single-family homes in Boca Raton?",
+          "No. It tracks condominiums only. For every residential property type, see Boca Raton homes for sale."
+        ],
+        [
+          "How is the city decided?",
+          "By the City field on each MLS listing. Some addresses with a Boca Raton mailing address are outside the city limits and may be listed under a different city or unincorporated area."
+        ],
+        [
+          "What should I review before buying a condo?",
+          "The association's budget and reserve study, milestone or structural inspection reports, any current or approved special assessments, insurance, and rules on rentals and pets."
+        ],
+        [
+          "Do all Florida condos need a structural inspection and reserve study (SIRS)?",
+          "Not every condo. Florida's structural inspection and reserve study requirements depend on the building, so ask the association whether they apply to the one you are considering, and ask for the most recent reports and the budget. Bill can point you to the right documents, and an attorney can explain what the rules mean for your purchase."
+        ],
+        [
+          "What should I budget for besides the price?",
+          "Closing costs, homeowners and flood insurance, property taxes and any association fees or assessments. Insurance can vary a lot by age, roof and flood zone, so get quotes early."
+        ]
+      ],
+      "related": [
+        "condos-for-sale-under-500k",
+        "boca-raton-homes-for-sale",
+        "intracoastal-condos-for-sale",
+        "fort-lauderdale-condos-for-sale"
+      ],
+      "agile_tag": "seg-res-condo-boca-raton",
+      "form_placeholder": "e.g. 2-bed condo under $450K in Boca Raton, low fees, pool, pets allowed",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-29)",
+      "area_label": "Boca Raton, Palm Beach County",
+      "place_name": "Boca Raton, Florida",
+      "weekly": {
+        "date": "2026-12-29",
+        "result_count": 907,
+        "prior_count": null,
+        "mls_url": "",
+        "link_generated": null,
+        "link_expires": null,
+        "commentary": [
+          "This week the search shows 907 active listings in Boca Raton, with a median asking price of $319,900. The median listing has been on the market 89 days, and 418 listings (46%) have changed price since they were listed."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "907",
+            "source": "FlexMLS saved search WSS-LP-RES-Condo-BocaRaton, run Dec 29, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$319,900",
+            "source": "FlexMLS saved search WSS-LP-RES-Condo-BocaRaton, run Dec 29, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "89",
+            "source": "FlexMLS saved search WSS-LP-RES-Condo-BocaRaton, run Dec 29, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "418",
+            "source": "FlexMLS saved search WSS-LP-RES-Condo-BocaRaton, run Dec 29, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "46%",
+            "source": "418 of 907, FlexMLS saved search WSS-LP-RES-Condo-BocaRaton, run Dec 29, 2026"
+          }
+        ]
+      },
+      "history": [],
+      "city": "boca-raton",
+      "intent": "buy",
+      "note": "boca-raton-condos-for-sale-december-2026"
+    },
+    {
+      "slug": "fort-lauderdale-condos-for-sale",
+      "search_name": "WSS-LP-RES-Condo-FortLauderdale",
+      "category": "residential-sale",
+      "short": "Fort Lauderdale Condos for Sale",
+      "h1": "Fort Lauderdale Condos for Sale",
+      "title": "Fort Lauderdale Condos for Sale: Downtown, Beach & Intracoastal",
+      "description": "Fort Lauderdale, FL condos for sale: high-rise, beach and low-rise condominiums. Weekly count, median price and a link to every active MLS listing.",
+      "subhead": "Every active condominium listed for sale in Fort Lauderdale, updated weekly.",
+      "image": {
+        "file": "condo-tower.svg",
+        "alt": "Illustration of condominium towers by the water"
+      },
+      "intro": [
+        "This search tracks every active condominium listing in the city of Fort Lauderdale, Broward County: high-rise, low-rise and garden-style buildings.",
+        "Association fees, building age, insurance and flood zones differ a lot from one Fort Lauderdale condo building to the next. Bill helps buyers narrow the search, compare recent sales in the same building, and review each association's budget, reserves, inspection reports and any assessments before making an offer.",
+        "The search is refreshed weekly with the current count, the median asking price and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Fort Lauderdale (Broward County)"
+        ],
+        [
+          "Property type",
+          "Condominium"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Does this include townhomes and single-family homes in Fort Lauderdale?",
+          "No. It tracks condominiums only. For every residential property type, see Fort Lauderdale homes for sale."
+        ],
+        [
+          "How is the city decided?",
+          "By the City field on each MLS listing. Some addresses with a Fort Lauderdale mailing address are outside the city limits and may be listed under a different city or unincorporated area."
+        ],
+        [
+          "What should I review before buying a condo?",
+          "The association's budget and reserve study, milestone or structural inspection reports, any current or approved special assessments, insurance, and rules on rentals and pets."
+        ],
+        [
+          "Do all Florida condos need a structural inspection and reserve study (SIRS)?",
+          "Not every condo. Florida's structural inspection and reserve study requirements depend on the building, so ask the association whether they apply to the one you are considering, and ask for the most recent reports and the budget. Bill can point you to the right documents, and an attorney can explain what the rules mean for your purchase."
+        ],
+        [
+          "What should I budget for besides the price?",
+          "Closing costs, homeowners and flood insurance, property taxes and any association fees or assessments. Insurance can vary a lot by age, roof and flood zone, so get quotes early."
+        ]
+      ],
+      "related": [
+        "condos-for-sale-under-500k",
+        "fort-lauderdale-homes-for-sale",
+        "intracoastal-condos-for-sale",
+        "boca-raton-condos-for-sale"
+      ],
+      "agile_tag": "seg-res-condo-fort-lauderdale",
+      "form_placeholder": "e.g. 2-bed condo under $600K in Fort Lauderdale, walk to the beach, parking",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-29)",
+      "area_label": "Fort Lauderdale, Broward County",
+      "place_name": "Fort Lauderdale, Florida",
+      "weekly": {
+        "date": "2026-12-29",
+        "result_count": 1298,
+        "prior_count": null,
+        "mls_url": "",
+        "link_generated": null,
+        "link_expires": null,
+        "commentary": [
+          "This week the search shows 1,298 active listings in Fort Lauderdale, with a median asking price of $529,000. The median listing has been on the market 98.5 days, and 563 listings (43%) have changed price since they were listed."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "1,298",
+            "source": "FlexMLS saved search WSS-LP-RES-Condo-FortLauderdale, run Dec 29, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$529,000",
+            "source": "FlexMLS saved search WSS-LP-RES-Condo-FortLauderdale, run Dec 29, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "98.5",
+            "source": "FlexMLS saved search WSS-LP-RES-Condo-FortLauderdale, run Dec 29, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "563",
+            "source": "FlexMLS saved search WSS-LP-RES-Condo-FortLauderdale, run Dec 29, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "43%",
+            "source": "563 of 1,298, FlexMLS saved search WSS-LP-RES-Condo-FortLauderdale, run Dec 29, 2026"
+          }
+        ]
+      },
+      "history": [],
+      "city": "fort-lauderdale",
+      "intent": "buy",
+      "note": "fort-lauderdale-condos-for-sale-december-2026"
+    },
+    {
+      "slug": "intracoastal-condos-for-sale",
+      "search_name": "WSS-LP-RES-Condo-Intracoastal",
+      "category": "residential-sale",
+      "short": "Intracoastal Condos for Sale",
+      "h1": "Intracoastal Condos for Sale in South Florida",
+      "title": "Intracoastal Condos for Sale: Palm Beach, Broward, Miami-Dade",
+      "description": "Intracoastal waterfront condos for sale in Palm Beach, Broward and Miami-Dade counties. Weekly count, median price and every active listing.",
+      "subhead": "Condominiums on the Intracoastal Waterway across South Florida, updated every week.",
+      "image": {
+        "file": "intracoastal.svg",
+        "alt": "Illustration of a waterfront home with a dock and a boat"
+      },
+      "intro": [
+        "This search tracks condominiums listed with Intracoastal waterfront features across Palm Beach, Broward and Miami-Dade, from low-rise buildings to high-rise towers.",
+        "For boaters, the details that matter are whether a dock slip comes with the unit, water depth, bridge clearances to the inlet and the condition of the seawall. For every buyer, so do flood zone, insurance and the association's budget, reserves and inspection reports. Bill helps buyers check each one.",
+        "The search is refreshed weekly with the current count, the median asking price and a link to every active listing."
+      ],
+      "criteria": [
+        [
+          "Area",
+          "Palm Beach \u00b7 Broward \u00b7 Miami-Dade"
+        ],
+        [
+          "Property type",
+          "Condominium"
+        ],
+        [
+          "Waterfront",
+          "Intracoastal"
+        ],
+        [
+          "Status",
+          "Active"
+        ]
+      ],
+      "faqs": [
+        [
+          "Does an Intracoastal condo come with a boat slip?",
+          "Not always. Some buildings have deeded or assigned slips, some rent them and some have none. Ask for the slip agreement, size limits and fees before you rely on one."
+        ],
+        [
+          "How do flood zones affect waterfront condos?",
+          "They drive flood insurance requirements and cost, and the building's own coverage also affects the association's budget. Check the zone and the building's insurance early."
+        ],
+        [
+          "What should I review before buying a condo?",
+          "The association's budget and reserve study, milestone or structural inspection reports, any current or approved special assessments, insurance, and rules on rentals and pets."
+        ],
+        [
+          "Do all Florida condos need a structural inspection and reserve study (SIRS)?",
+          "Not every condo. Florida's structural inspection and reserve study requirements depend on the building, so ask the association whether they apply to the one you are considering, and ask for the most recent reports and the budget. Bill can point you to the right documents, and an attorney can explain what the rules mean for your purchase."
+        ],
+        [
+          "What should I budget for besides the price?",
+          "Closing costs, homeowners and flood insurance, property taxes and any association fees or assessments. Insurance can vary a lot by age, roof and flood zone, so get quotes early."
+        ]
+      ],
+      "related": [
+        "intracoastal-homes-for-sale",
+        "boca-raton-condos-for-sale",
+        "fort-lauderdale-condos-for-sale",
+        "condos-for-sale-under-500k",
+        "oceanfront-homes-for-sale"
+      ],
+      "agile_tag": "seg-res-condo-intracoastal",
+      "form_placeholder": "e.g. 2-bed Intracoastal condo with a boat slip, Boca to Fort Lauderdale, under $900K",
+      "new_search": true,
+      "criteria_verified": true,
+      "source_search": "new (created 2026-12-29)",
+      "area_label": "Palm Beach \u00b7 Broward \u00b7 Miami-Dade",
+      "place_name": "Palm Beach, Broward and Miami-Dade Counties, Florida",
+      "weekly": {
+        "date": "2026-12-29",
+        "result_count": 2344,
+        "prior_count": null,
+        "mls_url": "",
+        "link_generated": null,
+        "link_expires": null,
+        "commentary": [
+          "This week the search shows 2,344 active listings across Palm Beach, Broward and Miami-Dade, with a median asking price of $632,500. The median listing has been on the market 119 days, and 1,037 listings (44%) have changed price since they were listed."
+        ],
+        "figures": [
+          {
+            "label": "Active listings",
+            "value": "2,344",
+            "source": "FlexMLS saved search WSS-LP-RES-Condo-Intracoastal, run Dec 29, 2026"
+          },
+          {
+            "label": "Median list price",
+            "value": "$632,500",
+            "source": "FlexMLS saved search WSS-LP-RES-Condo-Intracoastal, run Dec 29, 2026"
+          },
+          {
+            "label": "Median days on market",
+            "value": "119",
+            "source": "FlexMLS saved search WSS-LP-RES-Condo-Intracoastal, run Dec 29, 2026"
+          },
+          {
+            "label": "Listings with a price change since listing",
+            "value": "1,037",
+            "source": "FlexMLS saved search WSS-LP-RES-Condo-Intracoastal, run Dec 29, 2026"
+          },
+          {
+            "label": "Share of listings with a price change",
+            "value": "44%",
+            "source": "1,037 of 2,344, FlexMLS saved search WSS-LP-RES-Condo-Intracoastal, run Dec 29, 2026"
+          }
+        ]
+      },
+      "history": [],
+      "note": "intracoastal-condos-for-sale-december-2026"
     }
   ]
 }

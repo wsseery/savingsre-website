@@ -13,7 +13,7 @@ Short, sourced answers to common questions, each with the MLS figures behind it 
 - [Which homes for sale are zoned for West Boca Raton High School?](https://savingsre.com/answers/which-homes-are-zoned-for-west-boca-raton-high-school/): On December 20, 2026, the MLS showed 56 active listings that name West Boca Raton Community High School, at a median asking price of $837,498. The school is entered by the listing agent and can be wrong, so confirm each address with the School District of Palm Beach County.
 - [How much do homes in 55+ communities cost in Palm Beach and Broward?](https://savingsre.com/answers/how-much-do-55-plus-community-homes-cost-in-south-florida/): On December 20, 2026, the median asking price for homes in 55+ communities across Palm Beach and Broward counties was $169,000, with 6,792 active MLS listings. Most are condos and villas. Monthly association fees, insurance and each community's age rules matter as much as the price.
 - [What rent can I ask for my home in Palm Beach County and South Florida?](https://savingsre.com/answers/how-do-i-rent-out-my-home-in-palm-beach-county/): On December 20, 2026, median asking rents for annual leases ranged from $2,050 a month in West Palm Beach to $3,900 in Palm Beach Gardens, based on MLS rentals. Your rent depends on size, condition, location and association rules, so ask for an estimate for your specific home.
-- [Are condos under $500K in South Florida worth buying?](https://savingsre.com/answers/are-condos-under-500k-in-south-florida-worth-buying/): It depends on the building, not just the price. On December 20, 2026, the MLS showed 335 water-view condos listed up to $500K as updated or remodeled, at a median asking price of $275,000. Review each association's budget, reserves, assessments and inspection reports before you offer.
+- [Are condos under $500K in South Florida worth buying?](https://savingsre.com/answers/are-condos-under-500k-in-south-florida-worth-buying/): It depends on the building, not just the price. On December 20, 2026, the MLS showed 328 water-view condos listed up to $500K as updated or remodeled, at a median asking price of $279,000. Review each association's budget, reserves, assessments and inspection reports before you offer.
 - [How much do homes cost in Jupiter, Florida?](https://savingsre.com/answers/how-much-do-homes-cost-in-jupiter-florida/): On December 20, 2026, the median asking price for homes, condos and townhomes for sale in Jupiter, Florida was $799,000, across 511 active MLS listings. The median listing had been on the market 68 days. Waterfront, house and condo prices differ, so compare the type you want.
 - [How much does it cost to rent a home in Fort Lauderdale?](https://savingsre.com/answers/how-much-does-it-cost-to-rent-in-fort-lauderdale/): On December 20, 2026, the median asking rent for an annual lease in Fort Lauderdale was $2,500 a month, across 718 rentals listed in the MLS. The median listing had been available 51 days. In most rentals the landlord pays the agent fee — we'll confirm before you sign.
 
@@ -28,7 +28,7 @@ Weekly market commentary with dated MLS figures.
 - [West Boca Raton High Zone Homes: The December 20 Numbers](https://savingsre.com/blog/which-homes-are-zoned-for-west-boca-raton-high-school-december-2026.html): On December 20, 56 active listings named West Boca Raton Community High School, at a median asking price of $837,498.
 - [What 55+ Communities Cost: The December 20 Numbers](https://savingsre.com/blog/how-much-do-55-plus-community-homes-cost-in-south-florida-december-2026.html): On December 20, the median asking price in 55+ communities across Palm Beach and Broward was $169,000, across 6,792 listings.
 - [What Rent Can a South Florida Landlord Ask? December 20 Medians](https://savingsre.com/blog/how-do-i-rent-out-my-home-in-palm-beach-county-december-2026.html): On December 20, median asking rents ran from $2,050 a month in West Palm Beach to $3,900 in Palm Beach Gardens.
-- [Condos Under $500K: What to Check Before You Offer](https://savingsre.com/blog/are-condos-under-500k-in-south-florida-worth-buying-december-2026.html): On December 20, 335 water-view condos up to $500K were listed as updated or remodeled, at a median asking price of $275,000.
+- [Condos Under $500K: What to Check Before You Offer](https://savingsre.com/blog/are-condos-under-500k-in-south-florida-worth-buying-december-2026.html): On December 20, 328 water-view condos up to $500K were listed as updated or remodeled, at a median asking price of $279,000.
 - [Jupiter Home Prices: The December 20 Snapshot](https://savingsre.com/blog/how-much-do-homes-cost-in-jupiter-florida-december-2026.html): On December 20, Jupiter's median asking price was $799,000 across 511 active listings.
 - [Fort Lauderdale Rent: What Landlords Are Asking, December 20](https://savingsre.com/blog/how-much-does-it-cost-to-rent-in-fort-lauderdale-december-2026.html): On December 20, the median asking rent in Fort Lauderdale was $2,500 a month across 718 annual rentals.
 
@@ -74,6 +74,17 @@ Weekly-updated search pages; each links to every active listing and takes a sign
 - [Pompano Beach Homes for Sale](https://savingsre.com/listings/pompano-beach-homes-for-sale/): Every active home, condo and townhome listed for sale in Pompano Beach, updated weekly.
 - [Hollywood Homes for Sale](https://savingsre.com/listings/hollywood-homes-for-sale/): Every active home, condo and townhome listed for sale in Hollywood, updated weekly.
 - [Deerfield Beach Homes for Sale](https://savingsre.com/listings/deerfield-beach-homes-for-sale/): Every active home, condo and townhome listed for sale in Deerfield Beach, updated weekly.
+- [55+ Communities in Palm Beach County](https://savingsre.com/listings/55-plus-communities-palm-beach-county/): Homes, villas and condos in communities listed as 55-and-over across Palm Beach County, updated every week.
+- [55+ Communities in Boynton Beach](https://savingsre.com/listings/55-plus-communities-boynton-beach/): Homes, villas and condos in communities listed as 55-and-over in Boynton Beach, updated every week.
+- [55+ Communities in West Palm Beach](https://savingsre.com/listings/55-plus-communities-west-palm-beach/): Homes, villas and condos in communities listed as 55-and-over in West Palm Beach, updated every week.
+- [55+ Communities in Delray Beach](https://savingsre.com/listings/55-plus-communities-delray-beach/): Homes, villas and condos in communities listed as 55-and-over in Delray Beach, updated every week.
+- [55+ Communities in Boca Raton](https://savingsre.com/listings/55-plus-communities-boca-raton/): Homes, villas and condos in communities listed as 55-and-over in Boca Raton, updated every week.
+- [55+ Communities in Deerfield Beach](https://savingsre.com/listings/55-plus-communities-deerfield-beach/): Homes, villas and condos in communities listed as 55-and-over in Deerfield Beach, updated every week.
+- [55+ Communities in Broward County](https://savingsre.com/listings/55-plus-communities-broward-county/): Homes, villas and condos in communities listed as 55-and-over across Broward County, updated every week.
+- [Luxury 55+ Communities, $600K+](https://savingsre.com/listings/luxury-55-plus-communities/): Higher-end homes and condos in communities listed as 55-and-over, from $600K, updated every week.
+- [Boca Raton Condos for Sale](https://savingsre.com/listings/boca-raton-condos-for-sale/): Every active condominium listed for sale in Boca Raton, updated weekly.
+- [Fort Lauderdale Condos for Sale](https://savingsre.com/listings/fort-lauderdale-condos-for-sale/): Every active condominium listed for sale in Fort Lauderdale, updated weekly.
+- [Intracoastal Condos for Sale](https://savingsre.com/listings/intracoastal-condos-for-sale/): Condominiums on the Intracoastal Waterway across South Florida, updated every week.
 
 ### Homes for rent
 
@@ -122,6 +133,7 @@ Weekly-updated search pages; each links to every active listing and takes a sign
 - [NNN Net-Lease Properties](https://savingsre.com/listings/nnn-net-lease-properties-for-sale/): Single-tenant properties where the tenant pays taxes, insurance and maintenance, updated every week.
 - [NNN Properties $1M–$10M](https://savingsre.com/listings/nnn-properties-1m-to-10m/): Net-leased investment property from $1M to $10M across South Florida, updated every week.
 - [Hotels & Motels for Sale](https://savingsre.com/listings/hotels-motels-for-sale/): Hotel and motel investment property in Palm Beach, Broward and Miami-Dade. Get new listings by email and tell Bill your buy box.
+- [Fort Lauderdale Mixed-Use Property for Sale](https://savingsre.com/listings/fort-lauderdale-mixed-use-properties-for-sale/): Buildings combining retail or office with apartments in Fort Lauderdale, updated every week.
 
 ### Commercial space for lease
 
@@ -133,6 +145,10 @@ Weekly-updated search pages; each links to every active listing and takes a sign
 - [Palm Beach County Office Space for Lease](https://savingsre.com/listings/palm-beach-county-office-space-for-lease/): Executive suites, professional offices and full floors for lease in Palm Beach County, updated every week.
 - [Palm Beach County Retail Space for Lease](https://savingsre.com/listings/palm-beach-county-retail-space-for-lease/): Storefronts, shopping-center bays and restaurant space for lease in Palm Beach County, updated every week.
 - [Palm Beach County Industrial & Warehouse Space for Lease](https://savingsre.com/listings/palm-beach-county-industrial-space-for-lease/): Warehouses, flex units and industrial buildings for lease in Palm Beach County, updated every week.
+- [Broward County Office Space for Lease](https://savingsre.com/listings/broward-county-office-space-for-lease/): Executive suites, professional offices and full floors for lease in Broward County, updated every week.
+- [Miami-Dade County Office Space for Lease](https://savingsre.com/listings/miami-dade-county-office-space-for-lease/): Executive suites, professional offices and full floors for lease in Miami-Dade County, updated every week.
+- [Broward County Industrial & Warehouse Space for Lease](https://savingsre.com/listings/broward-county-industrial-warehouse-for-lease/): Warehouses, flex units and industrial buildings for lease in Broward County, updated every week.
+- [Miami-Dade County Industrial & Warehouse Space for Lease](https://savingsre.com/listings/miami-dade-county-industrial-warehouse-for-lease/): Warehouses, flex units and industrial buildings for lease in Miami-Dade County, updated every week.
 
 ## Contact
 
