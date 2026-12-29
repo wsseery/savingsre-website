@@ -170,6 +170,30 @@ def is_faq_jsonld(block):
     return True
 
 
+# The weekly Top Investments regen makes a fresh FlexMLS link for the
+# luxury-rentals embed every Tuesday, because these links expire about 30 days
+# after they are made (Bill, 2026-12-29: "do it this way going forward", then
+# "Yes" to letting that swap merge itself). On these pages only, an iframe whose
+# src is exactly a FlexMLS link.html link compares as the same block whatever
+# its link code, so swapping one such link for another is copy. Every other
+# attribute must stay byte-for-byte, a second iframe still counts as new, and a
+# src on any other host or in any other form is still code.
+FLEXMLS_EMBED_PAGES = {"luxury-rentals.html"}
+FLEXMLS_EMBED_SRC_RE = re.compile(
+    r'^(<iframe src=")https://www\.flexmls\.com/link\.html\?[a-z0-9]{8,24},15,1(")', re.I)
+
+
+def canon_block(block, path):
+    """The comparison form of an active block on page `path` (see above)."""
+    if path in FLEXMLS_EMBED_PAGES:
+        return FLEXMLS_EMBED_SRC_RE.sub(r"\1FLEXMLS-LINK\2", block)
+    return block
+
+
+def is_flexmls_embed(block, path):
+    return path in FLEXMLS_EMBED_PAGES and bool(FLEXMLS_EMBED_SRC_RE.match(block))
+
+
 def active_blocks(text):
     # Forms are matched whole first, then removed, so the inputs inside a
     # verbatim form are not re-checked one tag at a time.

@@ -75,5 +75,8 @@ What keeps a post a content PR, learned from the classifier:
 - New pages need exactly one CTA, marked `data-cta` (the template's `.cta-box` link), the Real
   estate block from `00_Global/LEGAL_DISCLAIMERS.md` verbatim, and a `## Sourced figures` table in
   the PR body (`# | Figure | Source | Link`) listing every number on the page.
+- The one embed exception (Bill, 2026-12-29): on `luxury-rentals.html` only, swapping the rentals iframe's
+  `src` from one `https://www.flexmls.com/link.html?<code>,15,1` link to another counts as copy, so the
+  Tuesday regen's fresh link can merge itself. Any other iframe change, host, attribute or extra embed is code.
 - Edits to existing pages stay out of `<head>`, `<header>`, `<nav>` and `<footer>`. Anything under
   `data/`, `market/`, `top3/`, `mf-top3/`, `luxury/`, `weekly/` or `links/` is code.

@@ -142,8 +142,11 @@ def classify(src):
 
         # A pure FAQPage JSON-LD block is content (GLOBAL §8a FAQ amendment,
         # 2026-10-05); sitelib.is_faq_jsonld holds the exact shape allowed.
+        # A FlexMLS link.html embed on an allowed page is judged below, by the
+        # before/after count in the page copy, not against the site corpus.
         novel = [b for b in S.active_blocks(head)
-                 if b not in corpus and not S.is_faq_jsonld(b)]
+                 if b not in corpus and not S.is_faq_jsonld(b)
+                 and not (base is not None and S.is_flexmls_embed(b, path))]
         for b in novel:
             problems.append("new script/form/schema/tracking block not already on the site: "
                             f"`{b[:90]}`")
@@ -158,13 +161,13 @@ def classify(src):
             # blocks inside the copy, before and after; only a pure FAQPage
             # JSON-LD block may come or go.
             main_base, _ = S.split_main(base)
-            before = Counter(b for b in S.active_blocks(main_base) if not S.is_faq_jsonld(b))
-            after = Counter(b for b in S.active_blocks(main_head) if not S.is_faq_jsonld(b))
+            before = Counter(S.canon_block(b, path) for b in S.active_blocks(main_base) if not S.is_faq_jsonld(b))
+            after = Counter(S.canon_block(b, path) for b in S.active_blocks(main_head) if not S.is_faq_jsonld(b))
             for b in (before - after):
                 problems.append("removes or changes a script/form/schema/tracking block in the page copy: "
                                 f"`{b[:90]}`")
             for b in (after - before):
-                if b in corpus:  # a novel block is already reported above
+                if b in corpus or "FLEXMLS-LINK" in b:  # a novel block is already reported above
                     problems.append("adds a script/form/schema/tracking block to the page copy: "
                                     f"`{b[:90]}`")
             if not main_head:
