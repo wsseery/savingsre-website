@@ -13,7 +13,7 @@
   <title>Pompano Beach Homes for Sale: Houses, Condos &amp; Townhomes</title>
   <meta name="description" content="Pompano Beach, FL homes for sale: single-family houses, condos and townhomes. Weekly count, median price and a link to every active MLS listing.">
   <link rel="canonical" href="https://savingsre.com/listings/pompano-beach-homes-for-sale/">
-  <meta name="robots" content="noindex,follow">
+  <meta name="robots" content="index,follow,max-image-preview:large">
   <meta property="og:title" content="Pompano Beach Homes for Sale: Houses, Condos &amp; Townhomes">
   <meta property="og:description" content="Pompano Beach, FL homes for sale: single-family houses, condos and townhomes. Weekly count, median price and a link to every active MLS listing.">
   <meta property="og:type" content="website">
@@ -264,7 +264,7 @@
       <h2>This Week's Market Update</h2>
       <div class="search-meta">
         <div class="search-meta-item">Updated: <span><time datetime="2026-12-28">December 28, 2026</time></span></div>
-        <div class="search-meta-item">Active listings: <span>1,220</span></div>
+        <div class="search-meta-item">Active listings: <span>1,220</span> <span class="delta">(-6 vs. last week)</span></div>
         <div class="search-meta-item">Source: <span>FlexMLS</span></div>
       </div>
     </div>
@@ -284,9 +284,33 @@
           </tbody>
         </table>
       </details>
-      <div class="listings-link-wrap">
-        <a href="#inquiry" class="listings-link">Ask Bill for the full list &darr;</a>
-        <div class="mls-note">The direct link to every listing in this search is added with the next weekly update. Until then, use the form and Bill will send the list.</div>
+      <div class="listings-link-wrap search-gate" id="search-gate" data-segment="pompano-beach-homes-for-sale">
+        <button type="button" class="listings-link gate-open" aria-expanded="false" aria-controls="gate-form" hidden>See all 1,220 active listings &rarr;</button>
+        <form class="inquiry-form gate-form" id="gate-form" action="https://savingsre.agilecrm.com/formsubmit" method="GET" data-segment="pompano-beach-homes-for-sale" hidden>
+          <p class="gate-intro">Where should we send the full list? You'll get every active listing in this search now, with photos and details, and new matches every Monday.</p>
+          <input type="hidden" name="_agile_form_name" value="Website Listings Inquiry">
+          <input type="hidden" name="_agile_domain" value="savingsre">
+          <input type="hidden" name="_agile_api" value="o8d0am3m1ras18l8f0r0qai4hq">
+          <input type="hidden" name="_agile_form_id" value="6520129726382080">
+          <input type="hidden" name="_agile_redirect_url" value="https://savingsre.com/listings/pompano-beach-homes-for-sale/?gate=open#search-gate">
+          <input type="hidden" name="_agile_document_url" value="https://savingsre.com/listings/pompano-beach-homes-for-sale/">
+          <input type="hidden" name="_agile_confirmation_msg" value="Thanks. Your listings are on the way.">
+          <input type="hidden" name="tags" value="search-gate,search-gate-pompano-beach-homes-for-sale,listing-alerts,listing-alerts-pompano-beach-homes-for-sale,landing-page,seg-res-town-pompano-beach,city-pompano-beach,intent-buy">
+          <input type="hidden" name="segment" value="Pompano Beach Homes &amp; Condos for Sale">
+          <div class="form-row">
+            <div class="form-group"><label for="g-first">First name</label><input id="g-first" name="first_name" autocomplete="given-name"></div>
+            <div class="form-group"><label for="g-email">Email</label><input id="g-email" type="email" name="email" autocomplete="email" required></div>
+          </div>
+          <div class="form-group"><label for="g-phone">Phone (optional)</label><input id="g-phone" type="tel" name="phone" autocomplete="tel" aria-describedby="g-phone-consent"></div>
+          <p class="phone-consent" id="g-phone-consent">By entering your phone number and submitting this form, you agree that Bill Seery of Savings RE / United Realty Group may call and text you at that number about your search, including by automated dialing and prerecorded messages. Consent is not a condition of buying or renting any property. Message and data rates may apply. Reply STOP to opt out.</p>
+          <p class="form-consent">By sending, you agree to our <a href="/privacy/">Privacy Policy</a> and <a href="/terms/">Terms</a>, and that Bill may reply by phone, text or email, including automated texts. Msg &amp; data rates may apply. Reply STOP to opt out anytime. You don&#x27;t have to agree to buy or rent.</p>
+          <button type="submit" class="form-submit">Show Me the Listings</button>
+        </form>
+        <div class="gate-done" id="gate-done" data-href="https://www.flexmls.com/link.html?1zg60zajlykg,15,1&amp;utm_source=savingsre&amp;utm_medium=website&amp;utm_campaign=landing_page&amp;utm_content=pompano-beach-homes-for-sale">
+          <a href="https://www.flexmls.com/link.html?1zg60zajlykg,15,1&amp;utm_source=savingsre&amp;utm_medium=website&amp;utm_campaign=landing_page&amp;utm_content=pompano-beach-homes-for-sale" class="listings-link listings-link-secondary" target="_blank" rel="noopener nofollow" onclick="trackMLS('pompano-beach-homes-for-sale')">View all 1,220 active listings on FlexMLS &rarr;</a>
+          <div class="mls-note">Opens FlexMLS in a new tab: full listing details and photos, no login needed. Link refreshed December 29, 2026.</div>
+        <div class="mls-note buyer-rep-note">Using this listing link means you agree to work with William &quot;Bill&quot; Seery Jr. (SavingsRE / United Realty Group) as your buyer&#x27;s agent under our buyer representation agreement. <a href="https://bit.ly/buyer_rep_agreement" target="_blank" rel="noopener">Read the agreement</a>.</div>
+        </div>
       </div>
     </div>
   </div>
