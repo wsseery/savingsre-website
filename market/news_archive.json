@@ -1,11 +1,55 @@
 {
   "meta": {
     "created": "2026-07-06",
-    "updated": "2026-12-29",
+    "updated": "2026-12-31",
     "note": "Archive of items rotated off the live market/news_data.json 16-item list. Weekly refresh APPENDS dropped items here (newest first) - never delete. Same item schema as news_data.json. Not rendered on the site; kept for content reuse, history, and a future archive/search section.",
-    "count": 302
+    "count": 306
   },
   "items": [
+    {
+      "id": 312,
+      "date": "2026-12-22",
+      "title": "Midtown Capital sells Downtown Dadeland retail to IMC Equity for $63.7M, 18.5% below 2018 price",
+      "summary": "IMC Equity Group bought the 127,000-SF retail portion of Downtown Dadeland at 7270 N. Kendall Drive for $63.7M, about $502/SF, with a $50M Regions Bank loan. Midtown Capital Partners paid $78.2M in 2018, so it sold for $14.5M less. The article notes the Federal Reserve raised rates 25 bps in September and again this month.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/22/midtown-capital-sells-downtown-dadeland-to-imc-equity/",
+      "category": "Commercial/CRE",
+      "importance": "medium",
+      "archivedOn": "2026-12-31"
+    },
+    {
+      "id": 311,
+      "date": "2026-12-22",
+      "title": "Mark Wahlberg revealed as buyer of $59.5M Villa Skyfall in Delray Beach, a city record",
+      "summary": "Mark Wahlberg and his wife bought the 22,440-SF Villa Skyfall at 16121 Quiet Vista Circle in Stone Creek Ranch for $59.5M, a Delray Beach record. It went into contract in November at an $85M ask. Wells Fargo provided a $35.5M loan. The couple sold their nearby 9200 Rockybrook Way home for $38M, or $2,080/SF, a year after paying $32.6M.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/22/mark-wahlberg-revealed-as-buyer-of-60-million-sofla-mansion/",
+      "category": "Luxury",
+      "importance": "medium",
+      "archivedOn": "2026-12-31"
+    },
+    {
+      "id": 310,
+      "date": "2026-12-21",
+      "title": "Blackstone affiliate sells 340-unit Tuscany Place apartments for $82.6M, about $242,900/unit",
+      "summary": "An affiliate of Blackstone and April Housing sold Tuscany Place Apartments at 25370 SW 137th Avenue for $82.6M, roughly $242,900 per unit for 340 units on 22.7 acres. The buyer shares a California address with April Housing. The property last traded for $30.9M in 2021.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/data/miami/2026/blackstone-sells-tuscany-place-apartments-for-83-million/",
+      "category": "Multifamily",
+      "importance": "medium",
+      "archivedOn": "2026-12-31"
+    },
+    {
+      "id": 309,
+      "date": "2026-12-21",
+      "title": "Aby Rosen's RFR lands $77.5M Northwind loan for 350-condo, 200-key Biscayne Blvd tower",
+      "summary": "RFR Holding secured a $77.5M loan from Northwind Group to refinance and fund pre-development at 146 Biscayne Boulevard in downtown Miami. The planned 75-story Foster + Partners tower would hold 350 branded condos and a 200-key hotel across 1.6M SF. TRD counts nearly 15,000 branded units planned, under construction or recently completed across 66 South Florida projects.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/21/aby-rosens-rfr-nabs-78-million-loan-for-miami-tower/",
+      "category": "Development",
+      "importance": "medium",
+      "archivedOn": "2026-12-31"
+    },
     {
       "id": 308,
       "date": "2026-12-18",
