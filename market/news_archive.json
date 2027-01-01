@@ -1,11 +1,33 @@
 {
   "meta": {
     "created": "2026-07-06",
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "note": "Archive of items rotated off the live market/news_data.json 16-item list. Weekly refresh APPENDS dropped items here (newest first) - never delete. Same item schema as news_data.json. Not rendered on the site; kept for content reuse, history, and a future archive/search section.",
-    "count": 306
+    "count": 308
   },
   "items": [
+    {
+      "id": 314,
+      "date": "2026-12-23",
+      "title": "LDS church's Property Reserve pays $240M for 456-unit Uptown Boca Villas, 2026's top SoFla apartment sale",
+      "summary": "Property Reserve, the Latter-day Saints church's reserve-fund investment arm, bought the seven-building, 456-unit Uptown Boca Villas near Boca Raton for $240M in April, about $526,316 per door. A $208M West Palm Beach trade was runner-up; no single-asset South Florida apartment deal topped $200M in 2024 or 2025. Palm Beach and Broward each had three of the top 10 deals. CoStar puts the under-construction pipeline near 28,000 units.",
+      "source": "The Real Deal",
+      "sourceUrl": "https://therealdeal.com/miami/2026/12/23/palm-beach-county-takes-the-multifamily-i-sales-crown/",
+      "category": "Multifamily",
+      "importance": "high",
+      "archivedOn": "2027-01-01"
+    },
+    {
+      "id": 313,
+      "date": "2026-12-22",
+      "title": "Macerich enters South Florida with $125M purchase of former Starwood mall in Hialeah",
+      "summary": "California-based Macerich is buying a former Starwood-owned mall in Hialeah for $125M, its first South Florida acquisition. Bisnow reports the company plans to bring its own operating platform and capital to the center. The seller, size and per-SF pricing were not available in the portion of the article that could be read.",
+      "source": "Bisnow",
+      "sourceUrl": "https://www.bisnow.com/news/south-florida/retail/california-reit-enters-south-florida-market-with-125m-hialeah-mall-purchase",
+      "category": "Commercial/CRE",
+      "importance": "medium",
+      "archivedOn": "2027-01-01"
+    },
     {
       "id": 312,
       "date": "2026-12-22",
